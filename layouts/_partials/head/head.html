@@ -5,6 +5,19 @@
 <meta name='description' {{ printf "content=%q" $description | safeHTMLAttr }}>
 {{ with .Params.Keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
 {{ with .Site.Params.googleSiteVerification }}<meta name="google-site-verification" content="{{ . }}">{{ end }}
+{{- $shouldNoindex := false -}}
+{{- if or (.Param "robotsNoIndex") (eq .Layout "search") -}}
+    {{- $shouldNoindex = true -}}
+{{- end -}}
+{{- if in (slice "taxonomy" "term" "section") .Kind -}}
+    {{- $shouldNoindex = true -}}
+{{- end -}}
+{{- if and .IsNode (gt .Paginator.PageNumber 1) -}}
+    {{- $shouldNoindex = true -}}
+{{- end -}}
+{{- if $shouldNoindex }}
+<meta name="robots" content="noindex, follow">
+{{- end }}
 
 {{- $title := partial "data/title" . -}}
 <title>{{ $title }}</title>
