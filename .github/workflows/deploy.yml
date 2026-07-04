@@ -11,13 +11,15 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 defaults:
   run:
     shell: bash
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      indexnow_urls: ${{ steps.collect-indexnow.outputs.urls }}
     env:
       DART_SASS_VERSION: 1.97.1
       GO_VERSION: 1.25.5
@@ -91,6 +93,7 @@ jobs:
             --baseURL "${{ steps.pages.outputs.base_url }}/" \
             --cacheDir "${{ runner.temp }}/hugo_cache"
       - name: Collect changed page URLs
+        id: collect-indexnow
         run: |
           BEFORE="${{ github.event.before }}"
           if [[ -z "${BEFORE}" || "${BEFORE}" =~ ^0+$ ]]; then
@@ -106,6 +109,12 @@ jobs:
           fi
 
           cat indexnow-urls.txt
+
+          {
+            echo "urls<<EOF"
+            cat indexnow-urls.txt
+            echo "EOF"
+          } >> "${GITHUB_OUTPUT}"
       - name: Cache save
         id: cache-save
         uses: actions/cache/save@v4
@@ -116,12 +125,6 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./public
-      - name: Upload IndexNow URL artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: indexnow-urls
-          path: indexnow-urls.txt
-          if-no-files-found: error
   deploy:
     environment:
       name: github-pages
@@ -140,10 +143,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v5
-      - name: Download IndexNow URL artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: indexnow-urls
+      - name: Write IndexNow URL list
+        env:
+          INDEXNOW_URLS: ${{ needs.build.outputs.indexnow_urls }}
+        run: |
+          printf '%s\n' "${INDEXNOW_URLS}" > indexnow-urls.txt
       - name: Submit changed URLs to IndexNow
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
