@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>JVM on 边个濑椰的博客</title><link>https://ottercoconut.github.io/tags/jvm/</link><description>Recent content in JVM on 边个濑椰的博客</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Fri, 21 Mar 2025 14:50:07 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/tags/jvm/index.xml" rel="self" type="application/rss+xml"/><item><title>Java 多线程</title><link>https://ottercoconut.github.io/p/java-%E5%A4%9A%E7%BA%BF%E7%A8%8B/</link><pubDate>Fri, 21 Mar 2025 14:50:07 +0800</pubDate><guid>https://ottercoconut.github.io/p/java-%E5%A4%9A%E7%BA%BF%E7%A8%8B/</guid><description>&lt;h3 id="参考网站"&gt;参考网站
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>JVM on 边个濑椰的博客</title><link>https://blog.kawausococo.top/tags/jvm/</link><description>Recent content in JVM on 边个濑椰的博客</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Fri, 21 Mar 2025 14:50:07 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/tags/jvm/index.xml" rel="self" type="application/rss+xml"/><item><title>Java 多线程</title><link>https://blog.kawausococo.top/p/java-%E5%A4%9A%E7%BA%BF%E7%A8%8B/</link><pubDate>Fri, 21 Mar 2025 14:50:07 +0800</pubDate><guid>https://blog.kawausococo.top/p/java-%E5%A4%9A%E7%BA%BF%E7%A8%8B/</guid><description>&lt;h3 id="参考网站"&gt;参考网站
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://liaoxuefeng.com/books/java/threading/index.html" target="_blank" rel="noopener"
  &gt;多线程 - Java教程 - 廖雪峰的官方网站&lt;/a&gt;&lt;/p&gt;
 
@@ -697,7 +697,7 @@
  &gt;线程的状态 - Java教程 - 廖雪峰的官方网站&lt;/a&gt;&lt;/p&gt;
 &lt;h4 id="系统---五种状态"&gt;系统 - 五种状态
 &lt;/h4&gt;&lt;p&gt;线程的状态可从 操作系统层面分为五种状态&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;初始状态：创建线程对象时的状态&lt;/li&gt;
 &lt;li&gt;可运行状态(就绪状态)：调用 &lt;code&gt;start()&lt;/code&gt; 方法后进入就绪状态，也就是准备好被cpu调度执行&lt;/li&gt;
@@ -707,7 +707,7 @@
 &lt;/ol&gt;
 &lt;h4 id="java---六种状态"&gt;Java - 六种状态
 &lt;/h4&gt;&lt;p&gt;在Java程序中，一个线程对象只能调用一次&lt;code&gt;start()&lt;/code&gt;方法启动新线程，并在新线程中执行&lt;code&gt;run()&lt;/code&gt;方法。一旦&lt;code&gt;run()&lt;/code&gt;方法执行完毕，线程就结束了。因此，Java线程的状态有以下几种：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;NEW 线程对象被创建&lt;/li&gt;
 &lt;li&gt;Runnable 线程调用了 &lt;code&gt;start()&lt;/code&gt; 方法后进入该状态，该状态包含了三种情况
@@ -722,7 +722,7 @@
 &lt;li&gt;TIMED_WAITING 调用 &lt;code&gt;sleep(time)&lt;/code&gt; &lt;code&gt;wait(time)&lt;/code&gt; &lt;code&gt;join(time)&lt;/code&gt; 等方法后的状态&lt;/li&gt;
 &lt;li&gt;TERMINATED 线程执行完成或抛出异常后的状态&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;当线程启动后，它可以在&lt;code&gt;Runnable&lt;/code&gt;、&lt;code&gt;Blocked&lt;/code&gt;、&lt;code&gt;Waiting&lt;/code&gt;和&lt;code&gt;Timed Waiting&lt;/code&gt;这几个状态之间切换，直到最后变成&lt;code&gt;Terminated&lt;/code&gt;状态，线程终止。&lt;/p&gt;
 &lt;p&gt;线程终止的原因有：&lt;/p&gt;
 &lt;ul&gt;

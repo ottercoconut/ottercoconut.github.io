@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Clustering Methods on ottercoconut's Blog</title><link>https://ottercoconut.github.io/en/tags/clustering-methods/</link><description>Recent content in Clustering Methods on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Sun, 23 Nov 2025 21:42:00 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/en/tags/clustering-methods/index.xml" rel="self" type="application/rss+xml"/><item><title>Data Mining</title><link>https://ottercoconut.github.io/en/p/data-mining/</link><pubDate>Sun, 23 Nov 2025 21:42:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/data-mining/</guid><description>&lt;h3 id="data-mining-review"&gt;Data Mining Review
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Clustering Methods on ottercoconut's Blog</title><link>https://blog.kawausococo.top/en/tags/clustering-methods/</link><description>Recent content in Clustering Methods on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Sun, 23 Nov 2025 21:42:00 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/en/tags/clustering-methods/index.xml" rel="self" type="application/rss+xml"/><item><title>Data Mining</title><link>https://blog.kawausococo.top/en/p/data-mining/</link><pubDate>Sun, 23 Nov 2025 21:42:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/data-mining/</guid><description>&lt;h3 id="data-mining-review"&gt;Data Mining Review
 &lt;/h3&gt;&lt;p&gt;Content comes from PPTs and the key information highlighted at the end of the class.&lt;/p&gt;
 &lt;h4 id="review-question-ppt"&gt;Review Question PPT
 &lt;/h4&gt;&lt;p&gt;&lt;strong&gt;What relationships does association rule mining in data mining primarily aim to discover between data items?&lt;/strong&gt;&lt;/p&gt;
@@ -272,7 +272,7 @@ $$&lt;h4 id="32-data-preprocessing"&gt;3.2 Data Preprocessing
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="324-correlation-analysis"&gt;3.2.4 Correlation Analysis
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/data-mining/Screenshot_2025-11-22_152834.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/data-mining/Screenshot_2025-11-22_152834.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="327-data-reduction-strategies"&gt;3.2.7 Data Reduction Strategies
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Practical Tech on ottercoconut's Blog</title><link>https://ottercoconut.github.io/en/categories/practical-tech/</link><description>Recent content in Practical Tech on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Mon, 16 Feb 2026 11:12:15 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/en/categories/practical-tech/index.xml" rel="self" type="application/rss+xml"/><item><title>Synology NAS Proxy and Emby Configuration</title><link>https://ottercoconut.github.io/en/p/synology-nas-proxy-and-emby-configuration/</link><pubDate>Mon, 16 Feb 2026 11:12:15 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/synology-nas-proxy-and-emby-configuration/</guid><description>&lt;p&gt;Recently, when using v2rayA on my Synology NAS, I encountered an issue where incorrect time synchronization caused it to stop working properly, which in turn prevented Emby from scraping metadata. Although I don&amp;rsquo;t know the exact reason, it&amp;rsquo;s an old problem. The version was very old, and I was using a Docker image from a third-party application store; currently, Docker can&amp;rsquo;t pull images via direct connection either. Here is my experience with solving this:&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Practical Tech on ottercoconut's Blog</title><link>https://blog.kawausococo.top/en/categories/practical-tech/</link><description>Recent content in Practical Tech on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Mon, 16 Feb 2026 11:12:15 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/en/categories/practical-tech/index.xml" rel="self" type="application/rss+xml"/><item><title>Synology NAS Proxy and Emby Configuration</title><link>https://blog.kawausococo.top/en/p/synology-nas-proxy-and-emby-configuration/</link><pubDate>Mon, 16 Feb 2026 11:12:15 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/synology-nas-proxy-and-emby-configuration/</guid><description>&lt;p&gt;Recently, when using v2rayA on my Synology NAS, I encountered an issue where incorrect time synchronization caused it to stop working properly, which in turn prevented Emby from scraping metadata. Although I don&amp;rsquo;t know the exact reason, it&amp;rsquo;s an old problem. The version was very old, and I was using a Docker image from a third-party application store; currently, Docker can&amp;rsquo;t pull images via direct connection either. Here is my experience with solving this:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Reinstall v2rayA&lt;/li&gt;
 &lt;li&gt;Configure the Docker version of Emby.&lt;/li&gt;
@@ -266,7 +266,7 @@
 &lt;li&gt;
 &lt;p&gt;Complete the basic setup, install the previous anime-related plugins, and the scraping was successful.&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ol&gt;</description></item><item><title>How to Use Host Proxy on WSL2</title><link>https://ottercoconut.github.io/en/p/how-to-use-host-proxy-on-wsl2/</link><pubDate>Fri, 30 Jan 2026 16:31:20 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/how-to-use-host-proxy-on-wsl2/</guid><description>&lt;p&gt;Since I&amp;rsquo;ve been frequently downloading various models with Python recently, I finally decided to solve the long-standing issue of WSL2 not being able to use the Windows host&amp;rsquo;s proxy. After wasting half an afternoon, I finally got it working. With the help of my capable assistant Gemini, the main steps are as follows:&lt;/p&gt;
+&lt;/ol&gt;</description></item><item><title>How to Use Host Proxy on WSL2</title><link>https://blog.kawausococo.top/en/p/how-to-use-host-proxy-on-wsl2/</link><pubDate>Fri, 30 Jan 2026 16:31:20 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/how-to-use-host-proxy-on-wsl2/</guid><description>&lt;p&gt;Since I&amp;rsquo;ve been frequently downloading various models with Python recently, I finally decided to solve the long-standing issue of WSL2 not being able to use the Windows host&amp;rsquo;s proxy. After wasting half an afternoon, I finally got it working. With the help of my capable assistant Gemini, the main steps are as follows:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;&lt;code&gt;.wslconfig&lt;/code&gt; settings in Windows&lt;/li&gt;
 &lt;li&gt;Core settings of v2rayN&lt;/li&gt;
@@ -473,7 +473,7 @@
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -v https://www.google.com
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;Then feed the output result to an AI, and it will tell you what to do.&lt;/p&gt;</description></item><item><title>Deploying a Minecraft Server on Linux (CentOS)</title><link>https://ottercoconut.github.io/en/p/deploying-a-minecraft-server-on-linux-centos/</link><pubDate>Wed, 19 Mar 2025 18:48:59 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/deploying-a-minecraft-server-on-linux-centos/</guid><description>&lt;p&gt;I recently set up a physical server and wanted to use it to host a Minecraft server. After staying up late researching, I succeeded and am sharing this guide in hopes that it helps everyone, especially Linux users without a public IP environment (like me).&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;Then feed the output result to an AI, and it will tell you what to do.&lt;/p&gt;</description></item><item><title>Deploying a Minecraft Server on Linux (CentOS)</title><link>https://blog.kawausococo.top/en/p/deploying-a-minecraft-server-on-linux-centos/</link><pubDate>Wed, 19 Mar 2025 18:48:59 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/deploying-a-minecraft-server-on-linux-centos/</guid><description>&lt;p&gt;I recently set up a physical server and wanted to use it to host a Minecraft server. After staying up late researching, I succeeded and am sharing this guide in hopes that it helps everyone, especially Linux users without a public IP environment (like me).&lt;/p&gt;
 &lt;h3 id="reference-websites"&gt;Reference Websites
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://docs.redhat.com/zh-cn/documentation/red_hat_build_of_openjdk/21/html-single/installing_and_using_red_hat_build_of_openjdk_21_on_rhel/index#installing-jre-on-rhel-using-yum_openjdk" target="_blank" rel="noopener"
  &gt;Installing and using Red Hat build of OpenJDK 21 on RHEL | Red Hat Product Documentation&lt;/a&gt;&lt;/p&gt;
@@ -508,13 +508,13 @@
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;As shown below, we enter &lt;code&gt;2&lt;/code&gt; and press Enter to switch to the required version.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_191616.png" alt="Screenshot_2025-03-19_191616.png" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_191616.png" alt="Screenshot_2025-03-19_191616.png" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="game-deployment"&gt;Game Deployment
 &lt;/h2&gt;&lt;p&gt;First, download the Minecraft server software from the following URL. Here I downloaded Banner (1.20.1), which supports Fabric.&lt;/p&gt;
 &lt;p&gt;[MohistMC](&lt;a class="link" href="https://www.mohistmc.com/" target="_blank" rel="noopener"
  &gt;MohistMC - Home&lt;/a&gt;)&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_185204.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_185231.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_185204.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_185231.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Once downloaded, you will get a file like &lt;code&gt;banner-1.20.1-800-server.jar&lt;/code&gt;. Next, open your SSH client to operate on the server:&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -717,7 +717,7 @@
 &lt;/div&gt;&lt;p&gt;I successfully installed docker up to this point. If the test still fails, please check the content of &lt;code&gt;daemon.json&lt;/code&gt; to see if there are missing or extra commas and brackets.&lt;/p&gt;
 &lt;h3 id="sakurafrp"&gt;SakuraFrp
 &lt;/h3&gt;&lt;p&gt;For deploying &lt;code&gt;SakuraFrp&lt;/code&gt; on Linux, the official documentation provides a detailed solution.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_203047.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_203047.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;First, run the following command as an administrator in the terminal:&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -728,7 +728,7 @@
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;After installation, it should automatically output logs and prompt you to fill in the access token. This (or the subsequent operations) can be found in the management panel on the &lt;code&gt;SakuraFrp&lt;/code&gt; official website.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_203530.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_203530.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;After logging in, you will be able to see its log files. Below are the common operations to start it and view logs:&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -741,16 +741,16 @@
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;As shown below, we now need to physically operate the server.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Image_146159838978722.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Image_146159838978722.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Open a browser (Linux usually comes with Firefox) and access the URL after &amp;ldquo;Usage&amp;rdquo; to open the &lt;code&gt;WebUI&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;Then you will see there is nothing under &amp;ldquo;Tunnels&amp;rdquo;, only a plus sign. At this time, we enter the &lt;code&gt;SakuraFrp&lt;/code&gt; management panel, find &lt;code&gt;Tunnel List&lt;/code&gt; under Services, and create two new tunnels as shown below:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_204855.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_205010.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_204855.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_205010.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;The first one with port 7102 is the &lt;code&gt;WebUI&lt;/code&gt; for &lt;code&gt;SakuraFrp&lt;/code&gt; on the server, intended for remote management.&lt;/p&gt;
 &lt;p&gt;The second one with port 25565 is for the Minecraft server.&lt;/p&gt;
 &lt;p&gt;Return to the &lt;code&gt;WebUI&lt;/code&gt; interface and refresh, you will see the two tunnels just created. Double-click them respectively, and then go back to the terminal log interface.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Image_146585201484185.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Image_146585201484185.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;The links in red characters as shown in the image are the remote access links for the &lt;code&gt;WebUI&lt;/code&gt; and Minecraft. Just copy the Minecraft one into the game, and you can connect to it.&lt;/p&gt;
 &lt;h2 id="conclusion"&gt;Conclusion
 &lt;/h2&gt;&lt;p&gt;We are done! (A screenshot of my server&amp;rsquo;s spawn point &amp;gt;w&amp;lt;)&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/792C7ECDA8518FCCDC8FA8E5E4E726CF.png" alt="" loading="lazy" /&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/792C7ECDA8518FCCDC8FA8E5E4E726CF.png" alt="" loading="lazy" /&gt;&lt;/p&gt;</description></item></channel></rss>

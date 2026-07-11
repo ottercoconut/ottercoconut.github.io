@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Seq2Seq on ottercoconut's Blog</title><link>https://ottercoconut.github.io/en/tags/seq2seq/</link><description>Recent content in Seq2Seq on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Sat, 27 Jun 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/en/tags/seq2seq/index.xml" rel="self" type="application/rss+xml"/><item><title>CS224N</title><link>https://ottercoconut.github.io/en/p/cs224n/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/cs224n/</guid><description>&lt;h2 id="intro"&gt;Intro
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Seq2Seq on ottercoconut's Blog</title><link>https://blog.kawausococo.top/en/tags/seq2seq/</link><description>Recent content in Seq2Seq on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Sat, 27 Jun 2026 01:14:18 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/en/tags/seq2seq/index.xml" rel="self" type="application/rss+xml"/><item><title>CS224N</title><link>https://blog.kawausococo.top/en/p/cs224n/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/cs224n/</guid><description>&lt;h2 id="intro"&gt;Intro
 &lt;/h2&gt;&lt;p&gt;These are my study notes for &lt;a class="link" href="https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/" target="_blank" rel="noopener"
  &gt;Stanford CS 224N: Natural Language Processing with Deep Learning, Spring 2024&lt;/a&gt;. The course covers word vectors, neural networks, dependency parsing, RNNs, LSTMs, Seq2Seq models, machine translation, attention, Transformers, and related NLP topics.&lt;/p&gt;
 &lt;h3 id="what-is-this-course-about"&gt;What is this course about?
@@ -31,7 +31,7 @@
 &lt;li&gt;We use the &lt;strong&gt;similarity between the vectors of $c$ and $o$ to calculate the probability&lt;/strong&gt; of $o$ given $c$, or vice versa.&lt;/li&gt;
 &lt;li&gt;We &lt;strong&gt;keep adjusting the word vectors&lt;/strong&gt; to maximize this probability.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/Word2Vec-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/Word2Vec-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="objective-function"&gt;Objective Function
 &lt;/h4&gt;&lt;p&gt;For each position $t=1,\ldots,T$, the model predicts context words within a fixed window of size $m$, given the center word $w_t$. The data likelihood is:&lt;/p&gt;
 $$
@@ -140,7 +140,7 @@ $$&lt;p&gt;This increases the relative probability of low-frequency words.&lt;/p
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://nlp.stanford.edu/pubs/glove.pdf" target="_blank" rel="noopener"
  &gt;Original GloVe paper&lt;/a&gt;: Global Vectors for Word Representation&lt;/p&gt;
 &lt;h4 id="co-occurrence-matrix"&gt;Co-occurrence Matrix
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/co-occurrence.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/co-occurrence.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Building a co-occurrence matrix is straightforward: first set a window size, then count the frequency of words that co-occur within that window. The figure above shows a simple example with window size 1, counting only neighboring words. However:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;The &lt;strong&gt;dimension&lt;/strong&gt; of word vectors grows greatly as the vocabulary grows. This increases storage cost, makes the matrix very &lt;strong&gt;sparse&lt;/strong&gt;, and makes models based on it less robust.&lt;/li&gt;
@@ -148,7 +148,7 @@ $$&lt;p&gt;This increases the relative probability of low-frequency words.&lt;/p
 &lt;li&gt;It does not reflect the relationship between word distance and word relatedness.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;How can we reduce dimensionality? A classic method is SVD matrix factorization. I still do not fully understand the theory after asking AI, but in Assignment 1 a single &lt;code&gt;sklearn&lt;/code&gt; function solves it.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/SVD.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/SVD.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 $$
 X = U \Sigma V^T
 $$&lt;ul&gt;
@@ -306,8 +306,8 @@ $$&lt;ul&gt;
 &lt;p&gt;&lt;a class="link" href="https://cs231n.github.io/optimization-2/" target="_blank" rel="noopener"
  &gt;CS231n Deep Learning for Computer Vision on Backprop&lt;/a&gt;&lt;/p&gt;
 &lt;h3 id="structure"&gt;Structure
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="non-linearities"&gt;Non-linearities
 &lt;/h3&gt;&lt;p&gt;Why do neural networks need non-linearities?&lt;/p&gt;
@@ -320,13 +320,13 @@ $$&lt;ul&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Bottom-left figures&lt;/strong&gt;: the left figure shows linear classification, which can only draw a straight line and cannot separate complex red/green point distributions. The right figure shows non-linear classification, which can draw curves and separate the data.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Three wave figures on the right&lt;/strong&gt;: as function complexity increases, only non-linear models can fit the oscillating observed data.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;The common non-linear activation functions were already covered in my Intelligent Computing Systems course, so I will not expand on them here.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="gradients"&gt;Gradients
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://cs231n.stanford.edu/handouts/derivatives.pdf" target="_blank" rel="noopener"
@@ -462,15 +462,15 @@ $$&lt;p&gt;So what shape should a derivative result take?&lt;/p&gt;
 &lt;/ul&gt;
 &lt;h3 id="backpropagation"&gt;Backpropagation
 &lt;/h3&gt;&lt;p&gt;Computing each function step by step from input to output is &lt;strong&gt;forward propagation&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;For a single node in backpropagation:&lt;/p&gt;
 $$
 downstream\ gradient = upstream\ gradient \times local\ gradient
-$$&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+$$&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;For a node with multiple inputs, the upstream gradient remains the same, but each input has a different local gradient. The formula is unchanged.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Here is a concrete example with multiple inputs:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Based on this example, suppose the input value $y$ changes to 2.1. Then $a=x+y=3.1$, $b=max(y+z)=y=2.1$, and $a\times b=6.51$.&lt;/p&gt;
 &lt;p&gt;So a change of 0.1 in $y$ causes a change of 0.51 in the result. The gradient is:&lt;/p&gt;
 $$
@@ -526,15 +526,15 @@ $$&lt;ul&gt;
 &lt;p&gt;Ambiguity is common in language, and prepositional phrases create even more ambiguity in English. For example:&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;Scientists count whales from space&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;This can be understood as &lt;code&gt;Scientists [count] [whales from space]&lt;/code&gt;, or &lt;code&gt;Scientists [count whales] [from space]&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="dependency-grammar-and-treebanks"&gt;Dependency Grammar and Treebanks
 &lt;/h3&gt;&lt;p&gt;Dependency syntax assumes that syntactic structure consists of relations between lexical items, usually binary asymmetric relations called dependencies.&lt;/p&gt;
 &lt;p&gt;The figure below is an older example of a dependency structure.&lt;/p&gt;
 &lt;p&gt;An arrow connects a head, also called governor, superior, or regent, with a dependent, also called modifier, inferior, or subordinate.&lt;/p&gt;
 &lt;p&gt;Usually, dependencies form a tree: a connected, acyclic, single-root graph.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="annotated-data"&gt;Annotated Data
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;At first, building a treebank may look slower than manually writing grammar rules, and perhaps less useful. Manual annotation is indeed troublesome, but it has several major advantages:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Reusability: one annotated dataset can be used to train many parsers and POS taggers.&lt;/li&gt;
@@ -611,7 +611,7 @@ $$&lt;ul&gt;
 &lt;/h4&gt;&lt;p&gt;If the words of a sentence are arranged in linear order and all dependency arcs are drawn above the words, a parse is &lt;strong&gt;projective&lt;/strong&gt; when no two arcs cross. If arcs cross, the parse is non-projective, which usually indicates long-distance movement or overlapping structure.&lt;/p&gt;
 &lt;p&gt;Non-projective examples are common in real language, such as:&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;Who did Bill buy the coffee from yesterday&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="transition-based-dependency-parser"&gt;Transition-Based Dependency Parser
 &lt;/h3&gt;&lt;p&gt;A transition-based dependency parser has a stack, a buffer, and three operations.&lt;/p&gt;
 &lt;p&gt;Start: $\sigma = [ROOT], \beta = w_1, ..., w_n, A = \emptyset$&lt;/p&gt;
@@ -634,7 +634,7 @@ $$&lt;ul&gt;
 &lt;li&gt;Left-$Arc_r$ and Right-$Arc_r$ are two reduction operations that establish whether one word depends on another, with left or right direction.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Now consider the example: analysis of &lt;code&gt;I ate fish&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-5.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-5.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;The &lt;strong&gt;Left Arc&lt;/strong&gt; operation creates an arc from the stack top toward the second element, establishing that &lt;code&gt;ate&lt;/code&gt; is the head and &lt;code&gt;I&lt;/code&gt; depends on &lt;code&gt;ate&lt;/code&gt;. Then &lt;code&gt;I&lt;/code&gt; is removed from the stack.&lt;/li&gt;
 &lt;li&gt;The &lt;strong&gt;Shift&lt;/strong&gt; operation moves &lt;code&gt;fish&lt;/code&gt; from the buffer into the stack.&lt;/li&gt;
@@ -643,7 +643,7 @@ $$&lt;ul&gt;
 &lt;/ol&gt;
 &lt;h4 id="evaluation-of-dependency-parsing"&gt;Evaluation of Dependency Parsing
 &lt;/h4&gt;&lt;p&gt;Dependency parsing is evaluated with &lt;strong&gt;UAS&lt;/strong&gt; (Unlabeled Attachment Score) and &lt;strong&gt;LAS&lt;/strong&gt; (Labeled Attachment Score). The following example uses &lt;code&gt;[ROOT] She saw the video lecture.&lt;/code&gt;; &lt;code&gt;Gold&lt;/code&gt; is the standard answer and &lt;code&gt;Parsed&lt;/code&gt; is the parser output.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-6.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-6.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;UAS checks whether the &lt;code&gt;Head&lt;/code&gt; is correct. In this example, the third word &lt;code&gt;the&lt;/code&gt; has a different head from the gold parse.&lt;/li&gt;
 &lt;li&gt;LAS checks whether both the &lt;code&gt;Head&lt;/code&gt; and the relation label are correct. In this example, only the relation between &lt;code&gt;She&lt;/code&gt; and &lt;code&gt;saw&lt;/code&gt; matches the gold parse.&lt;/li&gt;
@@ -651,7 +651,7 @@ $$&lt;ul&gt;
 &lt;h3 id="neural-dependency-parsing"&gt;Neural dependency parsing
 &lt;/h3&gt;&lt;p&gt;More than 95% of parsing time is consumed by feature computation.&lt;/p&gt;
 &lt;p&gt;Therefore, neural networks can be used to accelerate feature extraction. The method is still based on the transition-based dependency parser above, but it uses vectorization and non-linear neural network modeling. This led to the first neural-network-based dependency parser in 2014.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-7.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-7.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="recurrent-neural-networks"&gt;Recurrent Neural Networks
 &lt;/h2&gt;&lt;h3 id="language-modeling"&gt;Language Modeling
 &lt;/h3&gt;&lt;p&gt;In simple terms, a language model takes text, or tokens, as input and outputs probabilities.&lt;/p&gt;
@@ -704,7 +704,7 @@ $$&lt;p&gt;According to the corpus, &lt;code&gt;students opened their books&lt;/
 &lt;li&gt;If $n$ increases, the required corpus size and storage grow greatly.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h3 id="a-fixed-window-neural-language-model"&gt;A Fixed-window Neural Language Model
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/RNN-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/RNN-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Input layer (words / one-hot vectors)&lt;/strong&gt;: the inputs are one-hot vectors of words $\boldsymbol{x}^{(1)}, \boldsymbol{x}^{(2)}, \boldsymbol{x}^{(3)}, \boldsymbol{x}^{(4)}$.&lt;/p&gt;
@@ -748,7 +748,7 @@ $$
 &lt;h3 id="rnn-language-model"&gt;RNN Language Model
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://karpathy.github.io/2015/05/21/rnn-effectiveness/" target="_blank" rel="noopener"
  &gt;The Unreasonable Effectiveness of Recurrent Neural Networks&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/RNN-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/RNN-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Advantages of RNNs&lt;/strong&gt;:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;They can process input of &lt;strong&gt;any length&lt;/strong&gt;.&lt;/li&gt;
@@ -835,11 +835,11 @@ $$&lt;p&gt;&lt;strong&gt;Hidden state&lt;/strong&gt;: read, or output, some cont
 $$
 \boldsymbol{h}^{(t)} = \boldsymbol{o}^{(t)} \odot \tanh \boldsymbol{c}^{(t)}
 $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-chain.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-chain.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;In the figure above, each line carries a complete vector from one node&amp;rsquo;s output to other nodes&amp;rsquo; inputs. Pink circles represent pointwise operations such as vector addition, and yellow boxes represent learned neural network layers. Merged lines represent concatenation, and forked lines mean the content is copied and sent to different places.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-C-line.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-C-line.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;The key to LSTM is the cell state, the horizontal line running through the top of the diagram.&lt;/p&gt;
@@ -850,17 +850,17 @@ $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
 &lt;p&gt;A gate is a way to selectively allow information through. It consists of a sigmoid neural network layer and a pointwise multiplication operation.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-f.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-f.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;The first step of an LSTM is to decide what information to discard from the cell state. This decision is made by the forget gate layer, a sigmoid layer. It receives $h_{t-1}$ and $x_t$, and outputs a value between 0 and 1 for each number in the previous cell state $C_{t-1}$. A value of 1 means &amp;ldquo;keep completely&amp;rdquo;; 0 means &amp;ldquo;discard completely&amp;rdquo;.&lt;/li&gt;
 &lt;li&gt;Returning to the language-model example, the cell state may contain the gender of the current subject, so the model can use the correct pronoun. When a new subject appears, we want to forget the gender of the old subject.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-i.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-i.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;The next step is to decide what new information to store in the cell state. This has two parts. First, an input gate layer decides which values to update. Then a $\tanh$ layer creates a vector of new candidate values $\tilde{C}_t$ that can be added to the state. In the next step, these two parts are combined to update the state.&lt;/li&gt;
 &lt;li&gt;In the language-model example, we want to add the gender of the new subject into the cell state, replacing the old gender information we are forgetting.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-C.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-C.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;Now it is time to update the old cell state $C_{t-1}$ into the new cell state $C_t$. The previous steps already decided what to do; now we execute it.&lt;/p&gt;
@@ -870,7 +870,7 @@ $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
 &lt;p&gt;In the language-model example, this is where we actually remove the old subject-gender information and add the new information.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-o.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-o.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;Finally, we need to decide what to output. This output is based on the cell state, but it is a filtered version.&lt;/p&gt;

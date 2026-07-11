@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>MySQL on ottercoconut's Blog</title><link>https://ottercoconut.github.io/en/tags/mysql/</link><description>Recent content in MySQL on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Mon, 17 Mar 2025 20:06:34 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/en/tags/mysql/index.xml" rel="self" type="application/rss+xml"/><item><title>MySQL</title><link>https://ottercoconut.github.io/en/p/mysql/</link><pubDate>Mon, 17 Mar 2025 20:06:34 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/mysql/</guid><description>&lt;h3 id="references"&gt;References
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>MySQL on ottercoconut's Blog</title><link>https://blog.kawausococo.top/en/tags/mysql/</link><description>Recent content in MySQL on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Mon, 17 Mar 2025 20:06:34 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/en/tags/mysql/index.xml" rel="self" type="application/rss+xml"/><item><title>MySQL</title><link>https://blog.kawausococo.top/en/p/mysql/</link><pubDate>Mon, 17 Mar 2025 20:06:34 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/mysql/</guid><description>&lt;h3 id="references"&gt;References
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="http://xuesql.cn/" target="_blank" rel="noopener"
  &gt;自学SQL网(教程 视频 练习全套)&lt;/a&gt;&lt;/p&gt;
 
@@ -589,10 +589,10 @@
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;h4 id="example-problem"&gt;Example Problem
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_132438.png" alt="Example Problem 1" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_132438.png" alt="Example Problem 1" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="select-review-problems"&gt;SELECT Review Problems
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_134213.png" alt="Example Problem 2" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_134213.png" alt="Example Problem 2" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="using-expressions-in-queries"&gt;&lt;strong&gt;Using Expressions in Queries&lt;/strong&gt;
 &lt;/h3&gt;&lt;p&gt;Actually, &lt;code&gt;AS&lt;/code&gt; is not only used for assigning aliases to expressions; standard attribute columns and even tables can be assigned an alias, making the SQL easier to grasp.&lt;/p&gt;
@@ -628,10 +628,10 @@
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="c1"&gt;-- (The condition requires the absolute value of this attribute multiplied by 10 to be greater than 500);
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-13_164705.png" alt="Example Problem 3" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-13_164705.png" alt="Example Problem 3" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="performing-statistics-in-queries"&gt;&lt;strong&gt;Performing Statistics in Queries&lt;/strong&gt;
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/v2-89b10c80ff69acdb02494042f55c59d2_1440w.webp" alt="Sample Image 1" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/v2-89b10c80ff69acdb02494042f55c59d2_1440w.webp" alt="Sample Image 1" loading="lazy" /&gt;&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
@@ -695,7 +695,7 @@ The number of data rows resulting from a &lt;code&gt;GROUP BY&lt;/code&gt; group
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;GROUP&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;BY&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;column&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-13_170736.png" alt="Example Problem 4" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-13_170736.png" alt="Example Problem 4" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;In the &lt;code&gt;GROUP BY&lt;/code&gt; grouping syntax, we know that the database first filters the data with &lt;code&gt;WHERE&lt;/code&gt;, and then groups the results. What if we want to filter out a few more rows from the already grouped data?
 A less commonly utilized syntax, the &lt;code&gt;HAVING&lt;/code&gt; syntax, will be employed to resolve this problem; it allows further &lt;code&gt;SELECT&lt;/code&gt; filtering on the post-grouping data.&lt;/p&gt;
 &lt;p&gt;The &lt;code&gt;HAVING&lt;/code&gt; syntax is identical to &lt;code&gt;WHERE&lt;/code&gt;, except the result set it operates on is different. In the case of the small datasets in our examples, &lt;code&gt;HAVING&lt;/code&gt; may not seem very useful, but when your data volume hits the thousands or millions with numerous attributes, it can be of immense help.&lt;/p&gt;
@@ -729,7 +729,7 @@ A less commonly utilized syntax, the &lt;code&gt;HAVING&lt;/code&gt; syntax, wil
 &lt;h4 id="inner-join-inner-connections"&gt;&lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; (Inner) Connections
 &lt;/h4&gt;&lt;p&gt;First, combine the data from two tables together, any data from either table that fails to find a counterpart via ID will be discarded. At this stage, you may envision the post-join data as an aggregation of two tables, where the remaining SQL clauses will continue their execution upon this combination (imagine it&amp;rsquo;s exactly the same as the previous single-table operations).
 Another method for comprehending an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; is to think of an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; as the intersection of two sets.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_142245.png" alt="Example Problem 5" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_142245.png" alt="Example Problem 5" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="outer-join-outer-connections"&gt;&lt;code&gt;OUTER JOIN&lt;/code&gt; Outer Connections
 &lt;/h4&gt;&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -755,10 +755,10 @@ Another method for comprehending an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/cod
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;When executing a connection on Table A to Table B, a &lt;strong&gt;&lt;code&gt;LEFT JOIN&lt;/code&gt;&lt;/strong&gt; retains all elements of A, unaffected by if they match successfully with B, conversely, a &lt;strong&gt;&lt;code&gt;RIGHT JOIN&lt;/code&gt;&lt;/strong&gt; retains all elements present inside B. Concluding, a &lt;strong&gt;&lt;code&gt;FULL JOIN&lt;/code&gt;&lt;/strong&gt; will simultaneously conserve all row items originating from both A and B regardless of achieving any matches.&lt;/p&gt;
 &lt;p&gt;Establishing a 1-to-1 linkage connecting two table schemas reserves A&amp;rsquo;s or B&amp;rsquo;s intrinsic entries, where if a provided column doesn&amp;rsquo;t reside within the opposite table, a &lt;code&gt;NULL&lt;/code&gt; is to fill up the consequential data.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_151348.png" alt="Example Problem 6" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_151348.png" alt="Example Problem 6" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="query-execution-order"&gt;Query Execution Order
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/v2-d414289449f1dcaaa8c81e13de989b57_1440w.webp" alt="Sample Image 2" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/v2-d414289449f1dcaaa8c81e13de989b57_1440w.webp" alt="Sample Image 2" loading="lazy" /&gt;&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt; 1
@@ -823,7 +823,7 @@ Another method for comprehending an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/cod
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;AND&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="k"&gt;OR&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="err"&gt;…&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_203039.png" alt="Example Problem 7" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_203039.png" alt="Example Problem 7" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="modifying-data"&gt;Modifying Data
 &lt;/h2&gt;

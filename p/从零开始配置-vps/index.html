@@ -1,0 +1,533 @@
+<!doctype html><html lang=zh-CN dir=ltr><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=description content="近日，笔者对高质量 LLM 的需求，带来了对高峰期仍能保持稳定的代理、纯净度较高的 IP 地址的需要。所以笔者决定不再用机场服务作主力，转向租用海外 VPS 做个人自用代理。\n"><title>从零开始配置 VPS | 边个濑椰的博客</title><link rel=canonical href=https://blog.kawausococo.top/p/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E9%85%8D%E7%BD%AE-vps/><link rel=preconnect href=https://fonts.googleapis.com><link rel=preconnect href=https://fonts.gstatic.com crossorigin><link rel=preload as=style href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap"><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap"><link rel=stylesheet href=/scss/style.min.e62e09c60ba428a627e03568fa3df938f6a8224f815b5846f00816c17d4a0be4.css><meta property='og:title' content="从零开始配置 VPS | 边个濑椰的博客"><meta property='og:description' content="近日，笔者对高质量 LLM 的需求，带来了对高峰期仍能保持稳定的代理、纯净度较高的 IP 地址的需要。所以笔者决定不再用机场服务作主力，转向租用海外 VPS 做个人自用代理。\n"><meta property='og:url' content='https://blog.kawausococo.top/p/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E9%85%8D%E7%BD%AE-vps/'><meta property='og:site_name' content='边个濑椰的博客'><meta property='og:type' content='article'><meta property='article:section' content='Post'><meta property='article:tag' content='代理'><meta property='article:tag' content='网络'><meta property='article:published_time' content='2026-06-30T15:17:20+08:00'><meta property='article:modified_time' content='2026-07-12T00:49:55+08:00'><meta name=twitter:title content="从零开始配置 VPS | 边个濑椰的博客"><meta name=twitter:description content="近日，笔者对高质量 LLM 的需求，带来了对高峰期仍能保持稳定的代理、纯净度较高的 IP 地址的需要。所以笔者决定不再用机场服务作主力，转向租用海外 VPS 做个人自用代理。\n"><link rel="shortcut icon" href=/img/favicon.png></head><body class=article-page><script>(function(){const e="StackColorScheme";localStorage.getItem(e)||localStorage.setItem(e,"auto")})()</script><script>(function(){const t="StackColorScheme",e=localStorage.getItem(t),n=window.matchMedia("(prefers-color-scheme: dark)").matches===!0;e=="dark"||e==="auto"&&n?document.documentElement.dataset.scheme="dark":document.documentElement.dataset.scheme="light"})()</script><div class="container main-container flex on-phone--column extended"><aside class="sidebar left-sidebar sticky"><button class="hamburger hamburger--spin" type=button id=toggle-menu aria-label>
+<span class=hamburger-box><span class=hamburger-inner></span></span></button><header><figure class=site-avatar><a href=/><img src=/img/avatar.png width=150 height=150 class=site-logo loading=lazy alt=Avatar>
+</a><span class=emoji>🍥</span></figure><div class=site-meta><h1 class=site-name><a href=/>边个濑椰的博客</a></h1><h2 class=site-description>人生如一梦，一梦换须臾，须臾待流年，流年似崆蒙</h2></div></header><ol class=menu-social><li><a href=https://github.com/ottercoconut/ title=GitHub rel=me><svg class="icon icon-tabler icon-tabler-brand-github" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6.0 00-1.3-3.2 4.2 4.2.0 00-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3.0 00-6.2.0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2.0 00-.1 3.2A4.6 4.6.0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a></li></ol><ol class=menu id=main-menu><li><a href=/><svg class="icon icon-tabler icon-tabler-home" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><polyline points="5 12 3 12 12 3 21 12 19 12"/><path d="M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/><path d="M9 21v-6a2 2 0 012-2h2a2 2 0 012 2v6"/></svg>
+<span>首页</span></a></li><li><a href=/archives/><svg class="icon icon-tabler icon-tabler-archive" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><rect x="3" y="4" width="18" height="4" rx="2"/><path d="M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+<span>归档</span></a></li><li><a href=/search/><svg class="icon icon-tabler icon-tabler-search" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><circle cx="10" cy="10" r="7"/><line x1="21" y1="21" x2="15" y2="15"/></svg>
+<span>搜索</span></a></li><li><a href=/links/><svg class="icon icon-tabler icon-tabler-link" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><path d="M10 14a3.5 3.5.0 005 0l4-4a3.5 3.5.0 00-5-5l-.5.5"/><path d="M14 10a3.5 3.5.0 00-5 0l-4 4a3.5 3.5.0 005 5l.5-.5"/></svg>
+<span>友链</span></a></li><li class=menu-bottom-section><ol class=menu><li id=i18n-switch><svg class="icon icon-tabler icon-tabler-language" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 5h7"/><path d="M9 3v2c0 4.418-2.239 8-5 8"/><path d="M5 9c-.003 2.144 2.952 3.908 6.7 4"/><path d="M12 20l4-9 4 9"/><path d="M19.1 18h-6.2"/></svg>
+<select name=language title=language onchange="window.location.href=this.selectedOptions[0].value"><option value=/p/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E9%85%8D%E7%BD%AE-vps/ selected>简体中文</option><option value=/en/>English</option></select></li><li id=dark-mode-toggle><svg class="icon icon-tabler icon-tabler-toggle-left" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><circle cx="8" cy="12" r="2"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>
+<svg class="icon icon-tabler icon-tabler-toggle-right" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><circle cx="16" cy="12" r="2"/><rect x="2" y="6" width="20" height="12" rx="6"/></svg>
+<span></span></li></ol></li></ol></aside><aside class="sidebar right-sidebar sticky"><section class="widget archives"><div class=widget-icon><svg class="icon icon-tabler icon-tabler-hash" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><line x1="5" y1="9" x2="19" y2="9"/><line x1="5" y1="15" x2="19" y2="15"/><line x1="11" y1="4" x2="7" y2="20"/><line x1="17" y1="4" x2="13" y2="20"/></svg></div><h2 class="widget-title section-title"></h2><div class=widget--toc><nav class=toc-nav id=TableOfContents><ol><li><a href=#vps-选购>VPS 选购</a></li><li><a href=#安全性配置>安全性配置</a><ol><li><a href=#ssh-登录>SSH 登录</a></li><li><a href=#改-ssh-默认端口>改 SSH 默认端口</a></li><li><a href=#ufw-配置>ufw 配置</a></li><li><a href=#fail2ban-配置>fail2ban 配置</a></li><li><a href=#自动安全更新>自动安全更新</a></li></ol></li><li><a href=#3x-ui-安装>3x-ui 安装</a><ol><li><a href=#ssh-tunnel-访问面板>SSH Tunnel 访问面板</a></li></ol></li><li><a href=#入站与客户端配置>入站与客户端配置</a><ol><li><a href=#用户配置>用户配置</a></li><li><a href=#入站配置>入站配置</a></li><li><a href=#客户端配置>客户端配置</a></li></ol></li><li><a href=#订阅配置>订阅配置</a><ol><li><a href=#路径配置>路径配置</a></li><li><a href=#clash-配置>Clash 配置</a></li></ol></li><li><a href=#cloudflare-tunnel安全发布订阅>Cloudflare Tunnel：安全发布订阅</a></li><li><a href=#公网-ip-被封后的恢复vless--xhttph3--cloudflare-tunnel>公网 IP 被封后的恢复：VLESS + XHTTP/H3 + Cloudflare Tunnel</a><ol><li><a href=#为什么原-ip-被封后仍然可以使用>为什么原 IP 被封后仍然可以使用</a></li><li><a href=#在-3x-ui-建立-xhttp-入站>在 3x-ui 建立 XHTTP 入站</a></li><li><a href=#复用现有-tunnel并使用独立-hostname>复用现有 Tunnel，并使用独立 hostname</a></li><li><a href=#cloudflare-侧的设置>Cloudflare 侧的设置</a></li><li><a href=#关联现有客户端并供多客户端使用>关联现有客户端并供多客户端使用</a></li><li><a href=#clash-verge-global-extend-script>Clash Verge Global Extend Script</a></li><li><a href=#ech-与-doh隐藏了什么又没有隐藏什么>ECH 与 DoH：隐藏了什么，又没有隐藏什么</a></li></ol></li><li><a href=#性能测试安全边界与故障排查>性能测试、安全边界与故障排查</a><ol><li><a href=#从-h2-到-h3-的实测历程>从 H2 到 H3 的实测历程</a></li><li><a href=#后续性能优化的边界>后续性能优化的边界</a></li><li><a href=#安全边界与可能的-gfw-故障点>安全边界与可能的 GFW 故障点</a></li><li><a href=#故障排查>故障排查</a></li></ol></li><li><a href=#结语>结语</a></li></ol></nav></div></section></aside><main class="main full-width"><article class=main-article><header class=article-header><div class=article-details><header class=article-category><a href=/categories/%E6%8A%80%E6%9C%AF/ style=background-color:#beefd9;color:#0f3d29>技术
+</a><a href=/categories/%E5%AE%9E%E7%94%A8%E6%8A%80%E6%9C%AF/ style=background-color:#c3efbe;color:#143d0f>实用技术</a></header><div class=article-title-wrapper><h2 class=article-title><a href=/p/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E9%85%8D%E7%BD%AE-vps/>从零开始配置 VPS</a></h2></div><footer class=article-meta><div class=inline-meta><svg class="icon icon-tabler icon-tabler-calendar-time" width="56" height="56" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><path d="M11.795 21H5a2 2 0 01-2-2V7a2 2 0 012-2h12a2 2 0 012 2v4"/><circle cx="18" cy="18" r="4"/><path d="M15 3v4"/><path d="M7 3v4"/><path d="M3 11h16"/><path d="M18 16.496V18l1 1"/></svg>
+<time class=article-time--published datetime=2026-06-30T15:17:20+08:00>Tuesday, June 30, 2026</time>
+<svg class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+<time class=article-time--reading></time></div></footer></div></header><aside class=article-toc><details><summary><div class=article-toc-title><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M9 6l6 6-6 6"/></svg>
+<span></span></div></summary><nav class=toc-nav><ol><li><a href=#vps-选购>VPS 选购</a></li><li><a href=#安全性配置>安全性配置</a><ol><li><a href=#ssh-登录>SSH 登录</a></li><li><a href=#改-ssh-默认端口>改 SSH 默认端口</a></li><li><a href=#ufw-配置>ufw 配置</a></li><li><a href=#fail2ban-配置>fail2ban 配置</a></li><li><a href=#自动安全更新>自动安全更新</a></li></ol></li><li><a href=#3x-ui-安装>3x-ui 安装</a><ol><li><a href=#ssh-tunnel-访问面板>SSH Tunnel 访问面板</a></li></ol></li><li><a href=#入站与客户端配置>入站与客户端配置</a><ol><li><a href=#用户配置>用户配置</a></li><li><a href=#入站配置>入站配置</a></li><li><a href=#客户端配置>客户端配置</a></li></ol></li><li><a href=#订阅配置>订阅配置</a><ol><li><a href=#路径配置>路径配置</a></li><li><a href=#clash-配置>Clash 配置</a></li></ol></li><li><a href=#cloudflare-tunnel安全发布订阅>Cloudflare Tunnel：安全发布订阅</a></li><li><a href=#公网-ip-被封后的恢复vless--xhttph3--cloudflare-tunnel>公网 IP 被封后的恢复：VLESS + XHTTP/H3 + Cloudflare Tunnel</a><ol><li><a href=#为什么原-ip-被封后仍然可以使用>为什么原 IP 被封后仍然可以使用</a></li><li><a href=#在-3x-ui-建立-xhttp-入站>在 3x-ui 建立 XHTTP 入站</a></li><li><a href=#复用现有-tunnel并使用独立-hostname>复用现有 Tunnel，并使用独立 hostname</a></li><li><a href=#cloudflare-侧的设置>Cloudflare 侧的设置</a></li><li><a href=#关联现有客户端并供多客户端使用>关联现有客户端并供多客户端使用</a></li><li><a href=#clash-verge-global-extend-script>Clash Verge Global Extend Script</a></li><li><a href=#ech-与-doh隐藏了什么又没有隐藏什么>ECH 与 DoH：隐藏了什么，又没有隐藏什么</a></li></ol></li><li><a href=#性能测试安全边界与故障排查>性能测试、安全边界与故障排查</a><ol><li><a href=#从-h2-到-h3-的实测历程>从 H2 到 H3 的实测历程</a></li><li><a href=#后续性能优化的边界>后续性能优化的边界</a></li><li><a href=#安全边界与可能的-gfw-故障点>安全边界与可能的 GFW 故障点</a></li><li><a href=#故障排查>故障排查</a></li></ol></li><li><a href=#结语>结语</a></li></ol></nav></details></aside><section class=article-content><p>近日，笔者对高质量 LLM 的需求，带来了对高峰期仍能保持稳定的代理、纯净度较高的 IP 地址的需要。所以笔者决定不再用机场服务作主力，转向租用海外 VPS 做个人自用代理。</p><p>折腾的两个月以来，笔者遇到了 VPS 被恶意攻击、IP 地址被封禁等问题。与此同时，网络上，比如 YouTube 的视频教程大多都极简，只能保证用户成功搭建起入站、客户端，但是既缺少对 VPS 本身安全性的保护教程，也容易使用户“知其然而不知其所以然”。当然也不乏新协议、技术相关的内容，比如使用 XHTTP 协议使被封 IP 的 VPS 重焕生机、BBRv3 的介绍等……这些都是笔者所欠缺的知识。</p><p>综上，笔者将从自身的折腾经验出发，分享如何从零开始配置 VPS，主要内容如下：</p><ol><li>VPS 选购</li><li>安全性配置</li><li>3x-ui 安装</li><li>入站与客户端配置</li><li>订阅配置</li><li>Cloudflare Tunnel 安全发布订阅</li><li>公网 IP 被封后的 XHTTP 恢复方案</li><li>ECH、DoH 与 H3 优化</li><li>性能测试、安全边界与故障排查</li></ol><p>此外，笔者最初撰写本博客时，3x-ui 的版本是 v3.4.1。本文记录的是一个特定时间点的配置，3x-ui、Xray、Mihomo 和 XHTTP 本身变化都很快，尤其是客户端字段与协议支持，实际部署前仍应检查官方文档和发布记录。补充XHTTP相关内容时，3x-ui 的版本来到 v3.4.2 。</p><p>参考网站：</p><ul><li><a class=link href=https://www.nodeseek.com target=_blank rel=noopener>NodeSeek 论坛</a></li><li><a class=link href=https://github.com/MHSanaei/3x-ui target=_blank rel=noopener>MHSanaei/3x-ui</a></li><li><a class=link href=https://developers.cloudflare.com/tunnel/ target=_blank rel=noopener>Cloudflare Tunnel 官方文档</a></li><li><a class=link href=https://developers.cloudflare.com/tunnel/advanced/local-management/configuration-file/ target=_blank rel=noopener>Cloudflare Tunnel ingress 配置与验证</a></li><li><a class=link href=https://developers.cloudflare.com/tunnel/troubleshooting/ target=_blank rel=noopener>Cloudflare Tunnel 故障排查</a></li><li><a class=link href=https://developers.cloudflare.com/speed/optimization/protocol/http3/ target=_blank rel=noopener>Cloudflare HTTP/3 官方文档</a></li><li><a class=link href=https://developers.cloudflare.com/ssl/edge-certificates/ech/ target=_blank rel=noopener>Cloudflare ECH 官方文档</a></li><li><a class=link href=https://developers.cloudflare.com/changelog/post/2026-01-27-body-buffering-settings/ target=_blank rel=noopener>Cloudflare Request/Response Body Buffering</a></li><li><a class=link href=https://xtls.github.io/en/config/transports/xhttp.html target=_blank rel=noopener>Xray XHTTP 官方文档</a></li><li><a class=link href=https://github.com/XTLS/Xray-core/discussions/4113 target=_blank rel=noopener>XHTTP: Beyond REALITY / Discussion #4113</a></li><li><a class=link href=https://wiki.metacubex.one/en/config/proxies/transport/ target=_blank rel=noopener>Mihomo XHTTP transport 文档</a></li><li><a class=link href=https://github.com/MetaCubeX/mihomo/releases target=_blank rel=noopener>Mihomo Releases</a></li><li><a class=link href=https://datatracker.ietf.org/doc/rfc9849/ target=_blank rel=noopener>RFC 9849：TLS Encrypted Client Hello</a></li><li><a class=link href=https://www.usenix.org/conference/usenixsecurity25/presentation/zohaib target=_blank rel=noopener>USENIX Security 2025：GFW 的 QUIC SNI 研究</a></li><li><a class=link href=https://www.petsymposium.org/foci/2025/foci-2025-0016.php target=_blank rel=noopener>FOCI 2025：ECH 与加密 DNS 研究</a></li></ul><h2 id=vps-选购>VPS 选购</h2><p>这篇博客并非广告，VPS 提供商的来源为 NodeSeek 以及 LLM 的输出（多为 ChatGPT）。笔者在选购的时候，主要是找带有三网优化（TRI）的 VPS 服务，比如 BandwagonHost、DMIT、GigsGigsCloud、Vmiss 和 Hostdare 等一系列 VPS 提供商，它们的价格、地区均有差异。对于本地用户来说，首先要关注的就是 VPS 的线路，大致有以下几种：</p><ul><li>TRI 在 VPS 商家语境里通常是 Tri-network optimized 的缩写，即“三网优化”。它不是某个运营商的正式线路名称，而是套餐命名方式。一般表示电信、联通、移动三家分别尽量走较优路径，例如电信走 CN2 GIA，联通走 9929 或 4837 优化，移动走 CMI/CMIN2。</li><li>CN2 常见于电信方向，常见分类有 CN2 GT 和 CN2 GIA。GIA，即 Global Internet Access，通常比 GT 更高端，价格更贵，低峰和晚高峰的稳定性也通常更好。</li><li>9929 通常指联通 AS9929，也常被称为联通精品网、CUII，是一类走联通优质国际链路的线路标识。相比联通普通骨干网 AS4837，9929 一般更适合对联通用户优化，常见于香港、日本、美国西海岸等面向本地三网优化的 VPS。</li><li>4837 通常指联通普通骨干网 AS4837，也常被称为 169 骨干网。它覆盖面广、成本相对低，但国际方向在高峰期更容易受到拥塞影响。</li><li>CMI 通常指移动国际线路，常见 AS 号是 AS58453；CMIN2 则是近年 VPS 圈里常见的移动高端线路说法，常与 AS58807 相关。对于移动用户，CMI/CMIN2 的体验往往比绕路国际 BGP 更稳定。</li></ul><p>不同 VPS 的服务详情，节点速率、延迟等数据，均可以通过搜索引擎查阅到，笔者不多赘述。
+此外，两个月前笔者挑选 VPS 时，就有优质线路服务短缺的问题，比如 DMIT，笔者观察了许久，时至今日多数产品也都是 &ldquo;Out of stock&rdquo; 的状态，其他提供商也是同理（除了配置比较豪华的服务）。现在看来当时能搞到一台 VPS 用到现在，大概是运气好吧。</p><p>成功付款后，通常会被分配到一台 VPS 供我们折腾。操作系统的选择个人认为区别不大，管理界面大致如下：</p><p><img src=/uploads/posts/vps-config/Screenshot_2026-06-30_at_16.07.08.png alt loading=lazy></p><p>通常这里会有最为重要的 VPS IP 信息，以及一些基本的管理功能。</p><h2 id=安全性配置>安全性配置</h2><p>开机后，第一步就是基本的安全性配置，避免被恶意攻击。
+笔者在前几天遭遇了一次，原因是因为偷懒没有禁用密码登录，<code>fail2ban</code> 的规则也没设置好，于是在被攻击了长达 1 个小时后，IP 也被封了（可能是巧合）。这还是在 IP 被封以后，观察到 CPU 利用率一段时间内竟然持续 100%，才发现的。</p><p>首先，通过 SSH 和提供商给出的初始 root 账户连接到 VPS 上（使用提供商的 VNC console 也可以），执行下面的命令进行软件的更新，以及必要的 <code>ufw</code> 和 <code>fail2ban</code> 的安装：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>apt update <span class=o>&amp;&amp;</span> apt full-upgrade -y
+</span></span><span class=line><span class=cl>apt install -y sudo curl wget vim git ufw fail2ban
+</span></span></code></pre></td></tr></table></div></div><h3 id=ssh-登录>SSH 登录</h3><p>出于历史教训，应尽早关闭密码登录，仅保留 SSH 密钥登录方式。笔者使用了 VPS 官方控制台提供的 OpenSSH 配置功能，它会自动生成好密钥文件到 VPS 中，并关闭密码登录，我需要做的只是把密钥文件配置到客户端的机器上，以便于访问。</p><p>切换到客户端机器的用户目录下，找到（或者创建）<code>.ssh</code> 目录，存放生成的密钥文件，文件名随意。
+之后再创建（或编辑）一个名为 <code>config</code> 的文件，需要新增内容样式如下：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>Host vps                            # 本地别名（以后 ssh vps）
+</span></span><span class=line><span class=cl>    HostName 1.2.3.4                # VPS 的 IP 或域名
+</span></span><span class=line><span class=cl>    User root                       # 登录用户名
+</span></span><span class=line><span class=cl>    IdentityFile ~/.ssh/id_ed25519  # 私钥路径
+</span></span><span class=line><span class=cl>    IdentitiesOnly yes              # 强制只用该密钥，避免 SSH 自动尝试其他 key
+</span></span></code></pre></td></tr></table></div></div><p>如果要自己生成密钥文件的话，那么流程略有不同，且 VPS 上也要进行对应操作。首先，在客户端机器上生成一个随机密钥：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ssh-keygen -t ed25519
+</span></span></code></pre></td></tr></table></div></div><p>把公钥复制到 VPS 上：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>mkdir -p ~/.ssh
+</span></span><span class=line><span class=cl>nano ~/.ssh/authorized_keys <span class=c1># 把生成好的密钥复制进去</span>
+</span></span><span class=line><span class=cl>chmod <span class=m>600</span> ~/.ssh/authorized_keys
+</span></span><span class=line><span class=cl>chmod <span class=m>700</span> ~/.ssh
+</span></span></code></pre></td></tr></table></div></div><p>禁用密码登录：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>nano /etc/ssh/sshd_config
+</span></span></code></pre></td></tr></table></div></div><p>找到以下字段并修改为：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>PermitRootLogin prohibit-password
+</span></span><span class=line><span class=cl>PasswordAuthentication no
+</span></span><span class=line><span class=cl>KbdInteractiveAuthentication no
+</span></span><span class=line><span class=cl>PubkeyAuthentication yes
+</span></span></code></pre></td></tr></table></div></div><p>最后重启一下服务：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>systemctl reload ssh
+</span></span></code></pre></td></tr></table></div></div><h3 id=改-ssh-默认端口>改 SSH 默认端口</h3><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>nano /etc/ssh/sshd_config
+</span></span></code></pre></td></tr></table></div></div><p>在其中找到 <code>Port</code> 字段，默认值通常是 22，我们把它改成非默认值。
+改好后，在客户端机器的 <code>~/.ssh/</code> 下也进行修改（或添加）<code>Port</code> 字段为相应的值。</p><h3 id=ufw-配置>ufw 配置</h3><p>一开始的时候，我们安装过了 <code>ufw</code>，所以先检查一下其状态：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ufw status
+</span></span></code></pre></td></tr></table></div></div><p>输出应该是 <code>inactive</code>，不过这不影响我们继续配置。首先，设置其默认策略：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ufw default deny incoming  <span class=c1># 拒绝所有入站连接（安全默认）</span>
+</span></span><span class=line><span class=cl>ufw default allow outgoing <span class=c1># 允许所有出站连接（系统正常联网）</span>
+</span></span></code></pre></td></tr></table></div></div><p>接下来，要放行 SSH 连接的端口和 Web 入站的端口：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ufw allow 22/tcp <span class=c1># 默认值是 22，但应该填我们之前修改好的值</span>
+</span></span><span class=line><span class=cl>ufw allow 443/tcp
+</span></span><span class=line><span class=cl>ufw allow 443/udp <span class=c1># 只在真正部署 Hysteria2 或其他公网 UDP 服务时开放</span>
+</span></span></code></pre></td></tr></table></div></div><p>这里需要额外说明：后文的 XHTTP + Cloudflare Tunnel 不要求 VPS 公网开放 <code>443/udp</code>，也不要求 Xray 监听公网 UDP。它的 H3 终止在 Cloudflare 边缘，VPS 上的 <code>cloudflared</code> 主动建立出站 Tunnel，再通过本机 TCP 回源到 Xray。没有实际部署 Hysteria2 等公网 UDP 服务时，就不要为了“可能会用”而提前开放端口。</p><p>最后，开启 <code>ufw</code>，并检查记录是否正确：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ufw <span class=nb>enable</span>
+</span></span><span class=line><span class=cl>ufw status verbose
+</span></span></code></pre></td></tr></table></div></div><h3 id=fail2ban-配置>fail2ban 配置</h3><p>在完成 SSH 和防火墙基础加固之后，下一步是启用 <code>fail2ban</code> 来防止暴力破解 SSH 登录。</p><p>首先确认 <code>fail2ban</code> 是否已经安装并运行：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>systemctl status fail2ban
+</span></span></code></pre></td></tr></table></div></div><p>检查完成后，启用并启动服务：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>systemctl <span class=nb>enable</span> fail2ban
+</span></span><span class=line><span class=cl>systemctl start fail2ban
+</span></span></code></pre></td></tr></table></div></div><p>接下来配置 SSH 防护规则。建议不要直接修改默认配置文件，而是在 <code>jail.d</code> 目录下新增配置：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>nano /etc/fail2ban/jail.d/sshd.local
+</span></span></code></pre></td></tr></table></div></div><p>写入以下内容：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>[sshd]
+</span></span><span class=line><span class=cl>enabled = true
+</span></span><span class=line><span class=cl>backend = systemd
+</span></span><span class=line><span class=cl>port = ssh
+</span></span><span class=line><span class=cl>maxretry = 3   # 最多尝试三次
+</span></span><span class=line><span class=cl>findtime = 10m # 10 分钟之内
+</span></span><span class=line><span class=cl>bantime = 12h  # 封禁时间
+</span></span></code></pre></td></tr></table></div></div><p>如果你修改过 SSH 端口，需要同步更新 <code>port</code> 字段，例如：<code>port = 2222</code></p><p>配置完成后，重启 fail2ban 使其生效：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>systemctl restart fail2ban
+</span></span></code></pre></td></tr></table></div></div><p>然后检查 SSH jail 是否正常运行：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>fail2ban-client status
+</span></span><span class=line><span class=cl>fail2ban-client status sshd
+</span></span></code></pre></td></tr></table></div></div><p>最后确认日志中已经开始记录失败登录尝试即可，说明防护已经生效。</p><h3 id=自动安全更新>自动安全更新</h3><p>用于自动安装系统安全更新，减少 VPS 暴露时间窗口。</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>apt install -y unattended-upgrades apt-listchanges
+</span></span><span class=line><span class=cl>dpkg-reconfigure --priority<span class=o>=</span>low unattended-upgrades
+</span></span></code></pre></td></tr></table></div></div><p>检查是否启用：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>cat /etc/apt/apt.conf.d/20auto-upgrades
+</span></span></code></pre></td></tr></table></div></div><p>测试运行：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>unattended-upgrade --dry-run --debug
+</span></span></code></pre></td></tr></table></div></div><h2 id=3x-ui-安装>3x-ui 安装</h2><p>使用官方脚本安装 3x-ui 面板：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>bash &lt;<span class=o>(</span>curl -Ls https://raw.githubusercontent.com/mhsanaei/3x-ui/master/install.sh<span class=o>)</span>
+</span></span></code></pre></td></tr></table></div></div><p>安装器会生成随机用户名、密码和 Web Base Path，端口可以手动指定，也可以随机生成。这些信息在第一次登录前一定要保留好，因为登录到面板上之后，这些都可以修改。格式大致如下：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>Username:
+</span></span><span class=line><span class=cl>Password:
+</span></span><span class=line><span class=cl>Port:
+</span></span><span class=line><span class=cl>WebBasePath:
+</span></span><span class=line><span class=cl>Access URL:
+</span></span></code></pre></td></tr></table></div></div><p>之后，脚本会询问证书方式：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>1. Let&#39;s Encrypt for Domain
+</span></span><span class=line><span class=cl>2. Let&#39;s Encrypt for IP Address
+</span></span><span class=line><span class=cl>3. Custom SSL Certificate
+</span></span><span class=line><span class=cl>4. Skip SSL
+</span></span></code></pre></td></tr></table></div></div><p>多数教程在这里会让用户选择 1，去分配一个域名给 3x-ui 面板，便于在公网直接通过这个域名访问，笔者第一次安装时也是这样做的。</p><p>但是现在我认为没有必要，或者说暴露到公网上有一定风险，所以选择了 &ldquo;4. Skip SSL&rdquo;，后续通过 SSH Tunnel 来访问面板。</p><p>之后脚本会询问是否绑定到 127.0.0.1，输入：y (yes)</p><p>后续检查：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ss -lntp <span class=p>|</span> grep x-ui
+</span></span></code></pre></td></tr></table></div></div><p>如果上一步选择了 &ldquo;4. Skip SSL&rdquo;，输出结果应该是：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>127.0.0.1:面板端口
+</span></span></code></pre></td></tr></table></div></div><p>或者是：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>0.0.0.0:面板端口
+</span></span></code></pre></td></tr></table></div></div><p>安装成功之后，检查运行状态：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>systemctl status x-ui --no-pager
+</span></span><span class=line><span class=cl>systemctl is-enabled x-ui
+</span></span></code></pre></td></tr></table></div></div><h3 id=ssh-tunnel-访问面板>SSH Tunnel 访问面板</h3><p>在客户端机器运行：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ssh -i ~/.ssh/你的私钥 <span class=se>\
+</span></span></span><span class=line><span class=cl>  -p 你的 SSH 端口 <span class=se>\
+</span></span></span><span class=line><span class=cl>  -N <span class=se>\
+</span></span></span><span class=line><span class=cl>  -L 2222:127.0.0.1:面板端口 <span class=se>\
+</span></span></span><span class=line><span class=cl>  root@你的 VPS 公网 IP
+</span></span></code></pre></td></tr></table></div></div><p>或者修改 <code>~/.ssh/config</code>，实现 SSH 连接和隧道建立的一举两得：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>Host vps
+</span></span><span class=line><span class=cl>    HostName 1.2.3.4
+</span></span><span class=line><span class=cl>    User root
+</span></span><span class=line><span class=cl>    IdentityFile ~/.ssh/id_ed25519
+</span></span><span class=line><span class=cl>    IdentitiesOnly yes
+</span></span><span class=line><span class=cl>    LocalForward 面板端口号 127.0.0.1:面板端口号 # 新增字段用于建立隧道
+</span></span></code></pre></td></tr></table></div></div><h2 id=入站与客户端配置>入站与客户端配置</h2><p><img src=/uploads/posts/vps-config/Screenshot_2026-06-30_at_19.52.05.png alt loading=lazy></p><h3 id=用户配置>用户配置</h3><p>登录后，我建议先在左侧栏的 “面板设置” -> “安全设定” -> “管理员凭据” 中，把用户名和密码进行更换。</p><h3 id=入站配置>入站配置</h3><p>之后，找到 “入站” -> “新建入站”，这是搭建代理服务的第一步：</p><ol><li>我们先建立一个 VLESS + TCP + REALITY 的入站，“基础配置” 页中，“备注”随意（最好不留空），“协议”选择 “vless”。
+如果之前安装面板时，给它分配了域名，那么“分享地址策略”不用更改；如果没有，那么“分享地址策略”要改为“自定义”，并在“自定义分享地址”中填写 VPS 的 IP。
+“端口”改为 443。</li><li>“传输” 页，“传输”项保持默认的 “RAW” 不变即可（即 TCP）。</li><li>“安全” 页，“安全”项选择 “REALITY”。
+“目标”栏，可以像多数教程那样，填一个大型网站的域名，比如 &ldquo;<a class=link href=https://www.microsoft.com target=_blank rel=noopener>www.microsoft.com</a>:443&rdquo;，同时“SNI”栏和“目标”保持一致，填 &ldquo;<a class=link href=https://www.microsoft.com target=_blank rel=noopener>www.microsoft.com</a>&rdquo;。
+或者说去筛选一下域名，而不是随便填，原因如下：<ul><li>REALITY 的目标域名不是随便拿来“装样子”的，它参与服务端对外握手特征的构造，也要求你的 VPS 到这个目标站能正常建立 TLS 1.3 / h2 连接。</li><li>所以不能无脑填大网站：大网站往往有复杂 CDN、区域策略、TLS 策略差异。某个域名在你本地能访问，不代表从 VPS 所在机房访问也正常。</li><li>更合理的做法是结合 VPS 的物理位置和网络出口，选一个从 VPS 访问稳定、延迟较低、支持 TLS 1.3 和 h2、不会跳转异常的目标站。简单说：REALITY 目标域名要按“VPS 视角”测试，而不是按“用户浏览器视角”随便填。比如 VPS 的物理位置在日本，那么这里填微软的域名，显得非常假，因为微软在本地也有可用的服务节点，不需要用户特意访问一个日本的 IP。</li></ul></li><li>最后下滑，选择 “创建”，第一个入站就创建好了。</li></ol><h3 id=客户端配置>客户端配置</h3><p>接着，我们还需要创建 “客户端”，虽然 VPS 的用途一般是个人自用，但是不同的设备也可以安排不同的客户端，便于管理。找到 “客户端” -> “添加客户端”：</p><ol><li>“基本” 页，只需在 “关联入站” 项，选择对应的“入站”即可，其他的配置项按需更改。</li><li>“凭据” 页，只需在 &ldquo;Flow&rdquo; 项，选择 &ldquo;xtls-rprx-vision&rdquo; 即可，其他的配置项无需修改。</li><li>选择 “创建”，客户端就配置完毕了。</li></ol><p>理论上来讲，如果安装面板时分配了域名，那么现在只要点击 “客户端信息”，复制订阅链接到客户端，就算成功了。
+但是订阅设置还有几项有待调整。</p><h2 id=订阅配置>订阅配置</h2><h3 id=路径配置>路径配置</h3><p>“面板设置” -> “订阅设置” -> “常规”，找到 “URL 路径” 项进行修改（这也是面板建议我们修改的，从而保证安全性），笔者是生成了一个 “CSPRNG 随机数”，改掉了原本的 “/sub/”，但具体改成什么都可以，只要能保证其安全。</p><h3 id=clash-配置>Clash 配置</h3><p>由于笔者用的客户端都是 Clash 系的，所以在此提及一下。</p><ol><li>确认 “面板设置” -> “订阅设置” -> “常规” 中的 “Clash / Mihomo 订阅” 是开启状态。</li><li>“面板设置” -> &ldquo;Sub Formats&rdquo; -> “常规”，找到 “Clash URL 路径” 进行修改，和上面路径配置同理。</li><li>“面板设置” -> “订阅设置” -> &ldquo;Clash / Mihomo&rdquo;，开启 “启用路由” 项，然后填写下面的 “全局路由规则”。</li></ol><p>路由规则的作用是分流：需要代理的服务走 VPS，例如 OpenAI、GitHub、Google；本来就能直连且更快的流量直接走本地网络。这样延迟更低、VPS 流量消耗更少，也更不容易触发网站风控。国内网站、本地局域网、银行/政务/支付、部分游戏和 CDN，如果都走 VPS，可能变慢、风控、定位异常，甚至访问失败。像 NAS、路由器、打印机这类内网地址更不应该走代理。</p><p>具体 “全局路由规则” 该填什么，笔者给出 ChatGPT 生成的模板：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span><span class=lnt>22
+</span><span class=lnt>23
+</span><span class=lnt>24
+</span><span class=lnt>25
+</span><span class=lnt>26
+</span><span class=lnt>27
+</span><span class=lnt>28
+</span><span class=lnt>29
+</span><span class=lnt>30
+</span><span class=lnt>31
+</span><span class=lnt>32
+</span><span class=lnt>33
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-yaml data-lang=yaml><span class=line><span class=cl><span class=c># 1. 私网 / 广告</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,private,DIRECT</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOIP,private,DIRECT,no-resolve</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,category-ads-all,REJECT</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=c># 2. AI / Agent 显式代理</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,openai,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>DOMAIN-SUFFIX,openai.com,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>DOMAIN-SUFFIX,chatgpt.com,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>DOMAIN-SUFFIX,oaistatic.com,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>DOMAIN-SUFFIX,oaiusercontent.com,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>DOMAIN-SUFFIX,anthropic.com,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>DOMAIN-SUFFIX,claude.ai,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>DOMAIN-SUFFIX,githubcopilot.com,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>DOMAIN-SUFFIX,copilot.microsoft.com,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=c># 3. 常用代理</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,google,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,github,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,youtube,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,telegram,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOIP,telegram,PROXY,no-resolve</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,twitter,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,gfw,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,geolocation-!cn,PROXY</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=c># 4. 国内直连</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,apple-cn,DIRECT</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,microsoft@cn,DIRECT</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,steam@cn,DIRECT</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,category-games@cn,DIRECT</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOSITE,cn,DIRECT</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=l>GEOIP,CN,DIRECT,no-resolve</span><span class=w>
+</span></span></span></code></pre></td></tr></table></div></div><h2 id=cloudflare-tunnel安全发布订阅>Cloudflare Tunnel：安全发布订阅</h2><p>如果和笔者一样，没有给面板配置域名的话，经过了上述一系列操作，订阅现在仍然无法从公网获取。接下来，我们为订阅服务创建 Cloudflare Tunnel，保证订阅正常的获取和更新。当然，面板还是不会暴露给公网的，代理入站还是走 VPS IP 443 端口。</p><p>首先，更改 “面板设置” -> “订阅设置” -> “常规” 下的 “监听端口”，默认是 2096。</p><p>安装 Cloudflare 服务：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>apt install -y cloudflared  <span class=c1># 安装 cloudflared</span>
+</span></span><span class=line><span class=cl>cloudflared tunnel login    <span class=c1># 登录 Cloudflare</span>
+</span></span></code></pre></td></tr></table></div></div><p>这里会输出一个链接，我们复制到浏览器，完成 Cloudflare 的登录。</p><p>接着，创建隧道，这里仍然需要用到域名：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>cloudflared tunnel create xui-sub                       <span class=c1># xui-sub 是示例隧道名</span>
+</span></span><span class=line><span class=cl>cloudflared tunnel route dns xui-sub &lt;SUB_HOST&gt;         <span class=c1># 给订阅域名创建 DNS 路由</span>
+</span></span></code></pre></td></tr></table></div></div><p>然后写 <code>/etc/cloudflared/config.yml</code>：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-yaml data-lang=yaml><span class=line><span class=cl><span class=nt>tunnel</span><span class=p>:</span><span class=w> </span><span class=l>你的-tunnel-id</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=nt>credentials-file</span><span class=p>:</span><span class=w> </span><span class=l>/etc/cloudflared/你的-tunnel-id.json</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=nt>ingress</span><span class=p>:</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span>- <span class=nt>hostname</span><span class=p>:</span><span class=w> </span><span class=l>&lt;SUB_HOST&gt;</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>    </span><span class=nt>path</span><span class=p>:</span><span class=w> </span><span class=l>/clash/.*</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>    </span><span class=nt>service</span><span class=p>:</span><span class=w> </span><span class=l>http://127.0.0.1:2096</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span>- <span class=nt>hostname</span><span class=p>:</span><span class=w> </span><span class=l>&lt;SUB_HOST&gt;</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>    </span><span class=nt>service</span><span class=p>:</span><span class=w> </span><span class=l>http_status:404</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span>- <span class=nt>service</span><span class=p>:</span><span class=w> </span><span class=l>http_status:404</span><span class=w>
+</span></span></span></code></pre></td></tr></table></div></div><p>这里最关键的是：第一条只匹配 <code>/clash/.*</code>，其他路径全部 404。Cloudflare Tunnel 的 <code>ingress</code> 规则按顺序匹配；
+没有 <code>path</code> 的 <code>hostname</code> 规则会匹配该域名下所有路径，所以 404 兜底必须放在订阅规则后面。
+Cloudflare 官方文档也说明 <code>ingress rules</code> 会按顺序匹配，并要求最后配置兜底规则。</p><p>验证配置：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>cloudflared --config /etc/cloudflared/config.yml tunnel ingress validate
+</span></span><span class=line><span class=cl>cloudflared --config /etc/cloudflared/config.yml tunnel ingress rule https://&lt;SUB_HOST&gt;/clash/&lt;CLASH_BASEURL&gt;
+</span></span><span class=line><span class=cl>cloudflared --config /etc/cloudflared/config.yml tunnel ingress rule https://&lt;SUB_HOST&gt;/anything
+</span></span></code></pre></td></tr></table></div></div><p>期望输出：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>/clash/test  → http://127.0.0.1:2096    # 默认端口是 2096
+</span></span><span class=line><span class=cl>/anything    → http_status:404
+</span></span></code></pre></td></tr></table></div></div><p>最后安装为服务并启动：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>cloudflared --config /etc/cloudflared/config.yml service install
+</span></span><span class=line><span class=cl>systemctl <span class=nb>enable</span> --now cloudflared
+</span></span><span class=line><span class=cl>systemctl status cloudflared --no-pager
+</span></span></code></pre></td></tr></table></div></div><p>如果还想更加安全，限制对订阅前缀的高频扫描，那么需要在 Cloudflare 的 &ldquo;Security&rdquo; -> &ldquo;Security Rules&rdquo; -> &ldquo;Rate limiting rules&rdquo; 中填写相应的规则，比如：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>(http.host eq &#34;sub.example.com&#34; and starts_with(http.request.uri.path, &#34;/clash/&#34;))
+</span></span></code></pre></td></tr></table></div></div><p>这一条 Tunnel 只负责发布订阅，不能和后面的代理 Tunnel 混为一谈。它把极少数订阅路径转发到 3x-ui 的订阅服务，面板管理端口依然只通过 SSH Tunnel 访问；真正承载 VLESS + XHTTP 流量的是另一个独立 hostname 和本机端口。</p><h2 id=公网-ip-被封后的恢复vless--xhttph3--cloudflare-tunnel>公网 IP 被封后的恢复：VLESS + XHTTP/H3 + Cloudflare Tunnel</h2><p>前面的 RAW + REALITY 入站有一个很直接的问题：客户端必须先找到 VPS 的公网 IP。但是，如果 IP 被 GFW 或是其他原因封禁，还是可以解救的。</p><p>一般来说 SSH、Xray 和 VPS 的出站网络都不会坏，真正断掉的只是从客户端到 VPS 的入口。既然旧入口走不通，那么可以换一个入口，让客户端先连接 Cloudflare，再由 Cloudflare 把请求送回 VPS。</p><h3 id=为什么原-ip-被封后仍然可以使用>为什么原 IP 被封后仍然可以使用</h3><p>整个连接过程大致如下：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span><span class=lnt>7
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>Mihomo
+</span></span><span class=line><span class=cl>  → H3/QUIC + ECH
+</span></span><span class=line><span class=cl>  → Cloudflare 边缘
+</span></span><span class=line><span class=cl>  → Cloudflare Tunnel QUIC
+</span></span><span class=line><span class=cl>  → VPS 上的 cloudflared
+</span></span><span class=line><span class=cl>  → HTTP/TCP 回源到 127.0.0.1:44433
+</span></span><span class=line><span class=cl>  → Xray
+</span></span></code></pre></td></tr></table></div></div><p>这张图看起来像是整条线路都在跑 H3，其实不是，这里把它们分清：</p><ol><li>Mihomo 到 Cloudflare 使用 H3，也就是基于 QUIC 的 HTTP/3。</li><li>Cloudflare 再通过 Tunnel 把请求交给 VPS 上的 <code>cloudflared</code>。Tunnel 自己也可以使用 QUIC，但它和第一段不是同一条连接。</li><li>到了 VPS 内部，<code>cloudflared</code> 只需要访问 <code>127.0.0.1:44433</code>，这里仍然是普通的 HTTP/TCP。</li></ol><p>Cloudflare 目前不支持 HTTP/3 回源，所以没有必要为了这套方案去开启 x-ui 里的 QUIC Params。Xray 监听 <code>127.0.0.1:44433/TCP</code> 反而是正确的。如果回源协议写错，Cloudflare 还可能返回 502；如果绕开 Tunnel，把 Xray 的 UDP 端口直接开放到公网，又会重新依赖已经无法连接的 VPS IP。</p><h3 id=在-3x-ui-建立-xhttp-入站>在 3x-ui 建立 XHTTP 入站</h3><p>笔者没有删除原来的 RAW + REALITY 入站，而是另外新建一条 XHTTP 入站。这样做比较方便：旧线路还能用的时候继续保留，出了问题也不会因为改动太多而无从排查。</p><p>面板里的选项很多，不过这次真正需要修改的主要是下面这些。其余不确定的实验性参数，先保持默认即可：</p><div class=table-wrapper><table><thead><tr><th>字段</th><th>配置</th></tr></thead><tbody><tr><td>协议</td><td><code>VLESS</code></td></tr><tr><td>Listen</td><td><code>127.0.0.1</code></td></tr><tr><td>本地端口</td><td><code>44433</code>（示例，可自定义）</td></tr><tr><td>Transport</td><td><code>XHTTP</code></td></tr><tr><td>Host</td><td><code>&lt;XHTTP_HOST></code></td></tr><tr><td>Path</td><td>128-bit CSPRNG 随机路径</td></tr><tr><td>Mode</td><td><code>packet-up</code></td></tr><tr><td>Padding</td><td><code>100-1000</code></td></tr><tr><td>Uplink HTTP method</td><td><code>POST</code></td></tr><tr><td>服务端 XMUX</td><td>关闭</td></tr><tr><td>x-ui QUIC Params</td><td>关闭</td></tr><tr><td>Flow</td><td><code>xtls-rprx-vision</code></td></tr><tr><td>VLESS Encryption</td><td>由面板成对生成服务端 <code>decryption</code> 与订阅端 <code>encryption</code></td></tr></tbody></table></div><p>其中 Path 可以理解为这条 XHTTP 入站的一道隐藏入口。它不应该使用日期、用户名或者几个能猜到的单词。如果不用面板自带的 CSPRNG，可以在本地运行：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>python3 -c <span class=s1>&#39;import secrets; print(&#34;/&#34; + secrets.token_hex(16))&#39;</span>
+</span></span></code></pre></td></tr></table></div></div><p>这条命令会生成 16 个随机字节，也就是 128-bit 的随机值。只需要生成一次，然后分别填进服务端和客户端。（Path、UUID 和完整的 VLESS Encryption 字符串都不要出现在公开截图或日志中。）</p><p>VLESS Encryption 在面板里分成服务端的 <code>decryption</code> 和订阅端的 <code>encryption</code>。这两个值是一对，应由面板同时生成，不能从其他节点复制一个过来，也不要手工截掉其中一部分。脚本只会修改 H3、ECH 和 XMUX 等运行参数，不会替我们生成这些凭据。</p><p>还有一个容易看糊涂的地方：XHTTP 入站的安全层这里使用 <code>none</code>，客户端节点却要开启 TLS。原因是 TLS 到 Cloudflare 就结束了，Cloudflare 后面通过已有的加密 Tunnel 回到 VPS，并不等于后半段在公网明文传输。</p><h3 id=复用现有-tunnel并使用独立-hostname>复用现有 Tunnel，并使用独立 hostname</h3><p>前面已经为订阅服务建立过 Tunnel，所以不需要再安装一套 <code>cloudflared</code>。可以继续使用原来的 Tunnel，只为 XHTTP 增加一个独立 hostname。笔者这里把订阅域名记作 <code>&lt;SUB_HOST></code>，把 XHTTP 域名记作 <code>&lt;XHTTP_HOST></code>，两者用途不同，不要混用。</p><p>在已有的 <code>/etc/cloudflared/config.yml</code> 中加入 XHTTP 规则，同时保留订阅路径限制和最后的 404：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-yaml data-lang=yaml><span class=line><span class=cl><span class=nt>tunnel</span><span class=p>:</span><span class=w> </span><span class=l>&lt;TUNNEL_ID&gt;</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=nt>credentials-file</span><span class=p>:</span><span class=w> </span><span class=l>/etc/cloudflared/&lt;TUNNEL_ID&gt;.json</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=nt>ingress</span><span class=p>:</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span>- <span class=nt>hostname</span><span class=p>:</span><span class=w> </span><span class=l>&lt;XHTTP_HOST&gt;</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>    </span><span class=nt>service</span><span class=p>:</span><span class=w> </span><span class=l>http://127.0.0.1:44433</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span>- <span class=nt>hostname</span><span class=p>:</span><span class=w> </span><span class=l>&lt;SUB_HOST&gt;</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>    </span><span class=nt>path</span><span class=p>:</span><span class=w> </span><span class=l>/clash/.*</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>    </span><span class=nt>service</span><span class=p>:</span><span class=w> </span><span class=l>http://127.0.0.1:2096</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span>- <span class=nt>hostname</span><span class=p>:</span><span class=w> </span><span class=l>&lt;SUB_HOST&gt;</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>    </span><span class=nt>service</span><span class=p>:</span><span class=w> </span><span class=l>http_status:404</span><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>
+</span></span></span><span class=line><span class=cl><span class=w>  </span>- <span class=nt>service</span><span class=p>:</span><span class=w> </span><span class=l>http_status:404</span><span class=w>
+</span></span></span></code></pre></td></tr></table></div></div><p>然后为 <code>&lt;XHTTP_HOST></code> 单独创建 DNS 路由：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>cloudflared tunnel route dns &lt;TUNNEL_ID&gt; &lt;XHTTP_HOST&gt;
+</span></span><span class=line><span class=cl>cloudflared --config /etc/cloudflared/config.yml tunnel ingress validate
+</span></span><span class=line><span class=cl>cloudflared --config /etc/cloudflared/config.yml tunnel ingress rule https://&lt;XHTTP_HOST&gt;/
+</span></span><span class=line><span class=cl>systemctl restart cloudflared
+</span></span></code></pre></td></tr></table></div></div><p>这里的顺序不能随意调整。<code>cloudflared</code> 会从第一条开始往下匹配，最后一条 404 用来接住其他所有请求。3x-ui 的管理端口不应加入这里，它继续通过 SSH Tunnel 访问就好。</p><p>配置完成后，如果直接在浏览器里打开 XHTTP 域名，看到 404 不用马上怀疑 Tunnel 坏了。普通浏览器请求没有正确的 Path、UUID 和 XHTTP 请求结构，本来就不是一次有效连接。</p><h3 id=cloudflare-侧的设置>Cloudflare 侧的设置</h3><p>Cloudflare 这边实际要改的内容不多。首先在 Speed 的 Protocol Optimization 中开启 HTTP/3。然后建立一条只匹配 XHTTP hostname 的 Configuration Rule，把 Request Body Buffering 和 Response Body Buffering 都设为 <code>None</code>。</p><p>所谓 Buffering，可以理解成 Cloudflare 是否先把请求或响应攒一部分，再继续转发。普通网页这么做便于安全检查，但 XHTTP 需要持续传输数据，等待缓冲反而可能拖慢连接。所以这里关闭缓冲，但只对 XHTTP hostname 生效，不能直接套到整个 Zone。</p><p>同理，也不要给这个 hostname 添加 Cloudflare Access 登录页、Managed Challenge 或太激进的 Bot/WAF 规则。XHTTP 客户端不是浏览器，不会点击登录按钮，也无法完成网页挑战，结果往往是把自己的连接一起拦住。</p><h3 id=关联现有客户端并供多客户端使用>关联现有客户端并供多客户端使用</h3><p>新建入站以后，还要把客户端关联进来。笔者最初差点在新入站里重新创建一批用户，后来发现 3x-ui 可以直接把已有客户端附加到另一条入站。这样既不需要复制 UUID，也不用更换原来的订阅链接；客户端刷新订阅后，会同时看到旧 Reality 节点和新 XHTTP 节点。</p><p>每个客户需要完成以下步骤：</p><ol><li>被附加到 XHTTP 入站。</li><li>继续使用自己的订阅链接。</li><li>刷新订阅，取得属于自己的 UUID、Path、Flow 和完整 VLESS Encryption 字段。</li><li>在 Clash Verge Rev 中安装后文的 Global Extend Script。</li><li>使用支持 XHTTP/H3、ECH、<code>reuse-settings</code> 和 VLESS Encryption 的新版 Mihomo。</li></ol><p>这里又踩到一个坑：笔者自己的设备已经可以连接，但是在其他客户端上使用同一套处理方法时却一直失败。起初怀疑过 VPS、UUID 和入站关联，最后发现只是那些设备的 Mihomo 内核太旧。</p><p>从发布记录来看，<code>reuse-settings</code> 是 v1.19.23 才加入的，XHTTP 客户端的 H3 支持则从 v1.19.24 开始。截至 2026-07-11，稳定版已经到了 v1.19.28。不过版本更新很快，这里的数字只用来说明“旧内核确实可能不支持”，实际安装时还是应该去 Releases 页面确认。</p><p>脚本应用后，日志必须出现：</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>[XHTTP-H3-ECH] updated 1 proxy(s)
+</span></span></code></pre></td></tr></table></div></div><p>如果显示 <code>skipped</code>，意思不是脚本运行失败，而是它没有找到符合条件的节点。这时检查最终配置中的 <code>type</code>、<code>network</code>、<code>server</code> 和 <code>tls</code> 即可，没有必要先去重装 VPS。</p><h3 id=clash-verge-global-extend-script>Clash Verge Global Extend Script</h3><p>3x-ui 生成的订阅并不会自动包含笔者想要的全部 H3、ECH 和 XMUX 设置，所以还需要 Clash Verge Rev 的 Global Extend Script，在配置加载时补上这些字段。</p><p>下面是笔者实际使用脚本的匿名化版本。使用前把 <code>TARGET_HOST</code> 换成自己的 XHTTP hostname。再次强调，它只修改加载到 Mihomo 里的运行参数，不会生成 UUID、Path、Encryption 或其他节点凭据；这些内容必须先由每个用户自己的订阅提供。</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt> 1
+</span><span class=lnt> 2
+</span><span class=lnt> 3
+</span><span class=lnt> 4
+</span><span class=lnt> 5
+</span><span class=lnt> 6
+</span><span class=lnt> 7
+</span><span class=lnt> 8
+</span><span class=lnt> 9
+</span><span class=lnt>10
+</span><span class=lnt>11
+</span><span class=lnt>12
+</span><span class=lnt>13
+</span><span class=lnt>14
+</span><span class=lnt>15
+</span><span class=lnt>16
+</span><span class=lnt>17
+</span><span class=lnt>18
+</span><span class=lnt>19
+</span><span class=lnt>20
+</span><span class=lnt>21
+</span><span class=lnt>22
+</span><span class=lnt>23
+</span><span class=lnt>24
+</span><span class=lnt>25
+</span><span class=lnt>26
+</span><span class=lnt>27
+</span><span class=lnt>28
+</span><span class=lnt>29
+</span><span class=lnt>30
+</span><span class=lnt>31
+</span><span class=lnt>32
+</span><span class=lnt>33
+</span><span class=lnt>34
+</span><span class=lnt>35
+</span><span class=lnt>36
+</span><span class=lnt>37
+</span><span class=lnt>38
+</span><span class=lnt>39
+</span><span class=lnt>40
+</span><span class=lnt>41
+</span><span class=lnt>42
+</span><span class=lnt>43
+</span><span class=lnt>44
+</span><span class=lnt>45
+</span><span class=lnt>46
+</span><span class=lnt>47
+</span><span class=lnt>48
+</span><span class=lnt>49
+</span><span class=lnt>50
+</span><span class=lnt>51
+</span><span class=lnt>52
+</span><span class=lnt>53
+</span><span class=lnt>54
+</span><span class=lnt>55
+</span><span class=lnt>56
+</span><span class=lnt>57
+</span><span class=lnt>58
+</span><span class=lnt>59
+</span><span class=lnt>60
+</span><span class=lnt>61
+</span><span class=lnt>62
+</span><span class=lnt>63
+</span><span class=lnt>64
+</span><span class=lnt>65
+</span><span class=lnt>66
+</span><span class=lnt>67
+</span><span class=lnt>68
+</span><span class=lnt>69
+</span><span class=lnt>70
+</span><span class=lnt>71
+</span><span class=lnt>72
+</span><span class=lnt>73
+</span><span class=lnt>74
+</span><span class=lnt>75
+</span><span class=lnt>76
+</span><span class=lnt>77
+</span><span class=lnt>78
+</span><span class=lnt>79
+</span><span class=lnt>80
+</span><span class=lnt>81
+</span><span class=lnt>82
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-javascript data-lang=javascript><span class=line><span class=cl><span class=c1>// Clash Verge Rev persistent Global Extend Script.
+</span></span></span><span class=line><span class=cl><span class=c1>// 只覆写目标 VLESS + XHTTP + TLS 节点，不生成任何节点凭据。
+</span></span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kr>const</span> <span class=nx>TARGET_HOST</span> <span class=o>=</span> <span class=s2>&#34;xh.example.com&#34;</span><span class=p>;</span> <span class=c1>// 改成自己的 XHTTP hostname
+</span></span></span><span class=line><span class=cl><span class=kr>const</span> <span class=nx>DOH_SERVER</span> <span class=o>=</span> <span class=s2>&#34;https://dns.alidns.com/dns-query&#34;</span><span class=p>;</span>
+</span></span><span class=line><span class=cl><span class=kr>const</span> <span class=nx>DOH_BOOTSTRAP</span> <span class=o>=</span> <span class=s2>&#34;223.5.5.5&#34;</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl><span class=kd>function</span> <span class=nx>main</span><span class=p>(</span><span class=nx>config</span><span class=p>)</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>  <span class=k>if</span> <span class=p>(</span><span class=o>!</span><span class=nx>config</span> <span class=o>||</span> <span class=k>typeof</span> <span class=nx>config</span> <span class=o>!==</span> <span class=s2>&#34;object&#34;</span><span class=p>)</span> <span class=k>return</span> <span class=nx>config</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=kr>const</span> <span class=nx>proxies</span> <span class=o>=</span> <span class=nb>Array</span><span class=p>.</span><span class=nx>isArray</span><span class=p>(</span><span class=nx>config</span><span class=p>.</span><span class=nx>proxies</span><span class=p>)</span> <span class=o>?</span> <span class=nx>config</span><span class=p>.</span><span class=nx>proxies</span> <span class=o>:</span> <span class=p>[];</span>
+</span></span><span class=line><span class=cl>  <span class=kd>let</span> <span class=nx>changed</span> <span class=o>=</span> <span class=mi>0</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=k>for</span> <span class=p>(</span><span class=kr>const</span> <span class=nx>proxy</span> <span class=k>of</span> <span class=nx>proxies</span><span class=p>)</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=k>if</span> <span class=p>(</span><span class=o>!</span><span class=nx>proxy</span> <span class=o>||</span> <span class=k>typeof</span> <span class=nx>proxy</span> <span class=o>!==</span> <span class=s2>&#34;object&#34;</span><span class=p>)</span> <span class=k>continue</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=kr>const</span> <span class=nx>isTarget</span> <span class=o>=</span>
+</span></span><span class=line><span class=cl>      <span class=nx>proxy</span><span class=p>.</span><span class=nx>type</span> <span class=o>===</span> <span class=s2>&#34;vless&#34;</span> <span class=o>&amp;&amp;</span>
+</span></span><span class=line><span class=cl>      <span class=nx>proxy</span><span class=p>.</span><span class=nx>network</span> <span class=o>===</span> <span class=s2>&#34;xhttp&#34;</span> <span class=o>&amp;&amp;</span>
+</span></span><span class=line><span class=cl>      <span class=nx>proxy</span><span class=p>.</span><span class=nx>server</span> <span class=o>===</span> <span class=nx>TARGET_HOST</span> <span class=o>&amp;&amp;</span>
+</span></span><span class=line><span class=cl>      <span class=nx>proxy</span><span class=p>.</span><span class=nx>tls</span> <span class=o>===</span> <span class=kc>true</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=k>if</span> <span class=p>(</span><span class=o>!</span><span class=nx>isTarget</span><span class=p>)</span> <span class=k>continue</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=c1>// H3 在 Cloudflare 边缘终止；VPS 上的 Xray 仍使用本机 TCP 回源。
+</span></span></span><span class=line><span class=cl>    <span class=nx>proxy</span><span class=p>.</span><span class=nx>alpn</span> <span class=o>=</span> <span class=p>[</span><span class=s2>&#34;h3&#34;</span><span class=p>];</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=kr>const</span> <span class=nx>previous</span> <span class=o>=</span>
+</span></span><span class=line><span class=cl>      <span class=nx>proxy</span><span class=p>[</span><span class=s2>&#34;ech-opts&#34;</span><span class=p>]</span> <span class=o>&amp;&amp;</span> <span class=k>typeof</span> <span class=nx>proxy</span><span class=p>[</span><span class=s2>&#34;ech-opts&#34;</span><span class=p>]</span> <span class=o>===</span> <span class=s2>&#34;object&#34;</span>
+</span></span><span class=line><span class=cl>        <span class=o>?</span> <span class=nx>proxy</span><span class=p>[</span><span class=s2>&#34;ech-opts&#34;</span><span class=p>]</span>
+</span></span><span class=line><span class=cl>        <span class=o>:</span> <span class=p>{};</span>
+</span></span><span class=line><span class=cl>    <span class=nx>proxy</span><span class=p>[</span><span class=s2>&#34;ech-opts&#34;</span><span class=p>]</span> <span class=o>=</span> <span class=nb>Object</span><span class=p>.</span><span class=nx>assign</span><span class=p>({},</span> <span class=nx>previous</span><span class=p>,</span> <span class=p>{</span> <span class=nx>enable</span><span class=o>:</span> <span class=kc>true</span> <span class=p>});</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>    <span class=kr>const</span> <span class=nx>xhttp</span> <span class=o>=</span>
+</span></span><span class=line><span class=cl>      <span class=nx>proxy</span><span class=p>[</span><span class=s2>&#34;xhttp-opts&#34;</span><span class=p>]</span> <span class=o>&amp;&amp;</span> <span class=k>typeof</span> <span class=nx>proxy</span><span class=p>[</span><span class=s2>&#34;xhttp-opts&#34;</span><span class=p>]</span> <span class=o>===</span> <span class=s2>&#34;object&#34;</span>
+</span></span><span class=line><span class=cl>        <span class=o>?</span> <span class=nx>proxy</span><span class=p>[</span><span class=s2>&#34;xhttp-opts&#34;</span><span class=p>]</span>
+</span></span><span class=line><span class=cl>        <span class=o>:</span> <span class=p>{};</span>
+</span></span><span class=line><span class=cl>    <span class=nx>xhttp</span><span class=p>.</span><span class=nx>mode</span> <span class=o>=</span> <span class=s2>&#34;packet-up&#34;</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=nx>xhttp</span><span class=p>[</span><span class=s2>&#34;reuse-settings&#34;</span><span class=p>]</span> <span class=o>=</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>      <span class=s2>&#34;max-concurrency&#34;</span><span class=o>:</span> <span class=s2>&#34;16-32&#34;</span><span class=p>,</span>
+</span></span><span class=line><span class=cl>      <span class=s2>&#34;h-max-reusable-secs&#34;</span><span class=o>:</span> <span class=s2>&#34;1800-3000&#34;</span><span class=p>,</span>
+</span></span><span class=line><span class=cl>      <span class=s2>&#34;h-keep-alive-period&#34;</span><span class=o>:</span> <span class=mi>0</span>
+</span></span><span class=line><span class=cl>    <span class=p>};</span>
+</span></span><span class=line><span class=cl>    <span class=nx>proxy</span><span class=p>[</span><span class=s2>&#34;xhttp-opts&#34;</span><span class=p>]</span> <span class=o>=</span> <span class=nx>xhttp</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>    <span class=nx>changed</span> <span class=o>+=</span> <span class=mi>1</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>  <span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=k>if</span> <span class=p>(</span><span class=nx>changed</span> <span class=o>===</span> <span class=mi>0</span><span class=p>)</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=nx>console</span><span class=p>.</span><span class=nx>log</span><span class=p>(</span><span class=s2>&#34;[XHTTP-H3-ECH] skipped: target proxy not found&#34;</span><span class=p>);</span>
+</span></span><span class=line><span class=cl>    <span class=k>return</span> <span class=nx>config</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>  <span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=kr>const</span> <span class=nx>dns</span> <span class=o>=</span>
+</span></span><span class=line><span class=cl>    <span class=nx>config</span><span class=p>.</span><span class=nx>dns</span> <span class=o>&amp;&amp;</span> <span class=k>typeof</span> <span class=nx>config</span><span class=p>.</span><span class=nx>dns</span> <span class=o>===</span> <span class=s2>&#34;object&#34;</span> <span class=o>?</span> <span class=nx>config</span><span class=p>.</span><span class=nx>dns</span> <span class=o>:</span> <span class=p>{};</span>
+</span></span><span class=line><span class=cl>  <span class=nx>config</span><span class=p>.</span><span class=nx>dns</span> <span class=o>=</span> <span class=nx>dns</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>  <span class=nx>dns</span><span class=p>.</span><span class=nx>enable</span> <span class=o>=</span> <span class=kc>true</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=k>if</span> <span class=p>(</span><span class=o>!</span><span class=nb>Array</span><span class=p>.</span><span class=nx>isArray</span><span class=p>(</span><span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;default-nameserver&#34;</span><span class=p>])</span> <span class=o>||</span>
+</span></span><span class=line><span class=cl>      <span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;default-nameserver&#34;</span><span class=p>].</span><span class=nx>length</span> <span class=o>===</span> <span class=mi>0</span><span class=p>)</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;default-nameserver&#34;</span><span class=p>]</span> <span class=o>=</span> <span class=p>[</span><span class=nx>DOH_BOOTSTRAP</span><span class=p>];</span>
+</span></span><span class=line><span class=cl>  <span class=p>}</span>
+</span></span><span class=line><span class=cl>  <span class=k>if</span> <span class=p>(</span><span class=o>!</span><span class=nb>Array</span><span class=p>.</span><span class=nx>isArray</span><span class=p>(</span><span class=nx>dns</span><span class=p>.</span><span class=nx>nameserver</span><span class=p>)</span> <span class=o>||</span> <span class=nx>dns</span><span class=p>.</span><span class=nx>nameserver</span><span class=p>.</span><span class=nx>length</span> <span class=o>===</span> <span class=mi>0</span><span class=p>)</span> <span class=p>{</span>
+</span></span><span class=line><span class=cl>    <span class=nx>dns</span><span class=p>.</span><span class=nx>nameserver</span> <span class=o>=</span> <span class=p>[</span><span class=nx>DOH_SERVER</span><span class=p>];</span>
+</span></span><span class=line><span class=cl>  <span class=p>}</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=kr>const</span> <span class=nx>proxyDns</span> <span class=o>=</span> <span class=nb>Array</span><span class=p>.</span><span class=nx>isArray</span><span class=p>(</span><span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;proxy-server-nameserver&#34;</span><span class=p>])</span>
+</span></span><span class=line><span class=cl>    <span class=o>?</span> <span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;proxy-server-nameserver&#34;</span><span class=p>]</span>
+</span></span><span class=line><span class=cl>    <span class=o>:</span> <span class=p>[];</span>
+</span></span><span class=line><span class=cl>  <span class=k>if</span> <span class=p>(</span><span class=o>!</span><span class=nx>proxyDns</span><span class=p>.</span><span class=nx>includes</span><span class=p>(</span><span class=nx>DOH_SERVER</span><span class=p>))</span> <span class=nx>proxyDns</span><span class=p>.</span><span class=nx>push</span><span class=p>(</span><span class=nx>DOH_SERVER</span><span class=p>);</span>
+</span></span><span class=line><span class=cl>  <span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;proxy-server-nameserver&#34;</span><span class=p>]</span> <span class=o>=</span> <span class=nx>proxyDns</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=kr>const</span> <span class=nx>policy</span> <span class=o>=</span>
+</span></span><span class=line><span class=cl>    <span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;proxy-server-nameserver-policy&#34;</span><span class=p>]</span> <span class=o>&amp;&amp;</span>
+</span></span><span class=line><span class=cl>    <span class=k>typeof</span> <span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;proxy-server-nameserver-policy&#34;</span><span class=p>]</span> <span class=o>===</span> <span class=s2>&#34;object&#34;</span>
+</span></span><span class=line><span class=cl>      <span class=o>?</span> <span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;proxy-server-nameserver-policy&#34;</span><span class=p>]</span>
+</span></span><span class=line><span class=cl>      <span class=o>:</span> <span class=p>{};</span>
+</span></span><span class=line><span class=cl>  <span class=nx>policy</span><span class=p>[</span><span class=nx>TARGET_HOST</span><span class=p>]</span> <span class=o>=</span> <span class=p>[</span><span class=nx>DOH_SERVER</span><span class=p>];</span>
+</span></span><span class=line><span class=cl>  <span class=nx>dns</span><span class=p>[</span><span class=s2>&#34;proxy-server-nameserver-policy&#34;</span><span class=p>]</span> <span class=o>=</span> <span class=nx>policy</span><span class=p>;</span>
+</span></span><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>  <span class=nx>console</span><span class=p>.</span><span class=nx>log</span><span class=p>(</span><span class=s2>&#34;[XHTTP-H3-ECH] updated &#34;</span> <span class=o>+</span> <span class=nx>changed</span> <span class=o>+</span> <span class=s2>&#34; proxy(s)&#34;</span><span class=p>);</span>
+</span></span><span class=line><span class=cl>  <span class=k>return</span> <span class=nx>config</span><span class=p>;</span>
+</span></span><span class=line><span class=cl><span class=p>}</span>
+</span></span></code></pre></td></tr></table></div></div><p>脚本做的事情可以拆成三部分：把 <code>alpn</code> 固定为 H3，打开 ECH，再加入 XHTTP 的 <code>reuse-settings</code>。最后这一项就是 XMUX，它会尽量复用已经建立的连接，减少反复握手。服务端面板中的 XMUX 仍然关闭，Clash 的全局 smux 也不用再加，否则反而会多套一层复用。</p><p>脚本还会为目标 hostname 补上 DoH。只有找到目标 XHTTP 节点时，它才会修改 DNS，所以不会无条件影响其他订阅。</p><h3 id=ech-与-doh隐藏了什么又没有隐藏什么>ECH 与 DoH：隐藏了什么，又没有隐藏什么</h3><p>客户端建立 TLS 连接时，会先发出一个 ClientHello。没有 ECH 的情况下，这个“你好，我要访问哪个域名”的信息里会直接带上真实 hostname，也就是常说的 SNI。ECH 会把真正的 ClientHello 放进加密的内层，外面只留下 Cloudflare 提供的公共名称。RFC 9849 对这一过程进行了标准化；Cloudflare 当前使用的公共名称是 <code>cloudflare-ech.com</code>。</p><p>不过 ECH 只负责隐藏 ClientHello 中的真实域名，并不是把整条连接都藏起来。外部仍能看到 Cloudflare IP、UDP/443、连接时间和流量大小。Cloudflare 本身需要把请求转发到正确的 hostname，所以它仍然能看到真实 hostname、Path 和 HTTP 请求结构。到了 VPS，Xray 也需要知道通过认证的客户端和最终要访问的目标。</p><p>DNS 是另一回事。如果客户端先用普通 DNS 查询 <code>&lt;XHTTP_HOST></code>，域名可能在 TLS 握手之前就已经出现了。因此还需要 DoH 或 DoT，让 Mihomo 通过加密 DNS 查询 HTTPS/TYPE65 记录，并从中取得 ECHConfig。</p><p>ECHConfig 不是长期不变的，Cloudflare 可能会轮换它。笔者没有把某一次查询得到的 Base64 直接写死，而是让 Mihomo 每次通过 DNS 获取。免费 Cloudflare Zone 的控制台里也不一定能找到单独的 ECH 开关，这不代表一定要购买 Advanced Certificate Manager；先检查 HTTPS/TYPE65 记录里有没有 <code>ech=</code> 更直接。</p><h2 id=性能测试安全边界与故障排查>性能测试、安全边界与故障排查</h2><p>连接恢复以后，笔者第一件事就是测速。毕竟“能够连接”和“能够正常使用”还是两回事。下面的数据只来自笔者当时的网络和 VPS，用来说明排查过程，不能直接套到所有线路上。</p><h3 id=从-h2-到-h3-的实测历程>从 H2 到 H3 的实测历程</h3><p>最开始使用 H2 时，网页和小请求勉强正常，但是下载速度只有零点几 MB/s。VPS 直连测速却接近 92 Mbps，CPU 和内存也很空闲，所以问题不像是 VPS 性能不足。</p><p>为了确认是不是 H2 的问题，笔者做了一轮最简单的对比：UUID、Path、ECH、Encryption、XMUX、当前网络和下载文件都不动，只把 ALPN 从 H2 改成 H3。ALPN 是 TLS 握手时用来商量后续采用哪种应用层协议的字段，这里可以简单理解成只切换 H2/H3。结果如下：</p><div class=table-wrapper><table><thead><tr><th>传输</th><th>20 MB 下载结果</th><th>观察</th></tr></thead><tbody><tr><td>H2 + packet-up</td><td>约 0.525–0.674 MB/s</td><td>高 RTT、丢包下受 TCP 队头阻塞影响明显</td></tr><tr><td>H3 + packet-up</td><td>约 5.07–5.79 MB/s</td><td>三轮 20 MB 均成功，约提升 10 倍</td></tr></tbody></table></div><p>差距比预想得还大。H3 的三轮 20 MB 测试全部成功，速度大约提高了 10 倍。原因不在于 H3 能降低物理延迟，而是它使用 QUIC，遇到丢包时不会像同一条 TCP 连接那样让后面的数据都排队等待，也就是文档里常说的“减少队头阻塞”。</p><p>之后继续测试，单连接 20 MB 大约为 4.79–6.60 MB/s；四路同时下载，合计约 9.5 MB/s，也就是约 76 Mbps。这个结果已经比较接近 VPS 直连的 92 Mbps，说明 XHTTP 并没有把整条线路卡死。剩下的差距更可能来自单连接、较长延迟、丢包，以及 Cloudflare 根据当前网络分配到的 Anycast 路径；如果 VPS 套餐本来就是 100 Mbps 端口，也已经离上限不远了。</p><p>当然，这只是笔者这条线路在当时的结果，不能保证换一个网络也能提高 10 倍。当前脚本只允许 H3，如果某个网络不能使用 UDP/443，它也不会自动退回 H2/TCP。速度变快的同时，也多了一个需要接受的限制。</p><h3 id=后续性能优化的边界>后续性能优化的边界</h3><p>测速不理想时，很容易继续搜索“优化参数”，然后把能找到的开关全部打开。笔者也考虑过 BBRv3 和 x-ui 的 QUIC Params，但检查以后没有这么做。</p><p>VPS 本来已经使用 <code>bbr + fq</code>，<code>cloudflared</code> 也有 4 条连接到东京 NRT 的 QUIC Tunnel，CPU 和内存都很空闲。更重要的是，慢的这一段是客户端到 Cloudflare 的 QUIC 连接，继续调整 VPS 的 TCP 拥塞控制并不能直接解决它。Xray 入站 QUIC 也不在当前连接路径中，所以仍然关闭。</p><p>后面如果继续优化，笔者认为下面这些更值得逐项测试：</p><ul><li>保持 Mihomo 稳定版更新，并在升级后重新检查脚本日志和最终配置。</li><li>A/B 测试把 XMUX <code>max-concurrency</code> 从 <code>16-32</code> 降到 <code>4-8</code>。这个值控制复用连接上的并发量，并不是越高越快。</li><li>只有上传慢时才测试 <code>sc-min-posts-interval-ms</code>；它影响 packet-up 的上传发包节奏，不是下载加速开关。</li><li>分别测试 IPv4 与 IPv6 的 Cloudflare 路由，记录实际 POP、RTT 和丢包。</li><li>改善运营商或 Anycast POP，往往比继续调 VPS 内核更直接。</li><li>大文件使用多连接下载，可以更接近线路总上限。</li><li>如果套餐确实只有 100 Mbps，想突破只能升级端口或更换 VPS。</li></ul><p>这里的关键是一次只改一项。QUIC Params、BBRv3 或者一些很激进的发包参数，看起来都像是“性能开关”，但如果一起改，即使速度偶然提高，也不知道究竟是哪一项起了作用，更不知道它会不会带来新的不稳定。</p><h3 id=安全边界与可能的-gfw-故障点>安全边界与可能的 GFW 故障点</h3><p>这套方案解决了笔者最直接的问题：客户端不再连接单独的 VPS IP，真实 SNI 也不会直接出现在 TLS ClientHello 里。但它并不是“开启以后就不会再出问题”。</p><p>Cloudflare 仍然能看到 XHTTP 外层的 hostname、Path 和 HTTP 请求形式，只是内部的 VLESS 数据又由 VLESS Encryption 保护。换句话说，它减少了暴露给沿途网络的信息，却没有让 Cloudflare 这一层完全看不见请求。</p><p>为了不把不同问题混在一起，笔者把它们整理成下面这张表。有些问题可以靠自己更换配置解决，有些则发生在客户端到 Cloudflare 的网络上，继续修改 VPS 并没有用。</p><div class=table-wrapper><table><thead><tr><th>风险</th><th>谁能处理</th><th>实际应对</th></tr></thead><tbody><tr><td>订阅、Path、UUID 泄露</td><td>使用者可控制</td><td>独立凭据、可信渠道、泄露后轮换，不公开截图和日志</td></tr><tr><td>UDP/443/QUIC 干扰</td><td>运营商或网络策略主导</td><td>换网络或承载协议；本地调 Xray 参数无法解决系统性阻断</td></tr><tr><td>DoH/TYPE65 干扰</td><td>解析器与网络共同决定</td><td>换可达解析器或网络；系统性封锁不能只靠 VPS 解决</td></tr><tr><td>Cloudflare Anycast 路由差</td><td>Cloudflare/运营商主导</td><td>比较 IPv4/IPv6、网络和 POP，保留实测记录</td></tr><tr><td><code>cloudflare-ech.com</code> + ECH 被整体处理</td><td>Cloudflare、客户端实现和网络策略共同决定</td><td>等待实现或公共名变化，或改用其他承载；调 Path、BBR 无效</td></tr><tr><td>VPS/Xray/cloudflared 故障</td><td>使用者可控制</td><td>监控服务、备份配置、检查监听与日志</td></tr></tbody></table></div><p>为什么表里还要单独写 UDP/443 和 DoH？因为公开研究已经表明，GFW 可以读取 QUIC Initial 中仍然可见的 SNI；另外，ECH 又依赖加密 DNS 取得配置，如果 DoH 或 TYPE65 查询本身受到干扰，ECH 也可能无法正常工作。</p><p>所以笔者更愿意把这套方案理解为：它提高了针对单一 VPS IP 和真实 SNI 进行处理的难度，但外部仍能看到 Cloudflare IP、公共外层名、QUIC 连接和流量大小。它比原来的单 IP 直连多了几层保护，却不代表不可识别，更不代表以后永远不会失效。</p><h3 id=故障排查>故障排查</h3><p>这套连接经过的环节比较多，出错时很容易在 VPS 和客户端之间来回乱改。笔者现在会从客户端开始，按照“客户端配置 → DNS/ECH → Cloudflare → Tunnel → 本机端口 → Xray”的顺序检查，并且每次只修改一个地方。</p><div class=table-wrapper><table><thead><tr><th>症状</th><th>优先检查</th></tr></thead><tbody><tr><td>脚本显示 <code>skipped</code></td><td>节点的 <code>type</code>、<code>network</code>、<code>server</code>、<code>tls</code> 没有同时匹配</td></tr><tr><td>配置解析报错</td><td>Mihomo 版本过旧，或当前内核不支持相应字段</td></tr><tr><td>ECH/TYPE65 错误</td><td>DoH 是否可达、HTTPS 记录是否含 ECHConfig、配置是否过期</td></tr><tr><td>H3 握手超时但 Tunnel 正常</td><td>客户端到 Cloudflare 的 UDP/443 和运营商路径</td></tr><tr><td>Cloudflare 404</td><td>hostname、Path、ingress 顺序及 Host/SNI 是否一致；裸请求 404 可为正常</td></tr><tr><td>Cloudflare 502</td><td><code>127.0.0.1:44433</code> 是否监听，<code>service</code> 的 HTTP/HTTPS 与端口是否写对</td></tr><tr><td>单流慢、并发快</td><td>长 RTT、单流拥塞、丢包、Anycast 路径和套餐上限</td></tr><tr><td><code>stream canceled by remote with error code 0</code>，但请求成功</td><td>可能只是 packet-up 请求被关闭或取消时的生命周期日志；结合失败率、客户端错误和 Tunnel 重连判断，不能只凭这一行认定故障</td></tr></tbody></table></div><p>其中 404 和 502 最容易混淆。404 通常表示请求已经到达某条规则，只是 hostname、Path 或请求形式没有匹配；502 更像是 Cloudflare 已经找到 Tunnel，却无法连接后面的服务。例如 Xray 没有监听 <code>127.0.0.1:44433</code>，或者本来是 HTTP 回源，却误写成 HTTPS。遇到 502 时先检查本机端口和回源协议，比反复更换 UUID 更有效。</p><h2 id=结语>结语</h2><p>至此，从 VPS 选购、安全加固、代理入站到订阅配置，基本流程就算走完了。更意外的是，公网 IP 后来无法连接以后，这台 VPS 也没有直接报废。通过 XHTTP 和 Cloudflare Tunnel 换一个入口，它仍然可以继续使用。</p><p>这次折腾最大的收获，倒不只是多配置了一条线路，而是终于弄明白了几件之前一直混在一起的事情：订阅 Tunnel 和代理 Tunnel 不是同一个用途；客户端的 H3 不会一路跑到 Xray；BBR 也不是看到速度慢就一定有效的开关。</p><p>实测中，H3 确实把单连接速度从不足 1 MB/s 提高到了约 5 MB/s，四路同时下载也接近 VPS 的直连上限。但换一个网络以后是否仍有同样效果，笔者也不敢保证。UDP/443、Cloudflare 路由和加密 DNS 仍然可能出问题，所以这篇文章还是和前面一样，只记录笔者在这个时间点真正配置、测试过的结果。以后再遇到新的问题，再继续补充吧。</p></section><footer class="article-meta article-footer"><section class=article-tags><a href=/tags/%E4%BB%A3%E7%90%86/>代理</a>
+<a href=/tags/%E7%BD%91%E7%BB%9C/>网络</a></section><section class="article-copyright inline-meta"><svg class="icon icon-tabler icon-tabler-copyright" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><circle cx="12" cy="12" r="9"/><path d="M14.5 9a3.5 4 0 100 6"/></svg>
+<span>Licensed under CC BY-NC-SA 4.0</span></section><section class="article-lastmod inline-meta"><svg class="icon icon-tabler icon-tabler-clock" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z"/><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+<span>Sunday, July 12, 2026</span></section></footer><link rel=stylesheet href=https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css integrity=sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV crossorigin=anonymous><script src=https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js integrity=sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8 crossorigin=anonymous defer></script><script src=https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js integrity=sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05 crossorigin=anonymous defer></script><script>window.addEventListener("DOMContentLoaded",()=>{const e=[".main-article",".widget--toc"];e.forEach(e=>{const t=document.querySelector(e);t&&renderMathInElement(t,{delimiters:[{left:"$$",right:"$$",display:!0},{left:"$",right:"$",display:!1}],ignoredClasses:["gist"]})})})</script></article><aside><h2 class=section-title></h2><div class=subsection-list><div class=article-list--tile><article><a href=/p/%E7%BE%A4%E6%99%96nas%E4%BB%A3%E7%90%86%E5%8F%8Aemby%E9%85%8D%E7%BD%AE/><div class=article-details><h2 class=article-title>群晖NAS代理及Emby配置</h2></div></a></article><article><a href=/p/%E5%A6%82%E4%BD%95%E5%9C%A8wsl2%E4%B8%8A%E4%BD%BF%E7%94%A8%E6%9C%AC%E6%9C%BA%E4%BB%A3%E7%90%86/><div class=article-details><h2 class=article-title>如何在WSL2上使用本机代理</h2></div></a></article><article><a href=/p/%E5%9C%A8linuxcentos%E7%B3%BB%E7%BB%9F%E4%B8%8A%E9%83%A8%E7%BD%B2minecraft%E6%9C%8D%E5%8A%A1%E5%99%A8/><div class=article-details><h2 class=article-title>在Linux(CentOS)系统上部署Minecraft服务器</h2></div></a></article><article><a href=/p/%E7%A8%80%E7%96%8F%E5%90%91%E9%87%8F%E4%B8%8E-splade-%E6%A8%A1%E5%9E%8B/><div class=article-details><h2 class=article-title>稀疏向量与 SPLADE 模型</h2></div></a></article><article><a href=/p/practical-bm25/><div class=article-details><h2 class=article-title>Practical BM25</h2></div></a></article></div></div></aside><div class=disqus-container><div id=disqus_thread></div><script>window.disqus_config=function(){},function(){if(["localhost","127.0.0.1"].indexOf(window.location.hostname)!=-1){document.getElementById("disqus_thread").innerHTML="Disqus comments not available by default when the website is previewed locally.";return}var t=document,e=t.createElement("script");e.async=!0,e.src="//hugo-theme-stack.disqus.com/embed.js",e.setAttribute("data-timestamp",+new Date),(t.head||t.body).appendChild(e)}()</script><noscript>Please enable JavaScript to view the <a href=https://disqus.com/?ref_noscript>comments powered by Disqus.</a></noscript><a href=https://disqus.com class=dsq-brlink>comments powered by <span class=logo-disqus>Disqus</span></a></div><style>.disqus-container{background-color:var(--card-background);border-radius:var(--card-border-radius);box-shadow:var(--shadow-l1);padding:var(--card-padding)}</style><script>window.addEventListener("onColorSchemeChange",e=>{typeof DISQUS=="object"&&DISQUS.reset({reload:!0})})</script><footer class=site-footer><section class=copyright>&copy;
+2020 -
+2026 边个濑椰的博客</section><section class=powerby><br></section></footer><script type=module>
+    import gallery from '\/ts\/gallery.js';
+
+    const articleContent = document.querySelector('.article-content');
+    const shouldLoad = articleContent && (articleContent.querySelectorAll('figure').length > 0 || articleContent.querySelectorAll('img.gallery-image').length > 0);
+
+    if (shouldLoad) {
+        gallery(articleContent);
+
+        const PhotoSwipeLightbox = (await import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js")).default;
+        const styleHref = "https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.css";
+
+        const styleTag = document.createElement('link');
+        styleTag.rel = 'stylesheet';
+        styleTag.href = styleHref;
+        document.head.appendChild(styleTag);
+
+        const lightbox = new PhotoSwipeLightbox({
+            gallerySelector: '.article-content',
+            childSelector: 'figure a.image-link',
+            pswpModule: () => import("https:\/\/cdn.jsdelivr.net\/npm\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js")
+        });
+        lightbox.init();
+    }
+</script></main></div><script type=text/javascript src=/ts/main.d00997a2f4a6ce525f496da0c3ae6ad392b0468b8a9024f23309fdfc75c67a35.js defer></script></body></html>

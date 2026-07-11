@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>数据库 on 边个濑椰的博客</title><link>https://ottercoconut.github.io/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/</link><description>Recent content in 数据库 on 边个濑椰的博客</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Tue, 18 Mar 2025 15:41:00 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/index.xml" rel="self" type="application/rss+xml"/><item><title>Redis</title><link>https://ottercoconut.github.io/p/redis/</link><pubDate>Tue, 18 Mar 2025 15:41:00 +0800</pubDate><guid>https://ottercoconut.github.io/p/redis/</guid><description>&lt;p&gt;Redis（Remote Dictionary Server）是一个高性能的开源内存数据结构存储系统，常被用作数据库、缓存和消息代理。&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>数据库 on 边个濑椰的博客</title><link>https://blog.kawausococo.top/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/</link><description>Recent content in 数据库 on 边个濑椰的博客</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Tue, 18 Mar 2025 15:41:00 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/index.xml" rel="self" type="application/rss+xml"/><item><title>Redis</title><link>https://blog.kawausococo.top/p/redis/</link><pubDate>Tue, 18 Mar 2025 15:41:00 +0800</pubDate><guid>https://blog.kawausococo.top/p/redis/</guid><description>&lt;p&gt;Redis（Remote Dictionary Server）是一个高性能的开源内存数据结构存储系统，常被用作数据库、缓存和消息代理。&lt;/p&gt;
 &lt;h3 id="参考网站"&gt;参考网站
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://zhuanlan.zhihu.com/p/411888708" target="_blank" rel="noopener"
  &gt;知乎 超强、超详细Redis入门教程&lt;/a&gt;&lt;/p&gt;
@@ -757,7 +757,7 @@
 &lt;/div&gt;&lt;h4 id="sorted_set类型数据操作的注意事项"&gt;sorted_set类型数据操作的注意事项
 &lt;/h4&gt;&lt;p&gt;score保存的数据存储空间是64位，如果是整数范围是-9007199254740992~9007199254740992
 score保存的数据也可以是一个双精度的double值，基于双精度浮点数的特征，可能会丢失精度，使用时候要慎重
-sorted_set底层存储还是基于set结构的，因此数据不能重复，如果重复添加相同的数据，score值将被反复覆盖，保留最后一次修改的结果&lt;/p&gt;</description></item><item><title>MySQL</title><link>https://ottercoconut.github.io/p/mysql/</link><pubDate>Mon, 17 Mar 2025 20:06:34 +0800</pubDate><guid>https://ottercoconut.github.io/p/mysql/</guid><description>&lt;h3 id="参考网站"&gt;参考网站
+sorted_set底层存储还是基于set结构的，因此数据不能重复，如果重复添加相同的数据，score值将被反复覆盖，保留最后一次修改的结果&lt;/p&gt;</description></item><item><title>MySQL</title><link>https://blog.kawausococo.top/p/mysql/</link><pubDate>Mon, 17 Mar 2025 20:06:34 +0800</pubDate><guid>https://blog.kawausococo.top/p/mysql/</guid><description>&lt;h3 id="参考网站"&gt;参考网站
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="http://xuesql.cn/" target="_blank" rel="noopener"
  &gt;自学SQL网(教程 视频 练习全套)&lt;/a&gt;&lt;/p&gt;
 
@@ -1348,10 +1348,10 @@ sorted_set底层存储还是基于set结构的，因此数据不能重复，如�
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;h4 id="例题"&gt;例题
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_132438.png" alt="例题1" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_132438.png" alt="例题1" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="select复习题"&gt;SELECT复习题
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_134213.png" alt="例题2" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_134213.png" alt="例题2" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="在查询中使用表达式"&gt;&lt;strong&gt;在查询中使用表达式&lt;/strong&gt;
 &lt;/h3&gt;&lt;p&gt;实际上AS不仅用在表达式别名上，普通的属性列甚至是表（table）都可以取一个别名，这让SQL更容易理解&lt;/p&gt;
@@ -1387,10 +1387,10 @@ sorted_set底层存储还是基于set结构的，因此数据不能重复，如�
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="c1"&gt;--（条件要求这个属性绝对值乘以10大于500）;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-13_164705.png" alt="例题3" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-13_164705.png" alt="例题3" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="在查询中进行统计"&gt;&lt;strong&gt;在查询中进行统计&lt;/strong&gt;
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/v2-89b10c80ff69acdb02494042f55c59d2_1440w.webp" alt="样图1" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/v2-89b10c80ff69acdb02494042f55c59d2_1440w.webp" alt="样图1" loading="lazy" /&gt;&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
@@ -1454,7 +1454,7 @@ sorted_set底层存储还是基于set结构的，因此数据不能重复，如�
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;GROUP&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;BY&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;column&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-13_170736.png" alt="例题4" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-13_170736.png" alt="例题4" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;在 &lt;strong&gt;&lt;code&gt;GROUP BY&lt;/code&gt;&lt;/strong&gt; 分组语法中，我们知道数据库是先对数据做 &lt;strong&gt;&lt;code&gt;WHERE&lt;/code&gt;&lt;/strong&gt; ，然后对结果做分组，如果我们要对分组完的数据再筛选出几条如何办？
 一个不常用的语法 &lt;strong&gt;&lt;code&gt;HAVING&lt;/code&gt;&lt;/strong&gt; 语法将用来解决这个问题，他可以对分组之后的数据再做&lt;code&gt;SELECT&lt;/code&gt;筛选&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;code&gt;HAVING&lt;/code&gt;&lt;/strong&gt; 和 &lt;strong&gt;&lt;code&gt;WHERE&lt;/code&gt;&lt;/strong&gt; 语法一样，只不过作用的结果集不一样. 在我们例子数据表数据量小的情况下可能感觉 &lt;strong&gt;&lt;code&gt;HAVING&lt;/code&gt;&lt;/strong&gt; 没有什么用，但当你的数据量成千上万属性又很多时也许能帮上大忙&lt;/p&gt;
@@ -1488,7 +1488,7 @@ sorted_set底层存储还是基于set结构的，因此数据不能重复，如�
 &lt;h4 id="inner-join-内连接"&gt;&lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; (内)连接
 &lt;/h4&gt;&lt;p&gt; 先将两个表数据连接到一起，两个表中如果通过ID互相找不到的数据将会舍弃。此时，你可以将连表后的数据看作两个表的合并，SQL中的其他语句会在这个合并基础上 继续执行(想一下和之前的单表操作就一样了)
 还有一个理解 &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; 的方式，就是把 &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; 想成两个集合的交集。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_142245.png" alt="例题5" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_142245.png" alt="例题5" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="outer-join外连接"&gt;&lt;code&gt;OUTER JOIN&lt;/code&gt;外连接
 &lt;/h4&gt;&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -1514,10 +1514,10 @@ sorted_set底层存储还是基于set结构的，因此数据不能重复，如�
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;在表A 连接 B， &lt;strong&gt;&lt;code&gt;LEFT JOIN&lt;/code&gt;&lt;/strong&gt; 保留A的所有行，不管有没有能匹配上B，反过来 &lt;strong&gt;&lt;code&gt;RIGHT JOIN&lt;/code&gt;&lt;strong&gt;则保留所有B里的行。最后&lt;/strong&gt;&lt;code&gt;FULL JOIN&lt;/code&gt;&lt;/strong&gt; 不管有没有匹配上，同时保留A和B里的所有行&lt;/p&gt;
 &lt;p&gt;将两个表数据1-1连接，保留A或B的原有行，如果某一行在另一个表不存在，会用 &lt;code&gt;NULL&lt;/code&gt;来填充结果数据。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_151348.png" alt="例题6" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_151348.png" alt="例题6" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="查询执行顺序"&gt;查询执行顺序
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/v2-d414289449f1dcaaa8c81e13de989b57_1440w.webp" alt="样图2" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/v2-d414289449f1dcaaa8c81e13de989b57_1440w.webp" alt="样图2" loading="lazy" /&gt;&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt; 1
@@ -1582,7 +1582,7 @@ sorted_set底层存储还是基于set结构的，因此数据不能重复，如�
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;AND&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="k"&gt;OR&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="err"&gt;…&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_203039.png" alt="例题7" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_203039.png" alt="例题7" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="修改数据"&gt;修改数据
 &lt;/h2&gt;

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Backend Development on ottercoconut's Blog</title><link>https://ottercoconut.github.io/en/categories/backend-development/</link><description>Recent content in Backend Development on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Tue, 01 Apr 2025 14:49:00 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/en/categories/backend-development/index.xml" rel="self" type="application/rss+xml"/><item><title>Maven Fundamentals</title><link>https://ottercoconut.github.io/en/p/maven-fundamentals/</link><pubDate>Tue, 01 Apr 2025 14:49:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/maven-fundamentals/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Backend Development on ottercoconut's Blog</title><link>https://blog.kawausococo.top/en/categories/backend-development/</link><description>Recent content in Backend Development on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Tue, 01 Apr 2025 14:49:00 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/en/categories/backend-development/index.xml" rel="self" type="application/rss+xml"/><item><title>Maven Fundamentals</title><link>https://blog.kawausococo.top/en/p/maven-fundamentals/</link><pubDate>Tue, 01 Apr 2025 14:49:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/maven-fundamentals/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://liaoxuefeng.com/books/java/maven/index.html" target="_blank" rel="noopener"
  &gt;Maven Fundamentals - Java Tutorial - Liao Xuefeng&amp;rsquo;s Official Website&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="maven-fundamentals"&gt;Maven Fundamentals
@@ -543,7 +543,7 @@
 &lt;li&gt;mvn clean package&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Normally, we always execute the goals natively bound by default to the phase, so it is unnecessary to specify the goal.&lt;/p&gt;
-&lt;hr&gt;</description></item><item><title>Java Multithreading</title><link>https://ottercoconut.github.io/en/p/java-multithreading/</link><pubDate>Fri, 21 Mar 2025 14:50:07 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/java-multithreading/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
+&lt;hr&gt;</description></item><item><title>Java Multithreading</title><link>https://blog.kawausococo.top/en/p/java-multithreading/</link><pubDate>Fri, 21 Mar 2025 14:50:07 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/java-multithreading/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://liaoxuefeng.com/books/java/threading/index.html" target="_blank" rel="noopener"
  &gt;Multithreading - Java Tutorial - Liao Xuefeng&amp;rsquo;s Official Website&lt;/a&gt;&lt;/p&gt;
 
@@ -1236,7 +1236,7 @@
  &gt;Thread State - Java Tutorial - Liao Xuefeng&amp;rsquo;s Official Website&lt;/a&gt;&lt;/p&gt;
 &lt;h4 id="the-system---five-states"&gt;The System - Five States
 &lt;/h4&gt;&lt;p&gt;Thread states can be divided into five states at the operating system level:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Initial state: The state when the thread object is created.&lt;/li&gt;
 &lt;li&gt;Runnable state (Ready state): After calling the &lt;code&gt;start()&lt;/code&gt; method, it enters the ready state, which implies it&amp;rsquo;s prepared to be scheduled and executed by the CPU.&lt;/li&gt;
@@ -1246,7 +1246,7 @@
 &lt;/ol&gt;
 &lt;h4 id="java---six-states"&gt;Java - Six States
 &lt;/h4&gt;&lt;p&gt;In a Java program, a thread object can only call the &lt;code&gt;start()&lt;/code&gt; method once to initiate a new thread, and it executes the &lt;code&gt;run()&lt;/code&gt; method within the new thread. Once the &lt;code&gt;run()&lt;/code&gt; method finishes executing, the thread concludes. Hence, the states of a Java thread are as follows:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;NEW: The thread object is created.&lt;/li&gt;
 &lt;li&gt;Runnable: The thread enters this state after calling the &lt;code&gt;start()&lt;/code&gt; method. This state encompasses three scenarios:
@@ -1261,7 +1261,7 @@
 &lt;li&gt;TIMED_WAITING: The state after calling methods like &lt;code&gt;sleep(time)&lt;/code&gt;, &lt;code&gt;wait(time)&lt;/code&gt;, or &lt;code&gt;join(time)&lt;/code&gt;.&lt;/li&gt;
 &lt;li&gt;TERMINATED: The state after the thread has finished executing or thrown an exception.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;After a thread starts, it can switch among the &lt;code&gt;Runnable&lt;/code&gt;, &lt;code&gt;Blocked&lt;/code&gt;, &lt;code&gt;Waiting&lt;/code&gt;, and &lt;code&gt;Timed Waiting&lt;/code&gt; states until it finally transitions to the &lt;code&gt;Terminated&lt;/code&gt; state, at which point the thread terminates.&lt;/p&gt;
 &lt;p&gt;The reasons for a thread to terminate include:&lt;/p&gt;
 &lt;ul&gt;
@@ -3641,7 +3641,7 @@
 &lt;li&gt;In &lt;code&gt;FixedRate&lt;/code&gt; mode, assuming a task is triggered every second, if a particular execution takes longer than 1 second, will the subsequent tasks execute concurrently?&lt;/li&gt;
 &lt;li&gt;If a task throws an exception, will the subsequent tasks continue to execute?&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The Java Standard Library also provides the &lt;code&gt;java.util.Timer&lt;/code&gt; class, which can execute tasks periodically. However, a single &lt;code&gt;Timer&lt;/code&gt; is backed by a single &lt;code&gt;Thread&lt;/code&gt;. Because of this, one &lt;code&gt;Timer&lt;/code&gt; can only execute one task periodically; to run multiple scheduled tasks, you must start multiple &lt;code&gt;Timer&lt;/code&gt; instances. In contrast, a single &lt;code&gt;ScheduledThreadPool&lt;/code&gt; can schedule multiple periodic tasks. Therefore, we can completely replace the legacy &lt;code&gt;Timer&lt;/code&gt; class with &lt;code&gt;ScheduledThreadPool&lt;/code&gt;.&lt;/p&gt;</description></item><item><title>Redis</title><link>https://ottercoconut.github.io/en/p/redis/</link><pubDate>Tue, 18 Mar 2025 15:41:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/redis/</guid><description>&lt;p&gt;Redis (Remote Dictionary Server) is a high-performance, open-source, in-memory data structure store, used as a database, cache, and message broker.&lt;/p&gt;
+&lt;p&gt;The Java Standard Library also provides the &lt;code&gt;java.util.Timer&lt;/code&gt; class, which can execute tasks periodically. However, a single &lt;code&gt;Timer&lt;/code&gt; is backed by a single &lt;code&gt;Thread&lt;/code&gt;. Because of this, one &lt;code&gt;Timer&lt;/code&gt; can only execute one task periodically; to run multiple scheduled tasks, you must start multiple &lt;code&gt;Timer&lt;/code&gt; instances. In contrast, a single &lt;code&gt;ScheduledThreadPool&lt;/code&gt; can schedule multiple periodic tasks. Therefore, we can completely replace the legacy &lt;code&gt;Timer&lt;/code&gt; class with &lt;code&gt;ScheduledThreadPool&lt;/code&gt;.&lt;/p&gt;</description></item><item><title>Redis</title><link>https://blog.kawausococo.top/en/p/redis/</link><pubDate>Tue, 18 Mar 2025 15:41:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/redis/</guid><description>&lt;p&gt;Redis (Remote Dictionary Server) is a high-performance, open-source, in-memory data structure store, used as a database, cache, and message broker.&lt;/p&gt;
 &lt;h3 id="references"&gt;References
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://zhuanlan.zhihu.com/p/411888708" target="_blank" rel="noopener"
  &gt;知乎 超强、超详细Redis入门教程&lt;/a&gt;&lt;/p&gt;
@@ -4432,7 +4432,7 @@
 &lt;/div&gt;&lt;h4 id="considerations-for-sorted_set-type-data-operations"&gt;Considerations for sorted_set Type Data Operations
 &lt;/h4&gt;&lt;p&gt;The data storage space for the score is 64-bit; for an integer, the range is -9007199254740992 to 9007199254740992.
 The data saved in the score can also be a double-precision floating-point number. Based on the characteristics of double-precision floating-point numbers, precision might be lost, so it should be used with caution.
-The underlying storage of sorted_set is still based on the set structure. Therefore, data cannot be duplicated. If identical data is added repeatedly, the score value will simply be overwritten repeatedly, keeping the result of the last modification.&lt;/p&gt;</description></item><item><title>MySQL</title><link>https://ottercoconut.github.io/en/p/mysql/</link><pubDate>Mon, 17 Mar 2025 20:06:34 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/mysql/</guid><description>&lt;h3 id="references"&gt;References
+The underlying storage of sorted_set is still based on the set structure. Therefore, data cannot be duplicated. If identical data is added repeatedly, the score value will simply be overwritten repeatedly, keeping the result of the last modification.&lt;/p&gt;</description></item><item><title>MySQL</title><link>https://blog.kawausococo.top/en/p/mysql/</link><pubDate>Mon, 17 Mar 2025 20:06:34 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/mysql/</guid><description>&lt;h3 id="references"&gt;References
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="http://xuesql.cn/" target="_blank" rel="noopener"
  &gt;自学SQL网(教程 视频 练习全套)&lt;/a&gt;&lt;/p&gt;
 
@@ -5023,10 +5023,10 @@ The underlying storage of sorted_set is still based on the set structure. Theref
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;h4 id="example-problem"&gt;Example Problem
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_132438.png" alt="Example Problem 1" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_132438.png" alt="Example Problem 1" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="select-review-problems"&gt;SELECT Review Problems
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_134213.png" alt="Example Problem 2" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_134213.png" alt="Example Problem 2" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="using-expressions-in-queries"&gt;&lt;strong&gt;Using Expressions in Queries&lt;/strong&gt;
 &lt;/h3&gt;&lt;p&gt;Actually, &lt;code&gt;AS&lt;/code&gt; is not only used for assigning aliases to expressions; standard attribute columns and even tables can be assigned an alias, making the SQL easier to grasp.&lt;/p&gt;
@@ -5062,10 +5062,10 @@ The underlying storage of sorted_set is still based on the set structure. Theref
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="c1"&gt;-- (The condition requires the absolute value of this attribute multiplied by 10 to be greater than 500);
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-13_164705.png" alt="Example Problem 3" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-13_164705.png" alt="Example Problem 3" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="performing-statistics-in-queries"&gt;&lt;strong&gt;Performing Statistics in Queries&lt;/strong&gt;
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/v2-89b10c80ff69acdb02494042f55c59d2_1440w.webp" alt="Sample Image 1" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/v2-89b10c80ff69acdb02494042f55c59d2_1440w.webp" alt="Sample Image 1" loading="lazy" /&gt;&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
@@ -5129,7 +5129,7 @@ The number of data rows resulting from a &lt;code&gt;GROUP BY&lt;/code&gt; group
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;GROUP&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;BY&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;column&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-13_170736.png" alt="Example Problem 4" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-13_170736.png" alt="Example Problem 4" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;In the &lt;code&gt;GROUP BY&lt;/code&gt; grouping syntax, we know that the database first filters the data with &lt;code&gt;WHERE&lt;/code&gt;, and then groups the results. What if we want to filter out a few more rows from the already grouped data?
 A less commonly utilized syntax, the &lt;code&gt;HAVING&lt;/code&gt; syntax, will be employed to resolve this problem; it allows further &lt;code&gt;SELECT&lt;/code&gt; filtering on the post-grouping data.&lt;/p&gt;
 &lt;p&gt;The &lt;code&gt;HAVING&lt;/code&gt; syntax is identical to &lt;code&gt;WHERE&lt;/code&gt;, except the result set it operates on is different. In the case of the small datasets in our examples, &lt;code&gt;HAVING&lt;/code&gt; may not seem very useful, but when your data volume hits the thousands or millions with numerous attributes, it can be of immense help.&lt;/p&gt;
@@ -5163,7 +5163,7 @@ A less commonly utilized syntax, the &lt;code&gt;HAVING&lt;/code&gt; syntax, wil
 &lt;h4 id="inner-join-inner-connections"&gt;&lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; (Inner) Connections
 &lt;/h4&gt;&lt;p&gt;First, combine the data from two tables together, any data from either table that fails to find a counterpart via ID will be discarded. At this stage, you may envision the post-join data as an aggregation of two tables, where the remaining SQL clauses will continue their execution upon this combination (imagine it&amp;rsquo;s exactly the same as the previous single-table operations).
 Another method for comprehending an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; is to think of an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; as the intersection of two sets.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_142245.png" alt="Example Problem 5" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_142245.png" alt="Example Problem 5" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="outer-join-outer-connections"&gt;&lt;code&gt;OUTER JOIN&lt;/code&gt; Outer Connections
 &lt;/h4&gt;&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -5189,10 +5189,10 @@ Another method for comprehending an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/cod
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;When executing a connection on Table A to Table B, a &lt;strong&gt;&lt;code&gt;LEFT JOIN&lt;/code&gt;&lt;/strong&gt; retains all elements of A, unaffected by if they match successfully with B, conversely, a &lt;strong&gt;&lt;code&gt;RIGHT JOIN&lt;/code&gt;&lt;/strong&gt; retains all elements present inside B. Concluding, a &lt;strong&gt;&lt;code&gt;FULL JOIN&lt;/code&gt;&lt;/strong&gt; will simultaneously conserve all row items originating from both A and B regardless of achieving any matches.&lt;/p&gt;
 &lt;p&gt;Establishing a 1-to-1 linkage connecting two table schemas reserves A&amp;rsquo;s or B&amp;rsquo;s intrinsic entries, where if a provided column doesn&amp;rsquo;t reside within the opposite table, a &lt;code&gt;NULL&lt;/code&gt; is to fill up the consequential data.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_151348.png" alt="Example Problem 6" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_151348.png" alt="Example Problem 6" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="query-execution-order"&gt;Query Execution Order
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/v2-d414289449f1dcaaa8c81e13de989b57_1440w.webp" alt="Sample Image 2" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/v2-d414289449f1dcaaa8c81e13de989b57_1440w.webp" alt="Sample Image 2" loading="lazy" /&gt;&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt; 1
@@ -5257,7 +5257,7 @@ Another method for comprehending an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/cod
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;AND&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="k"&gt;OR&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="err"&gt;…&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_203039.png" alt="Example Problem 7" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_203039.png" alt="Example Problem 7" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="modifying-data"&gt;Modifying Data
 &lt;/h2&gt;

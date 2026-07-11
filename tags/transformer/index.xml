@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Transformer on 边个濑椰的博客</title><link>https://ottercoconut.github.io/tags/transformer/</link><description>Recent content in Transformer on 边个濑椰的博客</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Wed, 28 Jan 2026 14:31:08 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/tags/transformer/index.xml" rel="self" type="application/rss+xml"/><item><title>CS224N</title><link>https://ottercoconut.github.io/p/cs224n/</link><pubDate>Wed, 28 Jan 2026 14:31:08 +0800</pubDate><guid>https://ottercoconut.github.io/p/cs224n/</guid><description>&lt;h2 id="intro"&gt;Intro
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Transformer on 边个濑椰的博客</title><link>https://blog.kawausococo.top/tags/transformer/</link><description>Recent content in Transformer on 边个濑椰的博客</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Wed, 28 Jan 2026 14:31:08 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/tags/transformer/index.xml" rel="self" type="application/rss+xml"/><item><title>CS224N</title><link>https://blog.kawausococo.top/p/cs224n/</link><pubDate>Wed, 28 Jan 2026 14:31:08 +0800</pubDate><guid>https://blog.kawausococo.top/p/cs224n/</guid><description>&lt;h2 id="intro"&gt;Intro
 &lt;/h2&gt;&lt;p&gt;本篇是对&lt;a class="link" href="https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/" target="_blank" rel="noopener"
  &gt;Stanford CS 224N | Natural Language Processing with Deep Learning (Spring 2024)&lt;/a&gt; 这门课程的学习笔记。关于这门课的知识点，总结如下：&lt;/p&gt;
 &lt;ul&gt;
@@ -38,7 +38,7 @@
 &lt;li&gt;Use the &lt;strong&gt;similarity of the word vectors for c and o to calculate the probability&lt;/strong&gt; of o given c (or vice versa)&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Keep adjusting the word vectors&lt;/strong&gt; to maximize this probability&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/Word2Vec-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/Word2Vec-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="objective-function"&gt;Objective Function
 &lt;/h4&gt;&lt;p&gt;那么如何计算其似然程度(Likelihood)呢，For each position = $t=1,......,T$, predict context words within a window of fixed size $m$, given center word $w_t$. Data likelihood :
 &lt;/p&gt;
@@ -175,7 +175,7 @@ $$&lt;p&gt;
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://nlp.stanford.edu/pubs/glove.pdf" target="_blank" rel="noopener"
  &gt;original GloVe papar&lt;/a&gt; (Global Vectors for Word Representation)&lt;/p&gt;
 &lt;h4 id="co-occurrence-martix"&gt;Co-occurrence Martix
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/co-occurrence.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/co-occurrence.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;构建共现矩阵的方法非常简单，首先设定窗口长度，然后对在窗口长度内出现的共现词频率进行计数，一个简单的例子如上图（窗口为1，仅算相邻词）。但是：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;词向量&lt;strong&gt;维度&lt;/strong&gt;会随着语料库中词汇的增多而大幅&lt;strong&gt;增加&lt;/strong&gt;，这会导致所需存储空间增大，且矩阵会变得相当&lt;strong&gt;稀疏&lt;/strong&gt;，基于此构建的模型&lt;strong&gt;鲁棒性较差&lt;/strong&gt;；&lt;/li&gt;
@@ -183,7 +183,7 @@ $$&lt;p&gt;
 &lt;li&gt;没有反映出词距与词相关性之间的联系。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;那么如何进行降维来优化？经典的方法是进行SVD矩阵分解（虽然问了AI也没明白原理，而且Assignment1中用一个&lt;code&gt;sklearn&lt;/code&gt;的函数就解决了）&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/SVD.png" alt="" loading="lazy" /&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/SVD.png" alt="" loading="lazy" /&gt;
 &lt;/p&gt;
 $$
 X = U \Sigma V^T
@@ -342,8 +342,8 @@ $$&lt;ul&gt;
 &lt;p&gt;&lt;a class="link" href="https://cs231n.github.io/optimization-2/" target="_blank" rel="noopener"
  &gt;CS231n Deep Learning for Computer Vision on Backprop&lt;/a&gt;&lt;/p&gt;
 &lt;h3 id="structure"&gt;Structure
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="non-linearities"&gt;Non-linearities
 &lt;/h3&gt;&lt;p&gt;为什么神经网络需要非线性(Non-linearities)？&lt;/p&gt;
@@ -356,13 +356,13 @@ $$&lt;ul&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;左下侧图对&lt;/strong&gt;：左图显示线性分类（只能画直线），无法区分复杂的红绿点分布；右图显示非线性分类（可以画曲线），完美分割了数据。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;右侧三张波形图&lt;/strong&gt;：展示了随着函数复杂度的增加，只有非线性模型才能拟合这些起伏的蓝点（观测数据）。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;关于常用的非线性函数，在《智能计算系统》课上均有学习，不多赘述&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="gradients"&gt;Gradients
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://cs231n.stanford.edu/handouts/derivatives.pdf" target="_blank" rel="noopener"
@@ -522,13 +522,13 @@ $$&lt;p&gt;那么我们究竟应该以什么样的“形状”来呈现导数结
 &lt;/ul&gt;
 &lt;h3 id="backpropagation"&gt;Backpropagation
 &lt;/h3&gt;&lt;p&gt;按流程逐步计算各函数，从输入得到输出，即是&lt;strong&gt;正向传播(Forward Propagation)&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;对于反向传播中的单个节点，有$downstream\ gradient=upstream\ gradient\times local\ gradient$&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;对于单节点的多输入，upstream gradient不变，各输入的local gradient不同，但计算公式是不变的&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;下面举个多输入的实际例子&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;我们可以在这个基础上，假设输入y的值变为了2.1，那么$a=x+y=3.1$，$b=max(y+z)=y=2.1$，$a\times b=6.51$&lt;/p&gt;
 &lt;p&gt;所以，y值变化的0.1导致了结果0.51的变化，那么梯度就是$\frac{\Delta f}{\Delta y}=5.1$&lt;/p&gt;
 &lt;h4 id="implementations"&gt;Implementations
@@ -582,16 +582,16 @@ $$&lt;ul&gt;
 &lt;/ul&gt;
 &lt;p&gt;语言中很容易出现歧义(ambiguity)，在英语里有了介词短语，歧义就更多了，举个例子：&lt;/p&gt;
 &lt;p&gt;&amp;ldquo;Scientists count whales from space&amp;quot;可以理解为&amp;quot;Scientists [count] [whales from space]&amp;rdquo; 或者 &amp;ldquo;Scientists [count whales] [from space]&amp;rdquo; ……&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="dependency-grammar-and-treebanks"&gt;Dependency Grammar and Treebanks
 &lt;/h3&gt;&lt;p&gt;Dependency syntax postulates that syntactic structure consists of relations between
 lexical items, normally binary asymmetric relations (“arrows”) called dependencies&lt;/p&gt;
 &lt;p&gt;下图是个比较古老的&amp;quot;dependency structure&amp;quot;&lt;/p&gt;
 &lt;p&gt;An arrow connects a head (governor, superior, regent) with a dependent (modifier, inferior, subordinate)&lt;/p&gt;
 &lt;p&gt;Usually, dependencies form a tree (a connected, acyclic, single-root graph)&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="annotated-data"&gt;Annotated Data
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;起初，构建语言库（Treebank）似乎比手动编写语法规则要慢得多，且看起来没那么有用。手动标注数据确实是件麻烦的工作，但现在看来，却有很大的优势：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;复用性(Reusability)：一套标注好的数据可以用来训练多种解析器（Parsers）、词性标注器（POS Taggers）&lt;/li&gt;
@@ -667,7 +667,7 @@ lexical items, normally binary asymmetric relations (“arrows”) called depend
 &lt;h4 id="projectivity"&gt;Projectivity
 &lt;/h4&gt;&lt;p&gt;如果一个句子的单词按线性顺序排列，且所有的依存弧（dependency arcs）都画在单词上方时，&lt;strong&gt;没有任何两条弧线发生交叉&lt;/strong&gt;，那么这个解析就是“投影的”。那么互出现了交叉，就是非投影的(non-projectivity)，说明发生了“长距离位移”或结构重叠。&lt;/p&gt;
 &lt;p&gt;但是现实中非投影的例子很常见，比如&amp;quot;&lt;em&gt;Who did Bill buy the coffee from yesterday&lt;/em&gt;&amp;quot;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="transition-based-dependency-parser"&gt;Transition-Based Dependency Parser
 &lt;/h3&gt;&lt;p&gt;首先，这Transition-Based Dependency Parser分有一个Stack和一个Buffer，和三种操作：&lt;/p&gt;
 &lt;p&gt;Start: $\sigma = [ROOT], \beta = w_1, ..., w_n, A = \emptyset$&lt;/p&gt;
@@ -698,7 +698,7 @@ lexical items, normally binary asymmetric relations (“arrows”) called depend
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;那么下面先来举个例子：Analysis of &amp;ldquo;&lt;em&gt;I ate fish&lt;/em&gt;&amp;rdquo;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-5.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-5.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;&lt;strong&gt;Left Arc&lt;/strong&gt;操作 生成了一个由栈顶指向第二个元素的弧，建立了&amp;quot;&lt;code&gt;ate&lt;/code&gt;&amp;ldquo;是中心词，&amp;ldquo;I&amp;quot;依存于&amp;rdquo;&lt;code&gt;ate&lt;/code&gt;&amp;ldquo;的关系。然后将&amp;rdquo;&lt;code&gt;I&lt;/code&gt;&amp;ldquo;移出栈。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Shift&lt;/strong&gt;操作 将&amp;rdquo;&lt;code&gt;fish&lt;/code&gt;&amp;ldquo;从缓冲区移入栈中&lt;/li&gt;
@@ -707,7 +707,7 @@ lexical items, normally binary asymmetric relations (“arrows”) called depend
 &lt;/ol&gt;
 &lt;h4 id="evaluation-of-dependency-parsing"&gt;Evaluation of Dependency Parsing
 &lt;/h4&gt;&lt;p&gt;评价依存分析的指标分为&lt;strong&gt;UAS&lt;/strong&gt;（无标签附件分数）和 &lt;strong&gt;LAS&lt;/strong&gt;（有标签附件分数），下面是一个具体的例子: &amp;ldquo;&lt;em&gt;[ROOT] She saw the video lecture.&lt;/em&gt;&amp;quot;，表中&amp;quot;Gold&amp;quot;是标准答案，&amp;ldquo;Parsed&amp;quot;是分析出的答案：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-6.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-6.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;可见，UAS计算的是&lt;code&gt;Head&lt;/code&gt;寻找得是否正确，本例中第三个&amp;quot;the&amp;quot;的依存词和标准不符。&lt;/li&gt;
 &lt;li&gt;LAS计算的它们之间的关系类型是否标注正确，即&lt;code&gt;Head&lt;/code&gt;和关系标签(&lt;code&gt;label&lt;/code&gt;)都要一致，本例中只有&amp;quot;She&amp;quot;和&amp;quot;saw&amp;quot;是与标准相符的。&lt;/li&gt;
@@ -715,7 +715,7 @@ lexical items, normally binary asymmetric relations (“arrows”) called depend
 &lt;h3 id="neural-dependency-parsing"&gt;Neural dependency parsing
 &lt;/h3&gt;&lt;p&gt;More than 95% of parsing time is consumed by feature computation&lt;/p&gt;
 &lt;p&gt;所以，我们可以用神经网络来加速特征提取，当然其方法还是基于上面的基于转移（Transition-based）的神经依存句法分析器。具体使用了了向量化、非线性等深度学习知识搭建出了第一个基于神经网络的依存分析器(2014年)。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-7.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-7.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="recurrent-neural-networks"&gt;Recurrent Neural Networks
 &lt;/h2&gt;&lt;h3 id="language-modeling"&gt;Language Modeling
 &lt;/h3&gt;&lt;p&gt;语言模型(Language Modeling) 简单地讲就是输入文本（词），输出概率。
@@ -775,7 +775,7 @@ $$&lt;p&gt;
 &lt;li&gt;若是n需要增加，语料库的size也要大幅增加&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h3 id="a-fixed-window-neural-language-model"&gt;A fixed-window neural Language Model
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/RNN-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/RNN-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;输入层 (Words / One-hot vectors)&lt;/strong&gt;: 输入为单词的 one-hot 向量 $\boldsymbol{x}^{(1)}, \boldsymbol{x}^{(2)}, \boldsymbol{x}^{(3)}, \boldsymbol{x}^{(4)}$。&lt;/p&gt;
@@ -818,7 +818,7 @@ $$
 &lt;h3 id="rnn-language-model"&gt;RNN Language Model
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://karpathy.github.io/2015/05/21/rnn-effectiveness/" target="_blank" rel="noopener"
  &gt;The Unreasonable Effectiveness of Recurrent Neural Networks&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/RNN-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/RNN-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;RNN 的优点&lt;/strong&gt;：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;可以处理&lt;strong&gt;任意长度&lt;/strong&gt;的输入。&lt;/li&gt;
@@ -923,11 +923,11 @@ $$&lt;p&gt;
 $$
 \boldsymbol{h}^{(t)} = \boldsymbol{o}^{(t)} \odot \tanh \boldsymbol{c}^{(t)}
 $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-chain.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-chain.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;在上图中，每条线都承载着一个完整的向量，从一个节点的输出指向其他节点的输入。粉色圆圈代表逐点运算，例如向量加法，而黄色方框代表已学习的神经网络层。合并的线条表示连接，而分叉的线条表示其内容被复制，并将副本发送到不同的位置。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-C-line.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-C-line.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;LSTM 的关键在于单元状态，也就是图中贯穿顶部的水平线。&lt;/p&gt;
@@ -938,17 +938,17 @@ $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
 &lt;p&gt;门是一种选择性地允许信息通过的方式。它们由一个 sigmoid 神经网络层和一个逐点乘法运算组成。&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-f.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-f.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;LSTM 的第一步是决定我们要从细胞状态中丢弃什么信息 。这个决定由一个称为“遗忘门层”的 sigmoid 层来做出 。它接收 $h_{t-1}$ 和 $x_t$，并为细胞状态 $C_{t-1}$ 中的每个数字输出一个介于 0 和 1 之间的数值；1 代表“完全保留”，而 0 代表“彻底丢弃” 。&lt;/li&gt;
 &lt;li&gt;让我们回到之前那个尝试根据前面所有单词预测下一个单词的语言模型例子 。在这样一个问题中，细胞状态可能包含了当前主语的性别信息，以便模型能使用正确的代词 。当我们看到一个新的主语时，我们会希望忘记旧主语的性别 。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-i.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-i.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;下一步是决定我们要将什么新信息存储在细胞状态中 。这包含两个部分。首先，一个称为“输入门层”的 sigmoid 层决定了我们将更新哪些值；接着，一个 $\tanh$ 层创建了一个包含新候选值的向量 $\tilde{C}_t$，这些值可以被添加到状态中。在下一步里，我们将结合这两个部分来对状态进行更新 。&lt;/li&gt;
 &lt;li&gt;在我们的语言模型例子中，我们会希望将新主语的性别添加到细胞状态中，以替换我们正在遗忘的旧性别信息 。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-C.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-C.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;现在是时候将旧的细胞状态 $C_{t-1}$ 更新为新的细胞状态 $C_t$ 了。前面的步骤已经决定了要做什么，我们只需要去实际执行它 。&lt;/p&gt;
@@ -958,7 +958,7 @@ $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
 &lt;p&gt;在语言模型的例子中，正是在这里，我们实际丢弃了关于旧主语性别的信息，并添加了新信息，就像我们在前面步骤中决定的那样 。&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-o.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-o.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;最后，我们需要决定我们要输出什么 。这个输出将基于我们的细胞状态，但会是一个经过过滤的版本 。&lt;/p&gt;
@@ -996,7 +996,7 @@ $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
 &lt;li&gt;Encoder负责读取源语言句子，但在读取过程中它不产生实际的翻译输出，而是不断更新其隐藏状态。当 Encoder 处理完源句子的最后一个词后，其&lt;strong&gt;最终的隐藏状态&lt;/strong&gt;（Final Hidden State）被视作整个句子的语义浓缩。它充当了一个“信息瓶颈”，因为整个源句子的所有复杂含义都必须被压缩进这一个固定维度的向量中。&lt;/li&gt;
 &lt;li&gt;Decodere端的 LSTM 本质上是一个&lt;strong&gt;条件语言模型 (Conditional Language Model)&lt;/strong&gt;，初始隐藏状态不再是随机的或全零的，而是被严格赋值为 Encoder 输出的那个“瓶颈”向量。这意味着 Decoder 的所有生成动作都是&lt;strong&gt;以源句子的语义向量为条件&lt;/strong&gt;展开的。
 在每一个时间步，它根据当前的隐藏状态输出概率最高的词，并将该词（Feeding in last word）作为下一步的输入继续循环，直到生成句子结束标记 &lt;code&gt;&amp;lt;EOS&amp;gt;&lt;/code&gt;。&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Pytorch基础</title><link>https://ottercoconut.github.io/p/pytorch%E5%9F%BA%E7%A1%80/</link><pubDate>Thu, 22 Jan 2026 10:49:28 +0800</pubDate><guid>https://ottercoconut.github.io/p/pytorch%E5%9F%BA%E7%A1%80/</guid><description>&lt;p&gt;本篇是对Pytorch基础使用的学习，主要基于B站小土堆的https://www.bilibili.com/video/BV1hE411t7RN/以及Gemini的帮助，除实践外也包含了一些深度学习模型的原理&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Pytorch基础</title><link>https://blog.kawausococo.top/p/pytorch%E5%9F%BA%E7%A1%80/</link><pubDate>Thu, 22 Jan 2026 10:49:28 +0800</pubDate><guid>https://blog.kawausococo.top/p/pytorch%E5%9F%BA%E7%A1%80/</guid><description>&lt;p&gt;本篇是对Pytorch基础使用的学习，主要基于B站小土堆的https://www.bilibili.com/video/BV1hE411t7RN/以及Gemini的帮助，除实践外也包含了一些深度学习模型的原理&lt;/p&gt;
 &lt;h2 id="dataset"&gt;Dataset
 &lt;/h2&gt;&lt;p&gt;An abstract class representing a &lt;code&gt;Dataset&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;All datasets that represent a map from keys to data samples should subclass it. All subclasses should overwrite &lt;code&gt;__getitem__&lt;/code&gt;, supporting fetching a data sample for a given key. Subclasses could also optionally overwrite &lt;code&gt;__len__&lt;/code&gt;, which is expected to return the size of the dataset by many &lt;code&gt;~torch.utils.data.Sampler&lt;/code&gt; implementations and the default options of &lt;code&gt;~torch.utils.data.DataLoader&lt;/code&gt;. Subclasses could also optionally implement &lt;code&gt;__getitems__&lt;/code&gt;, for speedup batched samples loading. This method accepts list of indices of samples of batch and returns list of samples.&lt;/p&gt;
@@ -1777,7 +1777,7 @@ $$&lt;p&gt;$W_{out}$计算同理&lt;/p&gt;
 &lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;针对CIFAR10图像数据集的简单分类模型实战&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/pytorch/Screenshot_2026-01-26_140919.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/pytorch/Screenshot_2026-01-26_140919.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;首先了解Sequential，&lt;code&gt;nn.Sequential&lt;/code&gt; 是 &lt;code&gt;nn.Module&lt;/code&gt; 的一个特殊子类，它的作用是&lt;strong&gt;自动完成 &lt;code&gt;forward&lt;/code&gt; 逻辑&lt;/strong&gt;。注意：其中每一个参数都是某层的类，所以要写逗号。Sequential既简化了模型定义，也简化了&lt;code&gt;forward()&lt;/code&gt;。&lt;/li&gt;
 &lt;/ul&gt;

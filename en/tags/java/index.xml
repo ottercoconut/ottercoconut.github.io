@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Java on ottercoconut's Blog</title><link>https://ottercoconut.github.io/en/tags/java/</link><description>Recent content in Java on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Tue, 01 Apr 2025 14:49:00 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/en/tags/java/index.xml" rel="self" type="application/rss+xml"/><item><title>Maven Fundamentals</title><link>https://ottercoconut.github.io/en/p/maven-fundamentals/</link><pubDate>Tue, 01 Apr 2025 14:49:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/maven-fundamentals/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Java on ottercoconut's Blog</title><link>https://blog.kawausococo.top/en/tags/java/</link><description>Recent content in Java on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Tue, 01 Apr 2025 14:49:00 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/en/tags/java/index.xml" rel="self" type="application/rss+xml"/><item><title>Maven Fundamentals</title><link>https://blog.kawausococo.top/en/p/maven-fundamentals/</link><pubDate>Tue, 01 Apr 2025 14:49:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/maven-fundamentals/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://liaoxuefeng.com/books/java/maven/index.html" target="_blank" rel="noopener"
  &gt;Maven Fundamentals - Java Tutorial - Liao Xuefeng&amp;rsquo;s Official Website&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="maven-fundamentals"&gt;Maven Fundamentals
@@ -543,7 +543,7 @@
 &lt;li&gt;mvn clean package&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Normally, we always execute the goals natively bound by default to the phase, so it is unnecessary to specify the goal.&lt;/p&gt;
-&lt;hr&gt;</description></item><item><title>Java Multithreading</title><link>https://ottercoconut.github.io/en/p/java-multithreading/</link><pubDate>Fri, 21 Mar 2025 14:50:07 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/java-multithreading/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
+&lt;hr&gt;</description></item><item><title>Java Multithreading</title><link>https://blog.kawausococo.top/en/p/java-multithreading/</link><pubDate>Fri, 21 Mar 2025 14:50:07 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/java-multithreading/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://liaoxuefeng.com/books/java/threading/index.html" target="_blank" rel="noopener"
  &gt;Multithreading - Java Tutorial - Liao Xuefeng&amp;rsquo;s Official Website&lt;/a&gt;&lt;/p&gt;
 
@@ -1236,7 +1236,7 @@
  &gt;Thread State - Java Tutorial - Liao Xuefeng&amp;rsquo;s Official Website&lt;/a&gt;&lt;/p&gt;
 &lt;h4 id="the-system---five-states"&gt;The System - Five States
 &lt;/h4&gt;&lt;p&gt;Thread states can be divided into five states at the operating system level:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Initial state: The state when the thread object is created.&lt;/li&gt;
 &lt;li&gt;Runnable state (Ready state): After calling the &lt;code&gt;start()&lt;/code&gt; method, it enters the ready state, which implies it&amp;rsquo;s prepared to be scheduled and executed by the CPU.&lt;/li&gt;
@@ -1246,7 +1246,7 @@
 &lt;/ol&gt;
 &lt;h4 id="java---six-states"&gt;Java - Six States
 &lt;/h4&gt;&lt;p&gt;In a Java program, a thread object can only call the &lt;code&gt;start()&lt;/code&gt; method once to initiate a new thread, and it executes the &lt;code&gt;run()&lt;/code&gt; method within the new thread. Once the &lt;code&gt;run()&lt;/code&gt; method finishes executing, the thread concludes. Hence, the states of a Java thread are as follows:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;NEW: The thread object is created.&lt;/li&gt;
 &lt;li&gt;Runnable: The thread enters this state after calling the &lt;code&gt;start()&lt;/code&gt; method. This state encompasses three scenarios:
@@ -1261,7 +1261,7 @@
 &lt;li&gt;TIMED_WAITING: The state after calling methods like &lt;code&gt;sleep(time)&lt;/code&gt;, &lt;code&gt;wait(time)&lt;/code&gt;, or &lt;code&gt;join(time)&lt;/code&gt;.&lt;/li&gt;
 &lt;li&gt;TERMINATED: The state after the thread has finished executing or thrown an exception.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;After a thread starts, it can switch among the &lt;code&gt;Runnable&lt;/code&gt;, &lt;code&gt;Blocked&lt;/code&gt;, &lt;code&gt;Waiting&lt;/code&gt;, and &lt;code&gt;Timed Waiting&lt;/code&gt; states until it finally transitions to the &lt;code&gt;Terminated&lt;/code&gt; state, at which point the thread terminates.&lt;/p&gt;
 &lt;p&gt;The reasons for a thread to terminate include:&lt;/p&gt;
 &lt;ul&gt;

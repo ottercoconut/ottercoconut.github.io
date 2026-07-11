@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>理论 on 边个濑椰的博客</title><link>https://ottercoconut.github.io/categories/%E7%90%86%E8%AE%BA/</link><description>Recent content in 理论 on 边个濑椰的博客</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Fri, 20 Feb 2026 14:10:19 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/categories/%E7%90%86%E8%AE%BA/index.xml" rel="self" type="application/rss+xml"/><item><title>计算机网络</title><link>https://ottercoconut.github.io/p/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/</link><pubDate>Fri, 20 Feb 2026 14:10:19 +0800</pubDate><guid>https://ottercoconut.github.io/p/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/</guid><description>&lt;p&gt;&lt;a class="link" href="https://space.bilibili.com/360996402/lists/533771?type=season" target="_blank" rel="noopener"
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>理论 on 边个濑椰的博客</title><link>https://blog.kawausococo.top/categories/%E7%90%86%E8%AE%BA/</link><description>Recent content in 理论 on 边个濑椰的博客</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Fri, 20 Feb 2026 14:10:19 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/categories/%E7%90%86%E8%AE%BA/index.xml" rel="self" type="application/rss+xml"/><item><title>计算机网络</title><link>https://blog.kawausococo.top/p/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/</link><pubDate>Fri, 20 Feb 2026 14:10:19 +0800</pubDate><guid>https://blog.kawausococo.top/p/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/</guid><description>&lt;p&gt;&lt;a class="link" href="https://space.bilibili.com/360996402/lists/533771?type=season" target="_blank" rel="noopener"
  &gt;湖科大教书匠 深入浅出计算机网络&lt;/a&gt;&lt;/p&gt;
 &lt;h1 id="计算机网络"&gt;计算机网络
 &lt;/h1&gt;&lt;h2 id="11-计算机网络在信息时代的作用"&gt;1.1 计算机网络在信息时代的作用
@@ -77,7 +77,7 @@
 &lt;li&gt;目标主机收到这些分组后，去掉它们的首部，将各数据段组合还原出原始报文。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="电路交换报文交换分组交换的对比"&gt;电路交换、报文交换、分组交换的对比
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-04-151109.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-04-151109.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;电路交换&lt;/p&gt;
@@ -259,7 +259,7 @@
 &lt;li&gt;吞吐量&lt;strong&gt;受网络的带宽或额定速率的限制&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="时延"&gt;时延
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-04-172857.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-04-172857.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="时延带宽积"&gt;时延带宽积
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;$时延带宽积 = 传播时延 \times 带宽 $&lt;/li&gt;
@@ -310,7 +310,7 @@
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;原理参考模型，从下到上以此为：&lt;strong&gt;物理层、数据链路层、网络层、运输层、应用层&lt;/strong&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-04-181131.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-04-181131.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="分层的必要性"&gt;分层的必要性
 &lt;/h4&gt;&lt;table&gt;
 	&lt;thead&gt;
@@ -343,7 +343,7 @@
 	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;h4 id="分层思想举例"&gt;分层思想举例
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-04-233936.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-04-233936.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="专用术语"&gt;专用术语
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;实体&lt;/strong&gt;
@@ -438,12 +438,12 @@
 &lt;/ul&gt;
 &lt;h2 id="23-传输方式"&gt;2.3 传输方式
 &lt;/h2&gt;&lt;h4 id="串行运输和并行运输"&gt;串行运输和并行运输
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-171623.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-171623.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="同步传输和异步传输"&gt;同步传输和异步传输
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-171637.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-171654.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-171637.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-171654.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="单向通信双向交替通信和双向同时通信"&gt;单向通信、双向交替通信和双向同时通信
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-171705.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-171705.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="24-编码与调制"&gt;2.4 编码与调制
 &lt;/h2&gt;&lt;h4 id="基本概念"&gt;基本概念
 &lt;/h4&gt;&lt;ul&gt;
@@ -499,9 +499,9 @@
 &lt;/ul&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-175121.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-175121.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="带通调制方法和混合调制方法"&gt;带通调制方法和混合调制方法
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-180704.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-180704.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="25-信道的极限容量"&gt;2.5 信道的极限容量
 &lt;/h2&gt;&lt;h4 id="造成信号失真的主要因素"&gt;造成信号失真的主要因素
 &lt;/h4&gt;&lt;ul&gt;
@@ -539,7 +539,7 @@
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-194812.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-194812.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="香农公式"&gt;香农公式
 &lt;/h4&gt;&lt;p&gt;&lt;strong&gt;带宽受限&lt;/strong&gt;且有&lt;strong&gt;高斯白噪声&lt;/strong&gt;干扰的信道的&lt;strong&gt;极限信息传输速率&lt;/strong&gt;&lt;/p&gt;
 $$
@@ -556,8 +556,8 @@ C：信道的极限信息传输速率（单位为b/s）&lt;/p&gt;
 &lt;li&gt;实际信道不可能无限制地提高频率带宽W或信道中的信噪比S/N。&lt;/li&gt;
 &lt;li&gt;实际信道中能够达到的信息传输速率，要比香农公式给出的极限传输速率低不少。这是因为在实际信道中，信号还要受到其他一些损伤，例如各种脉冲干扰和信号衰减等，这些因素在香农公式中并未考虑。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-195041.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-195412.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-195041.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-195412.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="26-信道复用技术"&gt;2.6 信道复用技术
 &lt;/h2&gt;&lt;h4 id="基本原理"&gt;基本原理
 &lt;/h4&gt;&lt;ul&gt;
@@ -603,10 +603,10 @@ $A\cdot B=\frac{1}{m}A_iB_i=0$&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-231025.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-231025.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="31-数据链路层概述"&gt;3.1 数据链路层概述
 &lt;/h2&gt;&lt;h4 id="在网络体系中的地位"&gt;在网络体系中的地位
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-234331.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-234331.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="链路数据链路和帧"&gt;链路、数据链路和帧
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;链路（Link）是指从一个节点到相邻节点的一段物理线路（有线或无线），而&lt;strong&gt;中间没有任何其他的交换节点&lt;/strong&gt;。&lt;/li&gt;
@@ -614,7 +614,7 @@ $A\cdot B=\frac{1}{m}A_iB_i=0$&lt;/li&gt;
 &lt;li&gt;计算机中的网络适配器（俗称网卡）和其相应的&lt;strong&gt;软件驱动程序&lt;/strong&gt;就实现了这些协议。&lt;strong&gt;一般的网络适配器都包含了物理层和数据链路层这两层的功能&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;帧（Frame）是&lt;strong&gt;数据链路层&lt;/strong&gt;对等实体之间在水平方向进行逻辑通信的&lt;strong&gt;协议数据单元PDU&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-01-05-233458.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-01-05-233458.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="32-数据链路层的三个重要问题"&gt;3.2 数据链路层的三个重要问题
 &lt;/h2&gt;&lt;h4 id="封装成帧和透明传输"&gt;封装成帧和透明传输
 &lt;/h4&gt;&lt;ul&gt;
@@ -668,8 +668,8 @@ $A\cdot B=\frac{1}{m}A_iB_i=0$&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-24-135310.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-24-135929.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-24-135310.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-24-135929.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="322-差错检测"&gt;3.2.2 差错检测
 &lt;/h3&gt;&lt;h4 id="误码"&gt;误码
@@ -707,13 +707,13 @@ $$&lt;p&gt;生成多项式各项系数构成的比特串：10111（计算冗余�
 &lt;/h5&gt;&lt;ul&gt;
 &lt;li&gt;发送方CRC操作&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-101057.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-102333.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-101057.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-102333.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;接收方CRC操作&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-101439.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-103107.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-101439.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-103107.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="总结"&gt;总结
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -738,7 +738,7 @@ $$&lt;p&gt;生成多项式各项系数构成的比特串：10111（计算冗余�
 &lt;li&gt;&lt;strong&gt;可靠传输服务并不局限于数据链路层&lt;/strong&gt;，其他各层均可选择实现可靠传输。&lt;/li&gt;
 &lt;li&gt;可靠传输的实现比较复杂，开销比较大，是否使用可靠传输取决于应用需求。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-104300.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-104300.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="停止-等待-sw-协议"&gt;停止-等待 (SW) 协议
 &lt;/h4&gt;&lt;h5 id="实现原理"&gt;实现原理
 &lt;/h5&gt;&lt;ul&gt;
@@ -753,10 +753,10 @@ $$&lt;p&gt;生成多项式各项系数构成的比特串：10111（计算冗余�
 &lt;li&gt;接收方发送ACK，若是传输&lt;strong&gt;中途丢失&lt;/strong&gt;，结合上一条，发送方就会&lt;strong&gt;超时重传&lt;/strong&gt;，但这样接收方就&lt;strong&gt;重复接收&lt;/strong&gt;了同一个DATA。为解决该问题，引入数据&lt;strong&gt;分组编号&lt;/strong&gt;，分组编号即0和1，DATA就该叫做DATA0/1。接收方&lt;strong&gt;丢弃重复的数据分组，再发送一个确认分组&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;更复杂的情况会出现ACK被发送方重复接收，同理需要给ACK分组编号。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-112517.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-112517.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;停止-等待协议属于自动请求重传（Automatic Repeat reQuest, ARQ）协议。&lt;/strong&gt; 即重传的请求是发送方自动进行的，而不是接收方请求发送方重传某个误码的数据分组。&lt;/p&gt;
 &lt;h5 id="信道利用率"&gt;信道利用率
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-113359.png" alt="" loading="lazy" /&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-113359.png" alt="" loading="lazy" /&gt;
 &lt;/p&gt;
 $$
 信道利用率\ U \approx \frac{T_D}{T_D + RTT + T_A}
@@ -787,9 +787,9 @@ $$&lt;p&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-111200.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-111200.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="回退n帧-gbn-协议"&gt;回退N帧 (GBN) 协议
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-115114.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-115114.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;在使用流水线传输方式时，发送方不能无限制地连续发送数据分组&lt;/strong&gt;，否则可能会导致网络中的路由器或接收方来不及处理这些数据分组，进而导致数据分组的丢失，这实际上是对网络资源的浪费。因此，必须采取措施来限制发送方连续发送数据分组的数量。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;回退N帧协议采用流水线传输方式，并且利用发送窗口来限制发送方连续发送数据分组的数量，这属于连续ARQ协议。&lt;/strong&gt;&lt;/li&gt;
@@ -807,7 +807,7 @@ $$&lt;p&gt;
 &lt;li&gt;收到多个重复确认时，可在重传计时器超时前尽早开始重传，由具体实现决定（即确定收到几个重复确认进行重传）。&lt;/li&gt;
 &lt;li&gt;发送窗口内某个已发送的数据分组产生超时重传时，发送窗口内该数据分组的后续已发送的数据分组也必须全部重传，这就是回退N帧 (Go-back-N, GBN) 协议名称的由来。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-141807.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-141807.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h5 id="接收方"&gt;接收方
 &lt;/h5&gt;&lt;ul&gt;
 &lt;li&gt;接收窗口 $W_R = 1$ 的，因此只能按序接收数据分组。&lt;/li&gt;
@@ -820,7 +820,7 @@ $$&lt;p&gt;
 &lt;/li&gt;
 &lt;li&gt;接收方收到未按序到达的数据分组后，除丢弃外，还可对之前最后一个按序到达的数据分组进行重复确认，以便发送方尽快重传。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-142240.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-142240.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="选择重传协议"&gt;选择重传协议
 &lt;/h4&gt;&lt;p&gt;用 $n (n &gt; 1)$ 个比特给分组编号，发送窗口 $W_T$ 与接收窗口 $W_R$ 的关系如下：
 &lt;/p&gt;
@@ -862,7 +862,7 @@ $$&lt;ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="帧格式"&gt;帧格式
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-150751.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-150751.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;标志（Flag）字段&lt;/strong&gt;：PPP帧的定界符，取值为 &lt;strong&gt;0x7E&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;地址（Address）字段&lt;/strong&gt;：取值为 &lt;strong&gt;0xFF&lt;/strong&gt;，预留（目前没有什么作用）。&lt;/li&gt;
@@ -872,7 +872,7 @@ $$&lt;ul&gt;
 &lt;/ul&gt;
 &lt;h4 id="透明传输-1"&gt;透明传输
 &lt;/h4&gt;&lt;h5 id="面向字节的异步链路"&gt;面向字节的异步链路
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-151729.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-151729.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;发送方的处理：&lt;/p&gt;
@@ -890,7 +890,7 @@ $$&lt;ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="面向比特的同步链路"&gt;面向比特的同步链路
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-152240.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-152240.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;发送方的处理：&lt;/p&gt;
@@ -906,7 +906,7 @@ $$&lt;ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="差错检测-1"&gt;差错检测
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-153004.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-153004.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;帧检验序列FCS字段&lt;/strong&gt;：其值是使用&lt;strong&gt;循环冗余校验CRC&lt;/strong&gt;计算出的检错码。&lt;/li&gt;
 &lt;li&gt;CRC采用的生成多项式为：&lt;/li&gt;
@@ -915,7 +915,7 @@ $$
 CRC-CCITT = X^{16} + X^{12} + X^5 + 1
 $$&lt;h4 id="工作状态"&gt;工作状态
 &lt;/h4&gt;&lt;p&gt;以用户主机拨号接入因特网服务提供者ISP的拨号服务器的过程为例&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-153348.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-153348.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="34-共享式以太网"&gt;3.4 共享式以太网
 &lt;/h2&gt;&lt;table&gt;
 	&lt;thead&gt;
@@ -971,7 +971,7 @@ $$&lt;h4 id="工作状态"&gt;工作状态
 &lt;li&gt;网卡除要&lt;strong&gt;实现物理层和数据链路层功能&lt;/strong&gt;，其另外一个重要功能就是要进行&lt;strong&gt;并行传输和串行传输&lt;/strong&gt;的转换。由于网络的传输速率和计算机内部总线上的传输速率并不相同，因此在网卡的核心芯片中都会包含用于缓存数据的存储器。&lt;/li&gt;
 &lt;li&gt;在确保网卡硬件正确的情况下，为了使网卡正常工作，还必须要在计算机的操作系统中为网卡安装相应的设备驱动程序。驱动程序负责驱动网卡发送和接收帧。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-160633.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-160633.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="mac地址"&gt;MAC地址
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;在点对点信道，数据链路层不需要使用地址。而在广播信道，数据链路层必须使用地址来区分各主机。&lt;/li&gt;
@@ -979,7 +979,7 @@ $$&lt;h4 id="工作状态"&gt;工作状态
 &lt;li&gt;MAC地址是对网络上&lt;strong&gt;各接口&lt;/strong&gt;的唯一标识，而不是各设备的唯一标识。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="地址格式"&gt;地址格式
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-161212.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-161212.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;其中第 1 字节的 b1 位：G/L (Global/Local)&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;$G/L = 0$：全球管理&lt;/li&gt;
@@ -1088,7 +1088,7 @@ $$&lt;h4 id="工作状态"&gt;工作状态
 &lt;li&gt;在使用CSMA/CD协议时，由于正在发送帧的站点必须“边发送帧边检测碰撞”，因此站点不可能同时进行发送和接收，也就是不可能进行全双工通信，而&lt;strong&gt;只能进行半双工通信&lt;/strong&gt;（双向交替通信）。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="共享式以太网的争用期"&gt;共享式以太网的争用期
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-172730.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-172730.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;站点从发送帧开始，最多经过时长 $2\tau$（即 $\delta \to 0$）就可检测出所发送的帧是否遭遇了碰撞。&lt;/p&gt;
@@ -1120,7 +1120,7 @@ $$&lt;p&gt;
 &lt;p&gt;则总线长度为：$2 \times 10^8\ m/s \times 25.6\mu s = 5120m$&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-26-174651.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-26-174651.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="共享式以太网的最小最大帧长"&gt;共享式以太网的最小/最大帧长
 &lt;/h4&gt;&lt;h5 id="最小帧长"&gt;最小帧长
 &lt;/h5&gt;&lt;ul&gt;
@@ -1141,13 +1141,13 @@ $$
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-111734.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-111734.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h5 id="最大帧长"&gt;最大帧长
 &lt;/h5&gt;&lt;ul&gt;
 &lt;li&gt;一般来说，&lt;strong&gt;帧的数据载荷的长度应远大于帧首部和尾部的总长度&lt;/strong&gt;，这样可以&lt;strong&gt;提高帧的传输效率&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;然而，如果不限制数据载荷的长度上限，就可能使得&lt;strong&gt;帧的长度太长&lt;/strong&gt;，这会&lt;strong&gt;带来一些问题&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-112615.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-112615.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;以太网V2的MAC帧，最大长度为1518B。其中数据载荷最大为1500B，最小为46B。其它的部分：目的地址、源地址、类型和FCS共占了18B&lt;/li&gt;
 &lt;/ul&gt;
@@ -1193,7 +1193,7 @@ $$&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;当重传达 16次仍不能成功时&lt;/strong&gt;，表明同时打算发送帧的站点太多，以至于连续产生碰撞。此时应&lt;strong&gt;放弃重传&lt;/strong&gt;并向高层报告。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="信道利用率-1"&gt;信道利用率
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-115237.png" alt="" loading="lazy" /&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-115237.png" alt="" loading="lazy" /&gt;
 &lt;/p&gt;
 $$
 S_{max} = \frac{T_0}{T_0 + \tau} = \frac{1}{1 + \frac{\tau}{T_0}} = \frac{1}{1 + a}
@@ -1292,7 +1292,7 @@ $$&lt;ul&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-141446.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-141446.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="透明网桥的自学习和转发帧的流程"&gt;透明网桥的自学习和转发帧的流程
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -1362,7 +1362,7 @@ $$&lt;ul&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-145017.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-145017.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;table&gt;
 	&lt;thead&gt;
 			&lt;tr&gt;
@@ -1394,7 +1394,7 @@ $$&lt;ul&gt;
 			&lt;/tr&gt;
 	&lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-150438.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-150438.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;交换机一般都具有多种速率的接口，例如10Mb/s、100Mb/s、1Gb/s甚至10Gb/s的接口，大部分接口支持多速率自适应。&lt;/li&gt;
 &lt;li&gt;一般的交换机都采用“&lt;strong&gt;存储转发&lt;/strong&gt;”方式，为了减小交换机的转发时延，某些交换机采用了&lt;strong&gt;直通&lt;/strong&gt;（Cut-Through）交换方式。&lt;/li&gt;
@@ -1405,7 +1405,7 @@ $$&lt;ul&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-151448.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-151448.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="352-对比共享式以太网与交换式以太网"&gt;3.5.2 对比共享式以太网与交换式以太网
 &lt;/h3&gt;&lt;ul&gt;
@@ -1414,7 +1414,7 @@ $$&lt;ul&gt;
 &lt;li&gt;通过集线器连接，既扩大了广播域也扩大了碰撞域。通过交换机连接，只扩大广播域而不扩大碰撞域，碰撞域仍保持独立。通过路由器连接，广播域和碰撞域都保持独立。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id="36-以太网的mac帧格式"&gt;3.6 以太网的MAC帧格式
-&lt;/h2&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-154609.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h2&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-154609.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="37-虚拟局域网-vlan"&gt;3.7 虚拟局域网 VLAN
 &lt;/h2&gt;&lt;h3 id="371-虚拟局域网概述"&gt;3.7.1 虚拟局域网概述
 &lt;/h3&gt;&lt;h4 id="背景"&gt;背景
@@ -1466,7 +1466,7 @@ $$&lt;ul&gt;
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;IEEE 802.1Q帧也称为Dot One Q帧，它对以太网V2的MAC帧格式进行了扩展：在源地址字段和类型字段之间插入了&lt;strong&gt;4字节的VLAN标签&lt;/strong&gt;（tag）字段。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-162829.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-162829.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;标签协议标识符TPID&lt;/strong&gt;：长度为16比特，其值固定为0x8100，表示该帧是IEEE 802.1Q帧。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;优先级PRI&lt;/strong&gt;：长度为3比特，取值范围是0~7，值越大优先级越高。当网络阻塞时，设备优先发送优先级高的802.1Q帧。&lt;/li&gt;
@@ -1502,7 +1502,7 @@ $$&lt;ul&gt;
 对于帧的VID值等于接口的PVID值的802.1Q帧，将其“&lt;strong&gt;去标签&lt;/strong&gt;”&lt;strong&gt;转发&lt;/strong&gt;；对于帧的VID值不等于接口的PVID值802.1Q帧，将其&lt;strong&gt;直接转发&lt;/strong&gt;。因此，从Trunk接口转发出的帧，可能是普通以太网MAC帧，也可能是802.1Q帧。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id="38-以太网的发展"&gt;3.8 以太网的发展
-&lt;/h2&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-163837.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h2&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-163837.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;都使用&lt;strong&gt;IEEE 802.3的帧格式&lt;/strong&gt;&lt;/li&gt;
 &lt;li&gt;都遵守&lt;strong&gt;IEEE 802.3的最小帧长和最大帧长&lt;/strong&gt;的规定&lt;/li&gt;
@@ -1514,7 +1514,7 @@ $$&lt;ul&gt;
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;网络层的主要任务就是&lt;strong&gt;将分组从源主机经过多个网络和多段链路传输到目的主机&lt;/strong&gt;，可以将该任务划分为&lt;strong&gt;分组转发&lt;/strong&gt;和&lt;strong&gt;路由选择&lt;/strong&gt;两种重要的功能。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-27-170843.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-27-170843.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="网络层向其上层提供的两种服务"&gt;网络层向其上层提供的两种服务
 &lt;/h4&gt;&lt;table&gt;
 	&lt;thead&gt;
@@ -1610,7 +1610,7 @@ $$&lt;ul&gt;
 &lt;/h5&gt;&lt;ul&gt;
 &lt;li&gt;由于IPv4地址由32比特构成，不方便阅读、记录以及输入等，因此IPv4地址采用&lt;strong&gt;点分十进制表示方法&lt;/strong&gt;以方便用户使用。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-095009.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-095009.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h4 id="分类编址"&gt;分类编址
 &lt;/h4&gt;&lt;ul&gt;
@@ -1720,7 +1720,7 @@ $$&lt;ul&gt;
 			&lt;/tr&gt;
 	&lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-113743.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-113743.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h5 id="一般不使用的特殊ipv4地址"&gt;一般不使用的特殊IPv4地址
 &lt;/h5&gt;&lt;table&gt;
 	&lt;thead&gt;
@@ -1776,8 +1776,8 @@ $$&lt;ul&gt;
 			&lt;/tr&gt;
 	&lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-113904.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-114131.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-113904.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-114131.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h4 id="划分子网"&gt;划分子网
 &lt;/h4&gt;&lt;ul&gt;
@@ -1820,8 +1820,8 @@ $$&lt;ul&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-144748.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-145204.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-144748.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-145204.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="无分类编址"&gt;无分类编址
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -1858,22 +1858,22 @@ $$&lt;ul&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;使用CIDR的一个好处是，可以根据客户的需要&lt;strong&gt;分配适当大小的CIDR地址块&lt;/strong&gt;，因此可以更加有效地分配IPv4的地址空间。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-155034.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-155034.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="路由聚合"&gt;路由聚合
 &lt;/h5&gt;&lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;使用CIDR的另一个好处是&lt;strong&gt;路由聚合&lt;/strong&gt;（也称为&lt;strong&gt;构造超网&lt;/strong&gt;）。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-155253.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-155253.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;网络前缀越长，地址块越小，路由越具体&lt;/strong&gt;；&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;若路由器查表转发分组时发现有多条路由条目匹配，则选择网络前缀最长的那条路由条目，这称为&lt;strong&gt;最长前缀匹配&lt;/strong&gt;，因为这样的路由更具体。&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-152545.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-155422.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-152545.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-155422.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;【2021年 题35】现将一个IP网络划分为3个子网，若其中一个子网是192.168.9.128/26，则下列网络中。不可能是另外两个子网之一的是( )
@@ -1937,7 +1937,7 @@ D. 192.168.9.192/27&lt;/p&gt;
 &lt;/ul&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-02-28-172549.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-02-28-172549.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="使用变长子网掩码划分子网"&gt;使用变长子网掩码划分子网
 &lt;/h4&gt;&lt;p&gt;【举例】假设申请到的C类网络为218.75.230.0/24，使用变长的子网掩码给下图所示的小型互联网中的各设备分配IPv4地址。&lt;/p&gt;
 &lt;p&gt;应用需求：从地址块218.75.230.0/24中取出5个地址块：/30, /28, /28, /28, /27, 按需分配给图中的5个网络。&lt;/p&gt;
@@ -1954,18 +1954,18 @@ D. 192.168.9.192/27&lt;/p&gt;
 &lt;/ul&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-093223.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-093533.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-093223.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-093533.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="424-ipv4地址与mac地址"&gt;4.2.4 IPv4地址与MAC地址
 &lt;/h3&gt;&lt;h4 id="ipv4地址与mac地址的封装位置"&gt;IPv4地址与MAC地址的封装位置
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-093821.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-093821.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="数据报传送过程中ipv4地址与mac地址的变化情况"&gt;数据报传送过程中IPv4地址与MAC地址的变化情况
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;在数据包的传送过程中，数据包的源IP地址和目的IP地址保持不变。&lt;/li&gt;
 &lt;li&gt;在数据包的传送过程中，数据包的源MAC地址和目的MAC地址逐链路（或网络）改变。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-093841.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-093841.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="ipv4地址与mac地址的关系"&gt;IPv4地址与MAC地址的关系
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;如果仅使用MAC地址进行通信，则会出现以下主要问题：
@@ -2000,7 +2000,7 @@ D. 192.168.9.192/27&lt;/p&gt;
 &lt;p&gt;转发表中的MAC地址与交换机接口号的对应关系记录也要周期性删除，因为这种对应关系并不是永久不变的。&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-102041.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-102041.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;ARP 协议的相关注意事项：
 &lt;ul&gt;
@@ -2028,10 +2028,10 @@ D. 192.168.9.192/27&lt;/p&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-104601.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-104601.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="427-ipv4数据报的首部格式"&gt;4.2.7 IPv4数据报的首部格式
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-112701.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-112701.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="首部长度"&gt;首部长度
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -2076,7 +2076,7 @@ D. 192.168.9.192/27&lt;/p&gt;
 &lt;/ul&gt;
 &lt;h4 id="分片"&gt;分片
 &lt;/h4&gt;&lt;p&gt;【举例】某个IPv4数据报总长度为3820字节，采用20字节固定首部，根据数据链路层要求，需要将该IPv4数据报分片为长度不超过1420字节的数据报片。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-113819.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-113819.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;table&gt;
 	&lt;thead&gt;
 			&lt;tr&gt;
@@ -2166,7 +2166,7 @@ D. 192.168.9.192/27&lt;/p&gt;
 &lt;li&gt;生存时间字段后来改为以“&lt;strong&gt;跳数&lt;/strong&gt;”为单位，&lt;strong&gt;路由器收到待转发的IPv4数据报时，将其首部中的该字段的值减1，若结果不为0就转发，否则就丢弃&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;【举例】生存时间TTL字段的作用 —— &lt;strong&gt;防止被错误路由的IPv4数据报无限制地在因特网中兜圈&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-115555.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-115555.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="协议"&gt;协议
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -2205,7 +2205,7 @@ D. 192.168.9.192/27&lt;/p&gt;
 &lt;li&gt;长度为16个比特，用于检测IPv4数据报在传输过程中其&lt;strong&gt;首部是否出现了差错&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;IPv4数据报每经过一个路由器，其首部中的某些字段的值（例如生存时间TTL、标志以及片偏移等）都可能发生变化，因此&lt;strong&gt;路由器都要重新计算一下首部检验和&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-09-133113.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-09-133113.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;上述检验和的计算方法不仅用于IP协议，还用于运输层的用户数据报协议UDP和传输控制协议TCP，常被称为&lt;strong&gt;因特网检验和&lt;/strong&gt;（Internet Checksum）。这种检验和的检错性能虽然不如CRC，但更易用软件实现。&lt;/li&gt;
 &lt;/ul&gt;
@@ -2555,7 +2555,7 @@ D. 9, 20, 28, 20&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="基于链路状态数据库进行最短路径优先计算"&gt;基于链路状态数据库进行最短路径优先计算
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-12-144642.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-12-144642.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="ospf分组类型"&gt;OSPF分组类型
 &lt;/h4&gt;&lt;table&gt;
 	&lt;thead&gt;
@@ -2618,7 +2618,7 @@ $$
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;采用划分区域的方法，虽然使交换信息的种类增多了，同时也使OSPF协议更加复杂了，但这样做能使每一个区域内部交换路由信息的通信量大大减小，因而使OSPF协议能够用于规模更大的自治系统AS。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-12-150725.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-12-150725.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="445-边界网关协议bgp"&gt;4.4.5 边界网关协议BGP
 &lt;/h3&gt;&lt;h4 id="基本概念-3"&gt;基本概念
@@ -2628,7 +2628,7 @@ $$
 &lt;li&gt;AS之间的路由选择还必须考虑相关&lt;strong&gt;策略&lt;/strong&gt;，这些策略包括政治、经济、安全等，它们都是由网络管理员对每一个路由器进行设置的。但这些策略并不是自治系统之间的路由选择协议本身。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;BGP只能是力求寻找一条能够到达目的网络且比较好的路由（即不能兜圈子），而并非要寻找一条最佳路由&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-12-152501.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-12-152501.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;在配置BGP时，每个AS的管理员要选择至少一个路由器作为该AS的“&lt;strong&gt;BGP发言人&lt;/strong&gt;”。&lt;/li&gt;
 &lt;li&gt;一般来说，两个BGP发言人都是通过一个共享网络连接在一起的，而BGP发言人往往就是&lt;strong&gt;BGP边界路由器&lt;/strong&gt;。&lt;/li&gt;
@@ -2674,7 +2674,7 @@ $$
 &lt;p&gt;A. TCP、UDP、IP B. TCP、IP、UDP C. UDP、TCP、IP D. UDP、IP、TCP&lt;/p&gt;
 
  &lt;blockquote&gt;
- &lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-12-153301.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+ &lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-12-153301.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;从实现功能（路由选择）的角度看，这三个路由选择协议都属于网络层。&lt;/p&gt;
 &lt;p&gt;从数据包按网络体系结构逐层封装的角度看，RIP和BGP属于应用层，OSPF属于网络层。&lt;/p&gt;
 
@@ -2691,7 +2691,7 @@ $$
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-12-155825.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-12-155825.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="45-网际控制报文协议icmp"&gt;4.5 网际控制报文协议ICMP
 &lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;为了更有效地转发&lt;strong&gt;IP数据报&lt;/strong&gt;以及提高&lt;strong&gt;IP数据报&lt;/strong&gt;交付成功的机会，TCP/IP体系结构的&lt;strong&gt;网际层&lt;/strong&gt;使用了&lt;strong&gt;网际控制报文协议&lt;/strong&gt; (&lt;strong&gt;I&lt;/strong&gt;nternet &lt;strong&gt;C&lt;/strong&gt;ontrol &lt;strong&gt;M&lt;/strong&gt;essage &lt;strong&gt;P&lt;/strong&gt;rotocol, &lt;strong&gt;ICMP&lt;/strong&gt;) [RFC 792]。&lt;/li&gt;
@@ -2729,7 +2729,7 @@ $$
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;参数问题&lt;/strong&gt;：当路由器或目的主机收到IP数据报后发现其&lt;strong&gt;首部中有不正确的字段值&lt;/strong&gt;时，就丢弃该数据报，并向源点发送参数问题报文。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-145518.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-145518.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;改变路由（&lt;strong&gt;重定向&lt;/strong&gt;）：路由器把改变路由报文发送给主机，&lt;strong&gt;让主机知道下次应将IP数据报发送给另外的路由器&lt;/strong&gt;，这样可以&lt;strong&gt;通过更好的路由到达目的主机&lt;/strong&gt;。&lt;/p&gt;
@@ -2780,7 +2780,7 @@ $$
  &lt;p&gt;很显然，全世界可能有&lt;strong&gt;很多不同机构的专用网具有相同的专用 IP 地址&lt;/strong&gt;，但这并不会引起麻烦，因为这些专用地址&lt;strong&gt;仅在机构内部使用&lt;/strong&gt;。&lt;/p&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-151046.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-151046.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;VPN要保证传输数据的安全性，会将原始的&lt;strong&gt;内部IP数据报进行加密&lt;/strong&gt;，然后再&lt;strong&gt;将其封装成为在因特网上传送的外部IP数据报&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;同一机构内不同部门的内部网络所构成的VPN，又称为&lt;strong&gt;内联网VPN&lt;/strong&gt;。&lt;/li&gt;
@@ -2802,24 +2802,24 @@ $$
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-154151.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-154305.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-154151.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-154305.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="51-运输层概述"&gt;5.1 运输层概述
-&lt;/h2&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-161205.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h2&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-161205.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="511-进程间基于网络的通信"&gt;5.1.1 进程间基于网络的通信
 &lt;/h3&gt;&lt;ul&gt;
 &lt;li&gt;第2~4章依次介绍了计算机网络体系结构中的物理层、数据链路层和网络层，它们共同解决了将主机通过异构网络互联起来所面临的问题，实现了&lt;strong&gt;主机到主机的通信&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;然而在计算机网络中实际进行&lt;strong&gt;通信的真正实体，是位于通信两端主机中的进程&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;如何为&lt;strong&gt;运行在不同主机上的应用进程提供直接的逻辑通信服务&lt;/strong&gt;，就是运输层的主要任务。运输层协议又称为端到端协议。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-160732.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-160732.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;运输层向应用层实体屏蔽了下面网络核心的细节（例如网络拓扑、所采用的路由选择协议等），它使应用进程看见的就&lt;strong&gt;好像是在两个运输层实体之间有一条端到端的逻辑通信信道&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;根据应用需求的不同，&lt;strong&gt;因特网的运输层&lt;/strong&gt;为应用层提供了两种不同的运输层协议，即&lt;strong&gt;面向连接的TCP和无连接的UDP&lt;/strong&gt;，这两种协议就是本章要讨论的主要内容。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id="512-tcpip-运输层中的两个重要协议"&gt;5.1.2 TCP/IP 运输层中的两个重要协议
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-161752.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-161752.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="tcp"&gt;TCP
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;传输控制协议&lt;/strong&gt; (&lt;strong&gt;Transmission Control Protocol, TCP&lt;/strong&gt;) 为其上层提供的是&lt;strong&gt;面向连接的可靠的&lt;/strong&gt;数据传输服务。&lt;/li&gt;
@@ -2843,7 +2843,7 @@ $$
 &lt;li&gt;为了使运行不同操作系统的计算机的应用进程之间能够基于网络进行通信，就必须使用&lt;strong&gt;统一的方法对TCP/IP体系的应用进程进行标识&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;TCP/IP体系结构的运输层使用&lt;strong&gt;端口号&lt;/strong&gt;来标识和区分应用层的不同应用进程。端口号的&lt;strong&gt;长度为16比特&lt;/strong&gt;，取值范围是&lt;strong&gt;0~65535&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-164302.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-164302.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;熟知端口号&lt;/strong&gt;：&lt;strong&gt;由IANA分配给TCP/IP体系结构应用层中最重要的提示应用协议&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;登记端口号&lt;/strong&gt;：&lt;strong&gt;为没有熟知端口号的应用程序使用&lt;/strong&gt;。要使用这类端口号，&lt;strong&gt;必须在IANA进行登记，以防止重复&lt;/strong&gt;。例如，Microsoft RDP微软远程桌面应用程序使用的端口号是&lt;strong&gt;3389&lt;/strong&gt;。&lt;/li&gt;
@@ -2879,11 +2879,11 @@ $$
 &lt;li&gt;端口号只具有本地意义，即端口号只是为了标识本计算机网络协议栈应用层中的各应用进程。在因特网中，不同计算机中的相同端口号是没有关系的，即相互独立。另外，TCP和UDP端口号之间也是没有关系的。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="发送方的复用和接收方的分用"&gt;发送方的复用和接收方的分用
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-165029.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-network/Screenshot-2026-03-13-165124.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-165029.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-network/Screenshot-2026-03-13-165124.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="514-udp和tcp的对比"&gt;5.1.4 UDP和TCP的对比
-&lt;/h3&gt;</description></item><item><title>数据挖掘</title><link>https://ottercoconut.github.io/p/%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98/</link><pubDate>Sun, 23 Nov 2025 21:42:00 +0800</pubDate><guid>https://ottercoconut.github.io/p/%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98/</guid><description>&lt;h3 id="数据挖掘复习"&gt;数据挖掘复习
+&lt;/h3&gt;</description></item><item><title>数据挖掘</title><link>https://blog.kawausococo.top/p/%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98/</link><pubDate>Sun, 23 Nov 2025 21:42:00 +0800</pubDate><guid>https://blog.kawausococo.top/p/%E6%95%B0%E6%8D%AE%E6%8C%96%E6%8E%98/</guid><description>&lt;h3 id="数据挖掘复习"&gt;数据挖掘复习
 &lt;/h3&gt;&lt;p&gt;内容来自PPT及最后课上画的重点信息&lt;/p&gt;
 &lt;h4 id="复习题ppt"&gt;复习题PPT
 &lt;/h4&gt;&lt;p&gt;&lt;strong&gt;数据挖掘中的关联规则挖掘主要用来发现数据项之间的什么关系？&lt;/strong&gt;&lt;/p&gt;
@@ -3158,7 +3158,7 @@ $$&lt;h4 id="32-数据预处理"&gt;3.2 数据预处理
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="324-相关分析"&gt;3.2.4 相关分析
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/data-mining/Screenshot_2025-11-22_152834.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/data-mining/Screenshot_2025-11-22_152834.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="327-数据规约策略"&gt;3.2.7 数据规约策略
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -3406,7 +3406,7 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>计算机组成原理</title><link>https://ottercoconut.github.io/p/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/</link><pubDate>Wed, 10 Sep 2025 00:00:00 +0000</pubDate><guid>https://ottercoconut.github.io/p/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/</guid><description>&lt;p&gt;课程源自B站“湖科大教学匠”的《计算机组成微课堂》 &lt;a class="link" href="https://www.bilibili.com/video/BV1qG41197E4/?share_source=copy_web&amp;amp;vd_source=440fb90b593ac5ecf9b12f264d73b53b" target="_blank" rel="noopener"
+&lt;/ul&gt;</description></item><item><title>计算机组成原理</title><link>https://blog.kawausococo.top/p/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/</link><pubDate>Wed, 10 Sep 2025 00:00:00 +0000</pubDate><guid>https://blog.kawausococo.top/p/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/</guid><description>&lt;p&gt;课程源自B站“湖科大教学匠”的《计算机组成微课堂》 &lt;a class="link" href="https://www.bilibili.com/video/BV1qG41197E4/?share_source=copy_web&amp;amp;vd_source=440fb90b593ac5ecf9b12f264d73b53b" target="_blank" rel="noopener"
  &gt;https://www.bilibili.com/video/BV1qG41197E4/?share_source=copy_web&amp;vd_source=440fb90b593ac5ecf9b12f264d73b53b&lt;/a&gt;
 BV1qG41197E4&lt;/p&gt;
 &lt;h3 id="11-计算机系统的组成"&gt;1.1 计算机系统的组成
@@ -3431,8 +3431,8 @@ BV1qG41197E4&lt;/p&gt;
 &lt;li&gt;机器 &lt;strong&gt;以运算器为中心&lt;/strong&gt; ，输入输出设备与存储器间的数据传送通过运算器完成&lt;/li&gt;
 &lt;li&gt;计算器硬件由 &lt;strong&gt;运算器、控制器、存储器、输入输出设备&lt;/strong&gt; 组成&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-05-30_165712.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-05-30_165743.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-05-30_165712.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-05-30_165743.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;其中，存储器分为 &lt;strong&gt;主存储器&lt;/strong&gt; 和 &lt;strong&gt;辅助存储器&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;主存储器：用于存放程序和数据，可以 &lt;strong&gt;直接与CPU交换信息&lt;/strong&gt; ，又称为内存储器，简称内存或主存。&lt;/p&gt;
 &lt;p&gt;辅助存储器：用于帮助主存存储更多的信息。又称外部存储器，简称为外存或辅存。 &lt;strong&gt;储存中的信息必须调入主存后，才能被CPU访问&lt;/strong&gt; 。&lt;/p&gt;
@@ -3473,7 +3473,7 @@ BV1qG41197E4&lt;/p&gt;
  &lt;/blockquote&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-06_204731.png" alt="Screenshot 2025-06-06 204731" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-06_204731.png" alt="Screenshot 2025-06-06 204731" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;将高级语言程序转换成可执行目标程序的主要过程：&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;预处理 -&amp;gt; 编译 -&amp;gt; 汇编 -&amp;gt; 链接&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;随着硬件和软件的不断发展，人们又创造出了一类程序，称为 &lt;strong&gt;操作系统&lt;/strong&gt;&lt;/p&gt;
@@ -3528,7 +3528,7 @@ BV1qG41197E4&lt;/p&gt;
 &lt;/table&gt;
 &lt;hr&gt;
 &lt;h3 id="16-计算机的基本工作原理"&gt;1.6 计算机的基本工作原理
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_175334.png" alt="Screenshot 2025-06-08 175334" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_175334.png" alt="Screenshot 2025-06-08 175334" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="运算器"&gt;运算器
 &lt;/h4&gt;&lt;table&gt;
 	&lt;thead&gt;
@@ -3640,10 +3640,10 @@ BV1qG41197E4&lt;/p&gt;
 &lt;p&gt;主存（内存）的这种按存储单元的地址来实现对其写入和读取的存取操作，需要在CPU中的控制器的控制下进行。&lt;/p&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_174813.png" alt="Screenshot 2025-06-08 174813" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_174813.png" alt="Screenshot 2025-06-08 174813" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h4 id="控制器"&gt;控制器
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_175631.png" alt="Screenshot 2025-06-08 175631" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_175631.png" alt="Screenshot 2025-06-08 175631" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;控制器是计算机的神经中枢，由它指挥各部件自动、协调地工作。&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;控制从主存中读取一条指令，称为 &lt;strong&gt;取指&lt;/strong&gt; 过程（阶段）。&lt;/li&gt;
@@ -3674,11 +3674,11 @@ BV1qG41197E4&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;控制单元CU&lt;/strong&gt; 用来 &lt;strong&gt;分析当前指令所需完成的操作，并发出各种微操作命令序列&lt;/strong&gt; ，用以控制所有被控对象。&lt;/p&gt;
 &lt;hr&gt;
 &lt;h4 id="机器指令简介"&gt;机器指令简介
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_184259.png" alt="Screenshot 2025-06-08 184259" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_181635.png" alt="Screenshot 2025-06-08 181635" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_184259.png" alt="Screenshot 2025-06-08 184259" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_181635.png" alt="Screenshot 2025-06-08 181635" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h4 id="计算机的基本工作原理"&gt;计算机的基本工作原理
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_182228.png" alt="Screenshot 2025-06-08 182228" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_182228.png" alt="Screenshot 2025-06-08 182228" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;初始化：(PC)=0，指向内存中的编号为0的存储单元，该存储单元的内容是第一条机器指令&lt;/p&gt;
 &lt;p&gt;对第一条指令进行 &lt;strong&gt;取指&lt;/strong&gt; ：&lt;/p&gt;
 &lt;ol&gt;
@@ -3686,7 +3686,7 @@ BV1qG41197E4&lt;/p&gt;
 &lt;li&gt;将MDR的内容传送至控制器的IR（用(MDR)→IR表示）。&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;接下来，程序计数器PC中的值从0自动增加到了1，在完成对第一条指令的取指操作后，对该指令进行 &lt;strong&gt;分析&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_182733.png" alt="Screenshot 2025-06-08 182733" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_182733.png" alt="Screenshot 2025-06-08 182733" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;对第一条指令进行 &lt;strong&gt;执行&lt;/strong&gt; ：&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;将IR中保存的指令的地址码送至MAR（用Ad(IR)→MAR）对内存进行寻址，并命令内存做读操作，此时所寻址的存储单元（“0000000101”号存储单元，即5号存储单元）的内容“a”被送入MDR内。&lt;/li&gt;
@@ -3727,7 +3727,7 @@ BV1qG41197E4&lt;/p&gt;
 
  &lt;/blockquote&gt;
 &lt;p&gt;解析：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_184026.png" alt="Screenshot 2025-06-08 184026" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_184026.png" alt="Screenshot 2025-06-08 184026" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="21-数据表示的相关基本概念"&gt;2.1 数据表示的相关基本概念
 &lt;/h3&gt;&lt;p&gt;数字分类：&lt;/p&gt;
@@ -3742,12 +3742,12 @@ BV1qG41197E4&lt;/p&gt;
 &lt;li&gt;定点数：小数点位置固定&lt;/li&gt;
 &lt;li&gt;浮点数：小数点位置浮动&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_192309.png" alt="Screenshot 2025-06-08 192309" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_192309.png" alt="Screenshot 2025-06-08 192309" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="22-进位计数制及其数据之间的相互转换"&gt;2.2 进位计数制及其数据之间的相互转换
 &lt;/h3&gt;&lt;p&gt;常用的进位计数制有十进制、二进制、八进制、十六进制&lt;/p&gt;
 &lt;h4 id="任意进制-十进制"&gt;任意进制-&amp;gt;十进制
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_194040.png" alt="Screenshot 2025-06-08 194040" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_194040.png" alt="Screenshot 2025-06-08 194040" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h4 id="常用进制数对照表"&gt;常用进制数对照表
 &lt;/h4&gt;&lt;table&gt;
@@ -3898,7 +3898,7 @@ BV1qG41197E4&lt;/p&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h4 id="十进制-任意进制"&gt;十进制-&amp;gt;任意进制
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-08_200927.png" alt="Screenshot 2025-06-08 200927" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-08_200927.png" alt="Screenshot 2025-06-08 200927" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="231-原码"&gt;2.3.1 原码
 &lt;/h3&gt;&lt;p&gt;&lt;strong&gt;符号位&lt;/strong&gt; ，值为 &lt;strong&gt;0表示正数，1表示负数&lt;/strong&gt;&lt;/p&gt;
@@ -4120,7 +4120,7 @@ $$&lt;p&gt;
 			&lt;/tr&gt;
 	&lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-09_170831.png" alt="Screenshot 2025-06-09 170831" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-09_170831.png" alt="Screenshot 2025-06-09 170831" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h4 id="定点整数的反码定义"&gt;定点整数的反码定义
 &lt;/h4&gt;&lt;p&gt;假设真值$x$位定点整数，$n$为$x$的反码表示中数值位的位数（比特数量）。
@@ -4166,7 +4166,7 @@ $$&lt;p&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id="234-移码"&gt;2.3.4 移码
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-09_172851.png" alt="Screenshot 2025-06-09 172851" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-09_172851.png" alt="Screenshot 2025-06-09 172851" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;移码就是在 **真值上加一个常数$2^n$ **&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;在数轴上，移码所表示的范围对应于真值在数轴上的范围 &lt;strong&gt;向轴的正方向移动$2^n$个单元&lt;/strong&gt;&lt;/li&gt;
@@ -4196,7 +4196,7 @@ $$&lt;p&gt;
 &lt;hr&gt;
 &lt;h3 id="235-定点数的编码间的相互转化"&gt;2.3.5 定点数的编码间的相互转化
 &lt;/h3&gt;&lt;p&gt;原码和补码互为补码，补码的补码是原码&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-18_212832.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-18_212832.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;仅对数位值 &lt;strong&gt;从右到左&lt;/strong&gt; 顺序扫描，右起第一个1及其右边的0保持不变，其余各位取反（也可以反过来从补码求原码）&lt;/p&gt;
 &lt;p&gt;【举例】&lt;/p&gt;
 &lt;p&gt;原码 $1,1011010$ 从右到左，也就是最右侧 $10$ 的部分不变，而剩下的数值位上的数字均取反，即 $10110$ 这部分取反，最后可得补码为 $1,0100110$&lt;/p&gt;
@@ -4829,9 +4829,9 @@ $$&lt;hr&gt;
 &lt;p&gt;$[x]_补=0,0110;1,0010000000$&lt;/p&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-11_161532.png" alt="Screenshot 2025-06-11 161532" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-11_162231.png" alt="Screenshot 2025-06-11 162231" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-11_163857.png" alt="Screenshot 2025-06-11 163857" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-11_161532.png" alt="Screenshot 2025-06-11 161532" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-11_162231.png" alt="Screenshot 2025-06-11 162231" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-11_163857.png" alt="Screenshot 2025-06-11 163857" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="243-ieee-754-浮点数标准"&gt;2.4.3 IEEE 754 浮点数标准
 &lt;/h3&gt;&lt;p&gt;IEEE 754标准主要包括两种基本的浮点数格式：&lt;/p&gt;
@@ -5739,7 +5739,7 @@ D. 0110 1100、0110 1100&lt;/p&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-16_150345.png" alt="Screenshot 2025-06-16 150345" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-16_150345.png" alt="Screenshot 2025-06-16 150345" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;如图所示，两负数相加，舍去进位的模数后，结果变为正数，出现错误&lt;/p&gt;
 &lt;p&gt;两正数相加，舍去进位的模数后，结果变为负数，出现错误&lt;/p&gt;
 &lt;p&gt;（出现错误的原因并非计算过程中和模数 $2^n$ 有关的部分）&lt;/p&gt;
@@ -5760,7 +5760,7 @@ D. 0110 1100、0110 1100&lt;/p&gt;
 &lt;p&gt;由于采用补码可将减法运算转换成加法运算，因此不论作加法还是减法，只要 &lt;strong&gt;实际参加运算的两个操作数符号相同&lt;/strong&gt; ， &lt;strong&gt;但运算结果的符号位与原操作数不同&lt;/strong&gt; ，即为 &lt;strong&gt;溢出&lt;/strong&gt; 。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-16_153920.png" alt="Screenshot 2025-06-16 153920" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-16_153920.png" alt="Screenshot 2025-06-16 153920" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;操作数 $x$ 的符号位记为 $x_{n-1}$ 操作数 $y$ 的符号位记为 $y_{n-1}$ 运算结果 $s$ 的符号位记为 $s_{n-1}$
@@ -5775,8 +5775,8 @@ $$
 &lt;li&gt;
 &lt;p&gt;方法2：根据运算过程中 &lt;strong&gt;最高数值位的进位&lt;/strong&gt; 与 &lt;strong&gt;符号位的进位&lt;/strong&gt; 是否一致进行判断&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-16_162751.png" alt="Screenshot 2025-06-16 162751" loading="lazy" /&gt;&lt;/li&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-16_165544.png" alt="Screenshot 2025-06-16 165544" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-16_162751.png" alt="Screenshot 2025-06-16 162751" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-16_165544.png" alt="Screenshot 2025-06-16 165544" loading="lazy" /&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;
@@ -6055,7 +6055,7 @@ D. I、II、III、IV&lt;/p&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h4 id="功能和存取速度"&gt;功能和存取速度
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-19_152730.png" alt="Screenshot 2025-06-19 152730" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-19_152730.png" alt="Screenshot 2025-06-19 152730" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;按 &lt;strong&gt;功能和存取速度&lt;/strong&gt; 可分为 &lt;strong&gt;寄存器存储器、高速缓冲存储器、主存储器、辅助存储器&lt;/strong&gt; 。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;寄存器存储器&lt;/strong&gt; （CPU寄存器）：&lt;/p&gt;
 &lt;ul&gt;
@@ -6218,7 +6218,7 @@ $$
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h4 id="存储器层次结构"&gt;存储器层次结构
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-19_154735.png" alt="Screenshot 2025-06-19 154735" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-19_154735.png" alt="Screenshot 2025-06-19 154735" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;上层存储器可为下层存储器做缓冲&lt;/strong&gt; ，将最经常使用的数据的副本调度到上层，使得CPU只需要访问上层的快速小容量存储器即可获得大部分数据。可以 &lt;strong&gt;有效提高存储系统的访问速度，缓解CPU与主存（内存）、主存（内存）与辅存（外存）的性能差异&lt;/strong&gt; 。&lt;/li&gt;
 &lt;li&gt;另外， &lt;strong&gt;使用大容量辅存&lt;/strong&gt; （外存）， &lt;strong&gt;缓解了主存（内存）容量不足的问题&lt;/strong&gt; 。&lt;/li&gt;
@@ -6231,13 +6231,13 @@ $$
 &lt;p&gt;主存是机器指令直接操作的存储器，需要基于 &lt;strong&gt;主存地址&lt;/strong&gt; 对其进行 &lt;strong&gt;随机访问&lt;/strong&gt; 。&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-20_001711.png" alt="Screenshot 2025-06-20 001711" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-20_001711.png" alt="Screenshot 2025-06-20 001711" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;CPU &lt;strong&gt;从主存中读取信息&lt;/strong&gt; 的过程：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-20_002344.png" alt="Screenshot 2025-06-20 002344" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-20_002344.png" alt="Screenshot 2025-06-20 002344" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;CPU通过地址总线将某值（如图中的110）送入MAR&lt;/p&gt;
@@ -6256,7 +6256,7 @@ $$
 &lt;li&gt;
 &lt;p&gt;CPU &lt;strong&gt;向主存中写入信息&lt;/strong&gt; 的过程：&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-06-20_002916.png" alt="Screenshot 2025-06-20 002916" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-06-20_002916.png" alt="Screenshot 2025-06-20 002916" loading="lazy" /&gt;&lt;/li&gt;
 &lt;li&gt;CPU通过数据总线，将待写入主存中的信息，写入到主存的MDR中&lt;/li&gt;
 &lt;li&gt;CPU通过地址总线，将待写入信息的存储单元的地址，送入存储器地址寄存器MAR中&lt;/li&gt;
 &lt;li&gt;假设待写入信息的存储单元的地址为某值（如图中的111）&lt;/li&gt;
@@ -6286,7 +6286,7 @@ $$
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h4 id="双译码结构"&gt;双译码结构
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-18_214418.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-18_214418.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;【举例】若相同存储容量，改用单译码结构，则译码输出线有多少条？&lt;/p&gt;
 
  &lt;blockquote&gt;
@@ -6328,7 +6328,7 @@ $$
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-18_220234.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-18_220234.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;不同的地址访问模式&lt;/strong&gt; （字节访问、半字访问、字访问） &lt;strong&gt;所使用的主存地址实际上都是字节地址&lt;/strong&gt; 。&lt;/li&gt;
 &lt;li&gt;CPU在执行指令的时候可以将字节地址的低2位用于访问控制：
@@ -6340,7 +6340,7 @@ $$
 &lt;/ul&gt;
 &lt;h5 id="小端和大端方式"&gt;小端和大端方式
 &lt;/h5&gt;&lt;p&gt;（下图上部分为小端方式，下部分为大端方式）&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-18_220801.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-18_220801.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;小端方式&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;将数据的&lt;strong&gt;低字节&lt;/strong&gt;保存在主存的低地址中，而数据的&lt;strong&gt;高字节&lt;/strong&gt;保存在主存的高地址中。&lt;/li&gt;
@@ -6372,7 +6372,7 @@ $$
 &lt;/ul&gt;
 &lt;p&gt;【举例】假设存储字长为32位，为C语言不同数据类型的变量分配主存空间&lt;/p&gt;
 &lt;h5 id="数据的边界未对齐"&gt;数据的边界未对齐
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-18_225726.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-18_225726.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;对存储空间的利用率最高&lt;/li&gt;
 &lt;li&gt;存在访问性能问题，例如：
@@ -6383,7 +6383,7 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="数据的边界对齐-1"&gt;数据的边界对齐
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-18_225730.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-18_225730.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;有效提升了访问性能，例如：
 &lt;ul&gt;
@@ -6393,7 +6393,7 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="边界对齐的规则"&gt;边界对齐的规则
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-18_230203.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-18_230203.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;字节数据&lt;/strong&gt; 不存在边界对齐问题（因为主存空间就是按字节编址的 如char型）&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;半字（2字节）&lt;/strong&gt; 数据的起始字节地址的最低1位为0（即地址是2的整数倍 如short型）&lt;/li&gt;
@@ -6427,7 +6427,7 @@ $$
 
  &lt;blockquote&gt;
  &lt;p&gt;record.a=273 转化为十六进制数0x00000111&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-18_231756.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-18_231756.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 
  &lt;/blockquote&gt;
 &lt;hr&gt;
@@ -6443,11 +6443,11 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="工作原理及特点"&gt;工作原理及特点
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-19_225541.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-19_225541.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="422-sram-存储元扩展和存储阵列扩展"&gt;4.2.2 SRAM 存储元扩展和存储阵列扩展
 &lt;/h3&gt;&lt;h4 id="存储元扩展"&gt;存储元扩展
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-19_230039.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-19_230039.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;若想一次访问多个存储元，须 &lt;strong&gt;将多个存储阵列的行选通线并联、列选通线并联&lt;/strong&gt;&lt;/li&gt;
 &lt;/ul&gt;
@@ -6457,10 +6457,10 @@ $$
 
  &lt;/blockquote&gt;
 &lt;h4 id="存储阵列扩展"&gt;存储阵列扩展
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-19_230836.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-19_230836.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="423-sram-存储器结构及其芯片实例"&gt;4.2.3 SRAM 存储器结构及其芯片实例
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-19_231835.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-19_231835.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 
  &lt;blockquote&gt;
  &lt;p&gt;每个型号的SRAM芯片有其特定的读写周期特性，只有按照其读写周期去访问SRAM芯片，才能保证读写操作的正确性。&lt;/p&gt;
@@ -6522,20 +6522,20 @@ $$
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;栅极G和源极S接入高电平为电容充电&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_155758.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_155758.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;此时MOS管打开，栅极G接入高电平而源极没有，则电容通过MOS管放电&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_160030.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_160030.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;上述电容C放电过程，可看作是对存储元的 &lt;strong&gt;读操作&lt;/strong&gt; ，可以发现，读操作会导致原本存储的1读取后变成0。为避免读操作导致的 &lt;strong&gt;数据丢失&lt;/strong&gt; ，数据1读出后应将数据1重新写入，称为&lt;strong&gt;数据恢复&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_160226.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_160226.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;由于MOS管不可能完美关断， &lt;strong&gt;电容C上的电荷会逐渐泄露&lt;/strong&gt; ，数据1只能保存较短的时间。为避免数据丢失，必须定期采用类似“读操作”的方式对电容C补充电荷，称为&lt;strong&gt;刷新&lt;/strong&gt;，这也是动态RAM（DRAM）得名的原因。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="存储元扩展-1"&gt;存储元扩展
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_160933.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_160933.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;为了读取一行中某个存储元的信息， &lt;strong&gt;却破坏了这一行中所有存储元的信息&lt;/strong&gt; 。&lt;/li&gt;
 &lt;li&gt;因此， &lt;strong&gt;每次读操作过后，必须立即进行写操作&lt;/strong&gt; 。&lt;/li&gt;
@@ -6673,7 +6673,7 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="集中刷新"&gt;集中刷新
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_163456.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_163456.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;读写操作期间不受刷新操作的影响，因此这段时间的访问&lt;strong&gt;速度比较快&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;但是，在集中刷新的这128个时隙中，CPU长时间不能访问DRAM，这段时间称为**“死区”时间**。
@@ -6683,7 +6683,7 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="分散刷新"&gt;分散刷新
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_164107.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_164107.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;相当于将存取周期加上刷新1行的时长作为新的存取周期，因此&lt;strong&gt;不存在“死区”时间&lt;/strong&gt;。但是，这种方式&lt;strong&gt;刷新过于频繁&lt;/strong&gt;（在2ms所包含的4000个时隙中，有2000个时隙用于刷新，每个时隙刷新1行，共刷新2000行，每刷新128行，就相当于把存储体完整地刷新了1遍，因此在2ms内进行了约15次完整的存储体刷新），&lt;strong&gt;严重影响了系统的速度&lt;/strong&gt;。
 &lt;ul&gt;
@@ -6692,7 +6692,7 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="异步刷新"&gt;异步刷新
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_164352.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_164352.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;既充分利用了2ms时间，又保持系统高速特性。该方式&lt;strong&gt;缩短了死区时间&lt;/strong&gt;（128个时隙缩短为1个时隙），该方式相对上述两种&lt;strong&gt;效率更高&lt;/strong&gt;，更为常用。&lt;/li&gt;
 &lt;/ul&gt;
@@ -6720,7 +6720,7 @@ D. 3936μs&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="433-dram-存储器芯片实例及其发展"&gt;4.3.3 DRAM 存储器芯片实例及其发展
 &lt;/h3&gt;&lt;h4 id="dram-存储器芯片实例"&gt;DRAM 存储器芯片实例
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_165549.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_165549.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;【习题】某个DRAM芯片，其容量为1K × 1位，采用地址复用技术，读写控制线为一条，除电源和接地引脚外，该芯片的引脚数最小是（B）&lt;/strong&gt;。
 A. 8
 B. 9
@@ -6806,7 +6806,7 @@ D. 1、2048&lt;/p&gt;
 
  &lt;/blockquote&gt;
 &lt;h5 id="sdram-读操作"&gt;SDRAM 读操作
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_171043.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_171043.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;SDRAM自带时钟信号，能&lt;strong&gt;与系统总线频率同步&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;SDRAM可以&lt;strong&gt;突发（Burst）传输&lt;/strong&gt;：第一个列数据就绪后，每经历一个时钟周期就可得到一个数据，有效减少了数据传输的时间延迟。
@@ -6967,10 +6967,10 @@ D. 1、2048&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="451-主存的扩展及其与cpu的连接-位扩展"&gt;4.5.1 主存的扩展及其与CPU的连接 位扩展
 &lt;/h3&gt;&lt;p&gt;由下图CPU可见，&lt;strong&gt;R/W#&lt;strong&gt;的&amp;quot;#&amp;ldquo;表示&lt;/strong&gt;低电平有效&lt;/strong&gt;，也就实现了和 $\overline{WE}$ 引脚的对应&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_234201.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_234201.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="初始状态"&gt;初始状态
 &lt;/h4&gt;&lt;p&gt;初始状态时，由于&lt;strong&gt;MREQ#&lt;strong&gt;的输出，存储芯片处于&lt;/strong&gt;不被选中工作&lt;/strong&gt;状态&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-20_234457.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-20_234457.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="读操作"&gt;读操作
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -6986,7 +6986,7 @@ D. 1、2048&lt;/p&gt;
 &lt;p&gt;由于CPU的输出高电平，各存储芯片将被选中的存储单元存储的1位数据，通过各自的1位数据线，传送到CPU的数据总线中相应的数据线，CPU再通过数据总线读取数据&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-21_002505.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-21_002505.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="写操作"&gt;写操作
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -7008,7 +7008,7 @@ D. 1、2048&lt;/p&gt;
 &lt;p&gt;各存储芯片通过各自的1位数据线，从CPU的数据总线中相应的数据线上，读入一位数据，并写入选中的存储单元&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-21_002412.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-21_002412.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="总结"&gt;总结
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;将所有存储芯片的&lt;strong&gt;地址引脚、写使能引脚&lt;/strong&gt; $\overline{WE}$ 分别并联后再分别与CPU的地址引脚和读写控制引脚 $R/W\#$ 连接；&lt;/li&gt;
@@ -7018,7 +7018,7 @@ D. 1、2048&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;综上所述，位扩展又称为数据总线扩展或字长扩展。&lt;/strong&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="452-主存的扩展及其与cpu的连接-字扩展"&gt;4.5.2 主存的扩展及其与CPU的连接 字扩展
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-25_122727.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-25_122727.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="初始状态-1"&gt;初始状态
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;CPU的存储器请求控制引脚 $MREQ\#$ 输出无效电平，也就是高电平，使得3-8译码器的8个译码输出全部都为无效电平&lt;/li&gt;
@@ -7026,7 +7026,7 @@ D. 1、2048&lt;/p&gt;
 &lt;li&gt;CPU的读/写控制引脚 $R/W\#$ 输出高电平，各存储芯片的写使能引脚 $\overline{WE}$ 收到该高电平&lt;/li&gt;
 &lt;li&gt;由于各存储芯片都未被选择工作，因此不会理会该信号&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-25_123304.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-25_123304.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="读操作-1"&gt;读操作
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;CPU的21条地址总线送出21位的地址，其中各存储芯片都会通过各自的18个地址引脚收到这21位地址的低18位&lt;/li&gt;
@@ -7037,7 +7037,7 @@ D. 1、2048&lt;/p&gt;
 &lt;li&gt;由于此时剩余7片存储芯片都未被选中工作,因此他们各自的8位数据总线处于高阻态,不会对CPU的8位数据总线产生影响。&lt;/li&gt;
 &lt;li&gt;之后，CPU通过8位数据总线读取8位数据。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-25_150003.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-25_150003.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="写操作-1"&gt;写操作
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;CPU的21条地址总线送出21位的地址，其中各存储芯片都会通过各自的18个地址引脚收到这21位地址的低18位&lt;/li&gt;
@@ -7048,9 +7048,9 @@ D. 1、2048&lt;/p&gt;
 &lt;li&gt;这样，8片存储芯片中，只有片选引脚 $\overline{CS}$ 收到有效电平的该存储芯片被选中工作。而该存储芯片通过自身18个地址引脚收到的18位地址，所对应的存储芯片内部的那个存储单元被选中。&lt;/li&gt;
 &lt;li&gt;由于此时该存储芯片的写使能引脚 $\overline{WE}$ 上的信号是之前由CPU的读写控制隐角 $R/W\#$ 输出的低电平。因此，该存储芯片通过自身的8位数据总线，从CPU的8位数据总线获取到8位数据，并写入所选中的存储单元。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-25_152637.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-25_152637.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="寻址"&gt;寻址
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-26_170045.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-26_170045.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="总结-1"&gt;总结
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -7077,8 +7077,8 @@ D. 1、2048&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;【举例】&lt;/strong&gt; CPU的&lt;strong&gt;数据总线位宽&lt;/strong&gt;为32位，地址总线位宽为21位，SRAM存储芯片的&lt;strong&gt;数据总线位宽&lt;/strong&gt;为8位、容量为256K × 8位，采用字位同时扩展将32片这种SRAM存储芯片组成2M × 32位的存储器并与CPU连接。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-26_172214.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-26_172316.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-26_172214.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-26_172316.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="454-主存的扩展及其与cpu的连接-习题"&gt;4.5.4 主存的扩展及其与CPU的连接 习题
 &lt;/h3&gt;&lt;hr&gt;
@@ -7146,13 +7146,13 @@ D. 时间局部性和空间局部性皆无&lt;/p&gt;
 &lt;p&gt;在CPU和主存之间添加了cache后，CPU不再直接访问慢速的主存，而是通过字节地址访问快速的cache&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-26_233123.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-26_233123.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;上述情况下，数据访问时间称为&lt;strong&gt;命中访问时间&lt;/strong&gt;，记为 $t_c$ (cache内的查找时间/cache访问时间)&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-26_233444.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-26_233444.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;上述情况下，数据访问时间称为&lt;strong&gt;缺失补偿&lt;/strong&gt;，记为 $t_m$ (cache内的查找时间/主存访问时间/cache访问时间)&lt;/p&gt;
@@ -7164,7 +7164,7 @@ D. 时间局部性和空间局部性皆无&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;若进行数据访问时出现数据缺失的情况，则需要将缺失数据所在的数据块从慢速主存载入cache中。&lt;/li&gt;
 &lt;li&gt;因此，缺失数据相邻的数据也会随着数据块一起载入cache。&lt;/li&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-26_233838.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-26_233838.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;
@@ -7178,7 +7178,7 @@ D. 时间局部性和空间局部性皆无&lt;/p&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-26_234002.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-26_234002.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;进行数据分块后，需要给主存内的数据块和cache内的数据块分配地址。
 &lt;ul&gt;
@@ -7216,9 +7216,9 @@ $$
 e=\frac{t_c}{t_a}=\frac{t_c}{ht_c+(1-h)t_m}=\frac{1}{h+(1-h)\frac{t_m}{t_c}}=\frac{1}{h+(1-h)r}
 $$&lt;hr&gt;
 &lt;h3 id="462-cache-读写流程"&gt;4.6.2 Cache 读、写流程
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-27_104052.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-27_104052.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="读操作-2"&gt;读操作
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-27_104341.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-27_104341.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;若是数据命中，则访问时间较快，数据缺失则访问时间较慢&lt;/li&gt;
 &lt;li&gt;构建cache系统时，应尽可能&lt;strong&gt;提高命中率&lt;/strong&gt;，以提升读操作性能。
@@ -7229,23 +7229,23 @@ $$&lt;hr&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="写操作-2"&gt;写操作
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-27_105548.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-27_105548.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;写回(Write-back)策略 此时写入操作结束，这种方式&lt;strong&gt;响应速度最快&lt;/strong&gt;，但会产生&lt;strong&gt;不一致性&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-27_105832.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-27_105832.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;写穿(Write-through)策略 此时还需要将脏数据写入慢速的主存中才能结束，这种方式&lt;strong&gt;响应速度较慢&lt;/strong&gt;，但&lt;strong&gt;没有脏数据产生&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-27_110853.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-27_110853.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;非写分配策略 此时将数据写入慢速主存即可返回。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-27_111341.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-27_111341.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;写分配(Write-Allocate)策略&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-27_111608.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-27_111608.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;采用&lt;strong&gt;写回策略&lt;/strong&gt;时，将数据写入cache即可返回，写响应时间最短。
 &lt;ul&gt;
@@ -7270,7 +7270,7 @@ $$&lt;hr&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="映射地址结构"&gt;映射地址结构
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-28_195451.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-28_195451.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;cache与主存间的映射，是基于两边&lt;strong&gt;块号&lt;/strong&gt;的对应，而并非每个单独地址的对应&lt;/li&gt;
 &lt;li&gt;在cache内部，1个cache行其实是一个&lt;strong&gt;块&lt;/strong&gt;，里面有多个地址，主存中的数据也是同样道理，而其中地址的排序是一定的，若已知某个地址在主存中某一行的第几个，就能知道cache里对应的行里该地址的位置&lt;/li&gt;
@@ -7278,21 +7278,21 @@ $$&lt;hr&gt;
 &lt;li&gt;分块的过程可理解为&lt;strong&gt;取模&lt;/strong&gt;的过程，例如某主存每一个块能容纳32个地址，每个地址64位，则先用某地址的数对32取模，&lt;strong&gt;余数放在低位&lt;/strong&gt;即块内地址，&lt;strong&gt;商放在高位&lt;/strong&gt;即块号。 $32=2^5$ 因此需要5bit来表示块内地址，剩下的59bit可用来表示&lt;strong&gt;块号&lt;/strong&gt;，即整个主存可分为 $2^{59}$ 个cache块&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="映射方式"&gt;映射方式
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-28_203126.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-28_203126.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h5 id="全相联映射"&gt;全相联映射
 &lt;/h5&gt;&lt;ul&gt;
 &lt;li&gt;在cache中随机选取任一空的位置存储主存中的块&lt;/li&gt;
 &lt;li&gt;用&lt;strong&gt;块号&lt;/strong&gt;作为cache块的标记(tag)，用于对比和找出到底是主存的哪一块在这里，所以每次查找就需要&lt;strong&gt;遍历整个cache&lt;/strong&gt;，时间开销较大&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="直接映射"&gt;直接映射
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-28_200458.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-28_200458.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;先确定cache的容量和主存的容量，即有多少个块，用主存的块号来对cache的容量块数&lt;strong&gt;取模&lt;/strong&gt;，和上面分块的过程类似&lt;/li&gt;
 &lt;li&gt;例如上图的例子，&lt;strong&gt;块号&lt;/strong&gt;的&lt;strong&gt;低位&lt;/strong&gt;(低3位)&lt;strong&gt;表示在cache中的块号&lt;/strong&gt;，&lt;strong&gt;高位&lt;/strong&gt;(高2位)确认该cache块是否为所对应需要的主存中的地址&lt;/li&gt;
 &lt;li&gt;每个cache块的内容会&lt;strong&gt;不断的替换&lt;/strong&gt;，如上图cache的第0块，需要不断的在主存第0块、第8块、第16块间替换，空间的利用不足&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="组相联映射"&gt;组相联映射
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-28_202346.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-28_202346.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;全相联映射和直接映射的结合，&lt;strong&gt;对cache进行分组&lt;/strong&gt;&lt;/li&gt;
 &lt;li&gt;在&lt;strong&gt;总体上采用直接映射&lt;/strong&gt;的方式，用取模后的低位数来分配具体的组号&lt;/li&gt;
@@ -7300,7 +7300,7 @@ $$&lt;hr&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id="464-cache-习题课"&gt;4.6.4 Cache 习题课
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-29_120927.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-29_120927.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 
  &lt;blockquote&gt;
  &lt;p&gt;首先明确题目目标是要求出tag之后的块号+块内地址的部分&lt;/p&gt;
@@ -7309,7 +7309,7 @@ $$&lt;hr&gt;
 &lt;p&gt;最后将十六进制的主存地址转化为二进制，取最后的14位 $10100011111000$&lt;/p&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-29_123831.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-29_123831.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 
  &lt;blockquote&gt;
  &lt;p&gt;&amp;ldquo;地址映射表&amp;quot;即cache的“标记阵列”，也就是所有标记部分的总和，也就明确了本题先要求出标记位的长度&lt;/p&gt;
@@ -7318,7 +7318,7 @@ $$&lt;hr&gt;
 &lt;p&gt;最终就是 $64 \times 13$ bit&lt;/p&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-29_134928.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-29_134928.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 
  &lt;blockquote&gt;
  &lt;p&gt;先得出每个块占用的空间为 $32bit \times 8 = 32B$&lt;/p&gt;
@@ -7327,7 +7327,7 @@ $$&lt;hr&gt;
 &lt;p&gt;综上得出主存块号15位，cache块号9位，接下来将题目中给出的主存地址转为二进制并取前15位的后九位，即在 $001101010011000$ 中取 $10011000=152$&lt;/p&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-29_141921.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-29_141921.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 
  &lt;blockquote&gt;
  &lt;p&gt;本题为“组相联映射”，基本思路和前面差不多，但地址的组成有变化，组相联需要在知道块数的情况下得出组数，本题 $2^{13}块 \div 2^3路 = 2^{10}组$ 也就知道了组号为10bit长，块内地址由“每块16B”可知，长4bit&lt;/p&gt;
@@ -7335,18 +7335,18 @@ $$&lt;hr&gt;
 &lt;p&gt;tag的长度应为 $28-10-4 = 14$ 则取二进制的 $1234567$ 的前14位即可&lt;/p&gt;
 
  &lt;/blockquote&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-29_161108.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-29_163912.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-29_170223.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-29_161108.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-29_163912.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-29_170223.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="511-指令格式"&gt;5.1.1 指令格式
 &lt;/h3&gt;&lt;p&gt;本节内容整理自B站up主&amp;quot;王道计算机教育&amp;quot;的视频&lt;a class="link" href="https://www.bilibili.com/video/BV1ps4y1d73V?spm_id_from=333.788.videopod.sections&amp;amp;vd_source=c8beb52bf015e61e5378008c684545a4&amp;amp;p=45" target="_blank" rel="noopener"
  &gt;4.1.1+2+3_指令的基本格式_哔哩哔哩_bilibili&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-29_221708.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-29_221708.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;指令是指示计算机执行某种操作的命令，是计算机运行的最小功能单位。一台计算机的所有指令的集合构成该机的&lt;strong&gt;指令系统&lt;/strong&gt;，也称为&lt;strong&gt;指令集&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-29_223757.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-29_223757.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="按操作数地址码分类"&gt;按操作数(地址码)分类
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;指令由&lt;strong&gt;操作码和地址码&lt;/strong&gt;组成，一条指令包含的地址码数量不同。
@@ -7486,7 +7486,7 @@ $$&lt;hr&gt;
 &lt;/ul&gt;
 &lt;h4 id="扩展操作码举例"&gt;扩展操作码举例
 &lt;/h4&gt;&lt;p&gt;指令字长为16位，每个地址码占4位：&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-30_162147.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-30_162147.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 
  &lt;blockquote&gt;
  &lt;ul&gt;
@@ -7502,7 +7502,7 @@ $$&lt;hr&gt;
 
  &lt;/blockquote&gt;
 &lt;p&gt;再举例，设指令字长固定为16位，试设计一套指令系统满足：有15条三地址指令，有12条二地址指令，有62条一地址指令，有32条零地址指令&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-30_180001.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-30_180001.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 
  &lt;blockquote&gt;
  &lt;ul&gt;
@@ -7547,19 +7547,19 @@ $$&lt;hr&gt;
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id="521-指令寻址"&gt;5.2.1 指令寻址
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-30_205920.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-30_205920.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="顺序寻址"&gt;顺序寻址
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-30_203057.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-30_203057.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;“主存按字节编址”说明&lt;strong&gt;每一条指令占两个地址&lt;/strong&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-30_203827.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-30_203827.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;“变长指令结构”下，各种指令占用的大小不同，PC的值根据读取命令的字长变化而非固定的变化，同时CPU读取一条指令可能要多次访存&lt;/li&gt;
 &lt;li&gt;$(PC)+"1" \rightarrow PC$ 这里的&amp;quot;1&amp;quot;理解为&lt;strong&gt;1个指令字长&lt;/strong&gt;，实际加的值会因指令长度、编址方式而不同&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="跳跃寻址"&gt;跳跃寻址
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-08-30_204700.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-08-30_204700.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;与顺序寻址不同，由&lt;strong&gt;转移指令&lt;/strong&gt;，将PC的值直接进行修改而非顺序执行，便是跳跃寻址。以某个地址作为起点，形式地址视为“偏移量”。&lt;/li&gt;
 &lt;/ul&gt;
@@ -7575,12 +7575,12 @@ $$&lt;hr&gt;
 &lt;li&gt;将CPU中&lt;strong&gt;基址寄存器&lt;/strong&gt;（BR base address register）的内容加上指令格式中的形式地址A，而形成操作数的有效地址，即 $EA = (BR) + A$&lt;/li&gt;
 &lt;li&gt;但CPU中不一定有专用的基址寄存器，而都是通用寄存器，这时就需要在指令中指明哪个通用寄存器作为基址寄存器使用，要根据通用寄存器总数来判断要用几个bit来指明寄存器。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-01_200023.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-01_200023.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;如图，BR的地址为&lt;strong&gt;程序开始存放的地址，即第一条指令的地址&lt;/strong&gt;，&amp;ldquo;取数a至ACC&amp;rdquo;&lt;/li&gt;
 &lt;li&gt;地址码101即访问地址为5的数据a，但这里都是&lt;strong&gt;相对地址&lt;/strong&gt;而非绝对地址&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-01_200714.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-01_200714.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;基址寄存器是&lt;strong&gt;面向操作系统&lt;/strong&gt;的，其&lt;strong&gt;内容由操作系统或管理程序确定&lt;/strong&gt;。在程序执行过程中，基址寄存器的内容不变（作为基地址），形式地址可变（作为偏移量）。&lt;/li&gt;
 &lt;li&gt;当采用通用寄存器作为基址寄存器时，可由用户决定哪个寄存器作为基址寄存器，但其&lt;strong&gt;内容仍由操作系统确定&lt;/strong&gt;。&lt;/li&gt;
@@ -7592,22 +7592,22 @@ $$&lt;hr&gt;
 &lt;li&gt;变址寄存器是&lt;strong&gt;面向用户&lt;/strong&gt;的，在程序执行过程中，&lt;strong&gt;变址寄存器的内容可由用户改变&lt;/strong&gt;（IX作为偏移量），&lt;strong&gt;形式地址A不变&lt;/strong&gt;（作为基地址）。&lt;/li&gt;
 &lt;li&gt;如图中的循环累加案例，我们把数组起始的地址作为形式地址，IX看作偏移量，在地址3,4,5的指令，由用户对IX进行操作和比较，从而实现了数组的循环累加，直到IX的值达到数组的最大容量&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-02_133114.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-02_133114.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;优点：在数组处理过程中，可设定A为数组的首地址，不断改变变址寄存器IX的内容，便可很容易形成数组中任一数据的地址，特别&lt;strong&gt;适合编制循环程序&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="基址变址复合寻址"&gt;基址变址复合寻址
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-02_134000.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-02_134000.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="相对寻址"&gt;相对寻址
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;把&lt;strong&gt;程序计数器PC&lt;/strong&gt;的内容加上指令格式中的形式地址A而形成操作数的有效地址，即 $EA=(PC)+A$ ，其中A是相对于PC所指地址的位移量，&lt;strong&gt;可正可负&lt;/strong&gt;，&lt;strong&gt;补码表示&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;且注意相对寻址是相对于&lt;strong&gt;下一条指令&lt;/strong&gt;的偏移&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-02_134452.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-02_134452.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;如图中的和之前一样的案例，若是我们将这块循环代码的位置进行变换，则之前用了&lt;strong&gt;直接寻址&lt;/strong&gt;的“条件跳转”指令就会失效，而应该改为&lt;strong&gt;相对寻址&lt;/strong&gt;的方式，同时注意要偏移 $-4$ 因为PC自动 $+1$ 的现象&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-02_135101.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-02_135101.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;优点：操作数的地址不是固定的，它随着PC值的变化而变化，并且与指令地址之间总是相差一个固定值，因此便于&lt;strong&gt;程序浮动&lt;/strong&gt;（一段代码在程序内部的浮动）。相对寻址广泛应用于&lt;strong&gt;转移指令&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
@@ -7636,7 +7636,7 @@ $$&lt;hr&gt;
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;使用专门的寄存器来作为堆栈，指令执行期间不需访存，运行速度块，成本高&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-02_141620.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-02_141620.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="软堆栈"&gt;软堆栈
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;用主存中的一块空间作为堆栈。访存次数多，运行速度慢，成本低，也是普遍的堆栈方式&lt;/li&gt;
@@ -7788,7 +7788,7 @@ $$&lt;hr&gt;
 &lt;/table&gt;
 &lt;hr&gt;
 &lt;h3 id="61-cpu的功能和结构"&gt;6.1 CPU的功能和结构
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-03_111914.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-03_111914.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="cpu的功能"&gt;CPU的功能
 &lt;/h4&gt;&lt;ol&gt;
 &lt;li&gt;&lt;strong&gt;指令控制&lt;/strong&gt;：完成取指令、分析指令和执行指令的操作，即程序的&lt;strong&gt;顺序控制&lt;/strong&gt;。&lt;/li&gt;
@@ -7818,12 +7818,12 @@ $$&lt;hr&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;解决方法1：使用&lt;strong&gt;多路选择器&lt;/strong&gt;根据控制信号选择一路输出
-&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-03_105320.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-03_105320.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;解决方法2：使用&lt;strong&gt;三态门&lt;/strong&gt;可以控制每一路是否输出。比如，$R0_{out}$为1时$R_0$中的数据输出到A端，
 $R0_{out}$为0时$R_0$中的数据无法输出到B端
-&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-03_105825.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-03_105825.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;专用数据通路方式&lt;strong&gt;性能较高，基本不存在数据冲突现象，但结构复杂，硬件量大，不易实现&lt;/strong&gt;。&lt;/p&gt;
@@ -7838,7 +7838,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;li&gt;计数器：控制乘除运算的操作步数。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;ALU会通过总线传输运算结果，寄存器也会通过总线向ALU传输操作数，则易发生&lt;strong&gt;数据冲突&lt;/strong&gt;，需要在ALU的输出端加入&lt;strong&gt;暂存寄存器&lt;/strong&gt;和三态门来解决。如，两个操作数分别来自主存和$R_0$，最后结果存回$R_0$，那么从主存中取来的操作数直接放入暂存器，就不会破坏运算前$R_0$的内容。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-03_104710.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-03_104710.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;CPU内部单总线方式，&lt;strong&gt;结构简单，容易实现，但数据传输存在较多冲突的现象，性能较低&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
@@ -7857,8 +7857,8 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;li&gt;&lt;strong&gt;用户可见&lt;/strong&gt;的寄存器：通用寄存器组、程序状态字寄存器PSW、程序计数器PC&lt;/li&gt;
 &lt;li&gt;用户不可见的寄存器：MAR、MDR、IR、暂存器&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-03_112027.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-03_130347.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-03_112027.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-03_130347.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="621-指令周期"&gt;6.2.1 指令周期
 &lt;/h3&gt;&lt;ul&gt;
@@ -7886,7 +7886,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-06_142738.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-06_142738.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;一个机器周期中的时钟周期数量不一定相等，一个指令周期中的机器周期的数量也不一定相同，所以分为了&lt;strong&gt;定长&lt;/strong&gt;的机器周期和&lt;strong&gt;不定长&lt;/strong&gt;的机器周期
 &lt;ul&gt;
@@ -7896,11 +7896,11 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-06_145052.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-06_145052.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="622-指令周期的数据流"&gt;6.2.2 指令周期的数据流
 &lt;/h3&gt;&lt;h4 id="取指周期"&gt;取指周期
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-06_145443.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-06_145443.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;当前指令地址送至存储器地址寄存器，记做：(PC) → MAR&lt;/li&gt;
 &lt;li&gt;CU发出控制信号，经控制总线传到主存，这里是读信号，记做：1 → R&lt;/li&gt;
@@ -7909,7 +7909,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;li&gt;CU发出信号，形成下一条指令地址，记做：(PC)+1 → PC&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h4 id="间址周期"&gt;间址周期
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-06_150323.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-06_150323.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;将指令的地址码送入MAR，记做：Ad(IR) → MAR 或Ad(MDR) → MAR&lt;/li&gt;
 &lt;li&gt;CU发出信号，启动主存做读操作，记做：1 → R&lt;/li&gt;
@@ -7917,7 +7917,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;li&gt;有效地址送至指令的地址码字段，记做：MDR → Ad(IR)&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h4 id="中断周期"&gt;中断周期
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-06_151338.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-06_151338.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;中断，暂停当前任务去完成其他任务。为了能够恢复当前任务，需要保存断点。一般使用堆栈来保存断点，这里用SP表示栈顶地址，假设SP指向栈顶元素，进栈操作是先修改指针，后存入数据。&lt;/li&gt;
 &lt;/ul&gt;
@@ -7963,7 +7963,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="主存与cpu之间的数据传送"&gt;主存与CPU之间的数据传送
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-06_155516.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-06_155516.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;比如CPU从主存读取指令，实现传送操作的流程及控制信号为：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
@@ -8052,7 +8052,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="例题-1"&gt;例题
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-06_162632.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-06_162632.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;设有如图所示的单总线结构，分析指令ADD (R0),R1 的指令流程和控制信号&lt;/p&gt;
 
  &lt;blockquote&gt;
@@ -8190,9 +8190,9 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;hr&gt;
 &lt;h3 id="642-微程序控制器的基本原理"&gt;6.4.2 微程序控制器的基本原理
 &lt;/h3&gt;&lt;h4 id="设计思路"&gt;设计思路
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-07_160501.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-07_160501.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="基本结构"&gt;基本结构
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-07_161535.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-07_161535.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;微地址形成部件：微地址即微指令在CM中的存放地址，通过指令操作码形成对应微程序的第一条微指令的存放地址。&lt;/li&gt;
 &lt;li&gt;顺序逻辑：根据某些机器标志和时序信息确定下一条微指令的存放地址。&lt;/li&gt;
@@ -8250,14 +8250,14 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;/ul&gt;
 &lt;p&gt;下面讨论的均为水平型微指令的编码（控制）方式&lt;/p&gt;
 &lt;h5 id="直接编码方式"&gt;直接编码方式
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-07_184751.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-07_184751.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;在微指令的操作控制字段中，&lt;strong&gt;每一位代表一个微操作命令&lt;/strong&gt;&lt;/li&gt;
 &lt;li&gt;某位为“1”表示该控制信号有效&lt;/li&gt;
 &lt;li&gt;优点：简单、直观，执行速度快，操作并行性好。缺点：微指令字长过长，n个微命令就要求微指令的&lt;strong&gt;操作字段有n位&lt;/strong&gt;，造成&lt;strong&gt;控存容量极大&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="字段直接编码方式"&gt;字段直接编码方式
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-07_185716.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-07_185716.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;将微指令的控制字段分成若干“段”，每段经译码后发出控制信号。微命令字段分段的原则：&lt;/p&gt;
@@ -8283,7 +8283,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h5 id="字段间接编码方式"&gt;字段间接编码方式
-&lt;/h5&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-07_190630.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h5&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-07_190630.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;一个字段的某些微命令需由另一个字段中的某些微命令来解释，由于不是靠字段直接译码发出的微命令，故称为字段间接编码，又称隐式编码。&lt;/li&gt;
 &lt;li&gt;优点：可进一步缩短微指令字长。缺点：削弱了微指令的并行控制能力，故通常作为字段直接编码方式的一种辅助手段。&lt;/li&gt;
@@ -8356,7 +8356,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;p&gt;分析每个阶段的微操作序列&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-09_150241.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-09_150241.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;以取值周期为例，相比于硬布线的方式，若要读出微指令以及转入下一个机器周期，都需要多一个节拍&lt;/p&gt;
@@ -8460,7 +8460,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;顺序执行方式&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-09_152404.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-09_152404.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
 &lt;li&gt;总耗时 $T=n \times 3t = 3nt$&lt;/li&gt;
 &lt;li&gt;传统冯·诺依曼机采用顺序执行方式，又称串行执行方式。优点：控制简单，硬件代价小。缺点：执行指令的速度较慢，在任何时刻，处理机中只有一条指令在执行，各功能部件的利用率很低。&lt;/li&gt;
 &lt;/ul&gt;
@@ -8468,7 +8468,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;一次重叠执行方式&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-09_152700.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-09_152700.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
 &lt;li&gt;总耗时 $T=3t+(n-1)\times 2t=(1+2n)t$&lt;/li&gt;
 &lt;li&gt;优点：程序的执行时间缩短了1/3，各功能部件的利用率明显提高。缺点：需要付出硬件上较大开销的代价，控制过程也比顺序执行复杂了。&lt;/li&gt;
 &lt;/ul&gt;
@@ -8476,7 +8476,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;二次重叠执行方式&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-09_153014.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-09_153014.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
 &lt;li&gt;总耗时 $T=3t+(n-1) \times t=(2+n)t$&lt;/li&gt;
 &lt;li&gt;与顺序执行方式相比，指令的执行时间缩短近2/3。这是一种理想的指令执行方式，在正常情况下，处理机中同时有3条指令在执行。&lt;/li&gt;
 &lt;/ul&gt;
@@ -8484,7 +8484,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;/ul&gt;
 &lt;p&gt;除了上面的用指令执行过程图来表示流水线，主要用来分析指令执行过程以及影响流水线的因素。&lt;/p&gt;
 &lt;p&gt;还有用时空图来表示流水线，主要用于分析流水线的性能。&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-09_153347.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-09_153347.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="性能指标"&gt;性能指标
 &lt;/h4&gt;&lt;h5 id="吞吐率"&gt;吞吐率
 &lt;/h5&gt;&lt;ul&gt;
@@ -8494,7 +8494,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;li&gt;
 &lt;p&gt;则计算流水线吞吐率(TP)的最基本公式为 $TP=\frac {n}{T_k}$ ， $T_k = (k+n-1)\Delta t$ ，流水线的实际吞吐率为 $TP=\frac{n}{(k+n-1)\Delta t}$ ，当连续输入的任务 $n→\infty$ 时，得最大吞吐率为$TP_{max}=1/\Delta t$ 。&lt;/p&gt;
 &lt;p&gt;理想情况下，流水线的时空图如下：
-&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-09_210529.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-09_210529.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;一条指令的执行分为k个阶段，每个阶段耗时 $\Delta t$ ，一般取 $\Delta t=$ 一个时钟周期&lt;/p&gt;
@@ -8523,7 +8523,7 @@ $R0_{out}$为0时$R_0$中的数据无法输出到B端
 &lt;li&gt;
 &lt;p&gt;在时空图上，流水线的效率定义为&lt;strong&gt;完成n个任务占用的时空区有效面积与n个任务所用的时间与k个流水段所围成的时空区总面积之比&lt;/strong&gt;。&lt;/p&gt;
 &lt;p&gt;理想情况下，流水线的时空图如下：
-&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-09_233838.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-09_233838.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;则流水线效率（E）的一般公式为
@@ -8540,7 +8540,7 @@ $$
 &lt;/h3&gt;&lt;p&gt;为方便流水线的设计，将每个阶段的耗时取成一样，以最长耗时为准。&lt;/p&gt;
 &lt;p&gt;流水线每一个功能段部件后面都要有一个缓冲寄存器，或称为锁存器，其作用是保存本流水段的执行结果，提供给下一流水段使用。&lt;/p&gt;
 &lt;h4 id="结构相关资源冲突"&gt;结构相关（资源冲突）
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_100325.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_100325.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;由于多条指令在&lt;strong&gt;同一时刻争用同一资源&lt;/strong&gt;而形成的冲突称为结构相关。&lt;/li&gt;
 &lt;li&gt;如图所示，Load和Instr3在同一时刻访问了主存和寄存器，造成冲突。&lt;/li&gt;
@@ -8552,7 +8552,7 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="数据相关数据冲突"&gt;数据相关（数据冲突）
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_100816.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_100816.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;数据相关指在一个程序中，存在必须等前一条指令执行完才能执行后一条指令的情况，则这两条指令即为数据相关。&lt;/li&gt;
 &lt;li&gt;如图所示，第一条指令执行 $r1=r2+r3$ 但是在r1被写回寄存器之前，后面的指令在前面的时刻就进行了调用，造成冲突。&lt;/li&gt;
@@ -8565,7 +8565,7 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="控制相关控制冲突"&gt;控制相关（控制冲突）
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_102445.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_102445.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;当流水线遇到&lt;strong&gt;转移指令&lt;/strong&gt;和其它&lt;strong&gt;改变PC值的指令&lt;/strong&gt;而造成断流时，会引起控制相关。&lt;/li&gt;
 &lt;li&gt;如图所示，第一条指令为条件转移，若是不满足条件，指令顺序执行，若是满足条件，可能发生跳转，中间的指令不执行。&lt;/li&gt;
@@ -8580,7 +8580,7 @@ $$
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id="71-总线概述"&gt;7.1 总线概述
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_125001.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_125001.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="总线的特点"&gt;总线的特点
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;总线是一组能为多个部件&lt;strong&gt;分时共享&lt;/strong&gt;的公共信息的传送线路。
@@ -8627,7 +8627,7 @@ $$
 &lt;li&gt;&lt;strong&gt;片内总线&lt;/strong&gt;：片内总线是芯片内部的总线。它是CPU芯片内部寄存器之间、寄存器与ALU之间的公共连接线。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;系统总线&lt;/strong&gt;：系统总线是计算机系统内各功能部件（CPU、主存、I/O接口）之间相互连接的总线。按系统总线传输信息内容的不同，又可分为3类：&lt;strong&gt;数据总线、地址总线和控制总线&lt;/strong&gt;。
 &lt;ul&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_175732.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_175732.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;数据总线&lt;/strong&gt;用来传输各功能部件之间的数据信息，它是&lt;strong&gt;双向&lt;/strong&gt;传输总线，其位数&lt;strong&gt;与机器字长、存储字长有关&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;地址总线&lt;/strong&gt;用来指出数据总线上的源数据或目的数据所在的主存单元或I/O端口的地址，它是&lt;strong&gt;单向&lt;/strong&gt;传输总线，地址总线的位数&lt;strong&gt;与主存地址空间的大小有关&lt;/strong&gt;。&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;控制总线&lt;/strong&gt;传输的是控制信息，包括&lt;strong&gt;CPU送出的控制命令&lt;/strong&gt;和主存（或外设）&lt;strong&gt;返回CPU的反馈信号&lt;/strong&gt;。&lt;/li&gt;
@@ -8645,7 +8645,7 @@ $$
 
  &lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_122915.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_122915.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
 &lt;li&gt;优点：结构简单，成本低，易于接入新的设备。&lt;/li&gt;
 &lt;li&gt;缺点：带宽低、负载重，多个部件只能争用唯一的总线，且&lt;strong&gt;不支持并发传送操作&lt;/strong&gt;。&lt;/li&gt;
 &lt;/ul&gt;
@@ -8653,7 +8653,7 @@ $$
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;双总线结构&lt;/strong&gt;：有两条总线，一条是&lt;strong&gt;主存总线&lt;/strong&gt;，用于CPU、主存和通道之间进行数据传送；另一条是&lt;strong&gt;I/O总线&lt;/strong&gt;，用于多个外部设备与通道之间进行数据传送。&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_123541.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_123541.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;通道&lt;/strong&gt;是具有特殊功能的&lt;strong&gt;处理器&lt;/strong&gt;，能对&lt;strong&gt;I/O设备&lt;/strong&gt;进行统一管理。通道程序放在主存中。&lt;/li&gt;
 &lt;li&gt;优点：将较低速的I/O设备从单总线上分离出来，&lt;strong&gt;实现存储器总线和I/O总线分离&lt;/strong&gt;。支持突发（猝发）传送，即送出一个地址，收到多个地址连续的数据。&lt;/li&gt;
 &lt;li&gt;缺点：需要增加通道等硬件设备。&lt;/li&gt;
@@ -8667,7 +8667,7 @@ $$
 
  &lt;/blockquote&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_124346.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
+&lt;li&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_124346.png" alt="" loading="lazy" /&gt;&lt;/li&gt;
 &lt;li&gt;优点：提高了I/O设备的性能，使其更快地响应命令，提高系统吞吐量。&lt;/li&gt;
 &lt;li&gt;缺点：系统工作效率较低（三条总线只能同时工作一条）。&lt;/li&gt;
 &lt;/ul&gt;
@@ -8724,8 +8724,8 @@ $$&lt;h4 id="总线复用"&gt;总线复用
  &lt;/blockquote&gt;
 &lt;hr&gt;
 &lt;h3 id="731-程序查询方式"&gt;7.3.1 程序查询方式
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_201223.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/computer-organization/Screenshot_2025-09-10_194808.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_201223.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/computer-organization/Screenshot_2025-09-10_194808.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;独占查询：CPU 100%的时间都在查询I/O状态，完全串行&lt;/li&gt;
 &lt;li&gt;定时查询：在保证数据不丢失的情况下，每隔一段时间CPU就查询一次I/O状态，查询的间隔内CPU可以执行其它程序&lt;/li&gt;

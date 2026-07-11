@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home on ottercoconut's Blog</title><link>https://ottercoconut.github.io/en/</link><description>Recent content in Home on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Sat, 27 Jun 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://ottercoconut.github.io/en/index.xml" rel="self" type="application/rss+xml"/><item><title>CS224N</title><link>https://ottercoconut.github.io/en/p/cs224n/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/cs224n/</guid><description>&lt;h2 id="intro"&gt;Intro
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Home on ottercoconut's Blog</title><link>https://blog.kawausococo.top/en/</link><description>Recent content in Home on ottercoconut's Blog</description><generator>Hugo -- gohugo.io</generator><language>en-US</language><lastBuildDate>Sat, 27 Jun 2026 15:33:46 +0800</lastBuildDate><atom:link href="https://blog.kawausococo.top/en/index.xml" rel="self" type="application/rss+xml"/><item><title>CS224N</title><link>https://blog.kawausococo.top/en/p/cs224n/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/cs224n/</guid><description>&lt;h2 id="intro"&gt;Intro
 &lt;/h2&gt;&lt;p&gt;These are my study notes for &lt;a class="link" href="https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/" target="_blank" rel="noopener"
  &gt;Stanford CS 224N: Natural Language Processing with Deep Learning, Spring 2024&lt;/a&gt;. The course covers word vectors, neural networks, dependency parsing, RNNs, LSTMs, Seq2Seq models, machine translation, attention, Transformers, and related NLP topics.&lt;/p&gt;
 &lt;h3 id="what-is-this-course-about"&gt;What is this course about?
@@ -31,7 +31,7 @@
 &lt;li&gt;We use the &lt;strong&gt;similarity between the vectors of $c$ and $o$ to calculate the probability&lt;/strong&gt; of $o$ given $c$, or vice versa.&lt;/li&gt;
 &lt;li&gt;We &lt;strong&gt;keep adjusting the word vectors&lt;/strong&gt; to maximize this probability.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/Word2Vec-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/Word2Vec-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="objective-function"&gt;Objective Function
 &lt;/h4&gt;&lt;p&gt;For each position $t=1,\ldots,T$, the model predicts context words within a fixed window of size $m$, given the center word $w_t$. The data likelihood is:&lt;/p&gt;
 $$
@@ -140,7 +140,7 @@ $$&lt;p&gt;This increases the relative probability of low-frequency words.&lt;/p
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://nlp.stanford.edu/pubs/glove.pdf" target="_blank" rel="noopener"
  &gt;Original GloVe paper&lt;/a&gt;: Global Vectors for Word Representation&lt;/p&gt;
 &lt;h4 id="co-occurrence-matrix"&gt;Co-occurrence Matrix
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/co-occurrence.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/co-occurrence.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Building a co-occurrence matrix is straightforward: first set a window size, then count the frequency of words that co-occur within that window. The figure above shows a simple example with window size 1, counting only neighboring words. However:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;The &lt;strong&gt;dimension&lt;/strong&gt; of word vectors grows greatly as the vocabulary grows. This increases storage cost, makes the matrix very &lt;strong&gt;sparse&lt;/strong&gt;, and makes models based on it less robust.&lt;/li&gt;
@@ -148,7 +148,7 @@ $$&lt;p&gt;This increases the relative probability of low-frequency words.&lt;/p
 &lt;li&gt;It does not reflect the relationship between word distance and word relatedness.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;How can we reduce dimensionality? A classic method is SVD matrix factorization. I still do not fully understand the theory after asking AI, but in Assignment 1 a single &lt;code&gt;sklearn&lt;/code&gt; function solves it.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/SVD.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/SVD.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 $$
 X = U \Sigma V^T
 $$&lt;ul&gt;
@@ -306,8 +306,8 @@ $$&lt;ul&gt;
 &lt;p&gt;&lt;a class="link" href="https://cs231n.github.io/optimization-2/" target="_blank" rel="noopener"
  &gt;CS231n Deep Learning for Computer Vision on Backprop&lt;/a&gt;&lt;/p&gt;
 &lt;h3 id="structure"&gt;Structure
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="non-linearities"&gt;Non-linearities
 &lt;/h3&gt;&lt;p&gt;Why do neural networks need non-linearities?&lt;/p&gt;
@@ -320,13 +320,13 @@ $$&lt;ul&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Bottom-left figures&lt;/strong&gt;: the left figure shows linear classification, which can only draw a straight line and cannot separate complex red/green point distributions. The right figure shows non-linear classification, which can draw curves and separate the data.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Three wave figures on the right&lt;/strong&gt;: as function complexity increases, only non-linear models can fit the oscillating observed data.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;The common non-linear activation functions were already covered in my Intelligent Computing Systems course, so I will not expand on them here.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/neural-network-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/neural-network-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="gradients"&gt;Gradients
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://cs231n.stanford.edu/handouts/derivatives.pdf" target="_blank" rel="noopener"
@@ -462,15 +462,15 @@ $$&lt;p&gt;So what shape should a derivative result take?&lt;/p&gt;
 &lt;/ul&gt;
 &lt;h3 id="backpropagation"&gt;Backpropagation
 &lt;/h3&gt;&lt;p&gt;Computing each function step by step from input to output is &lt;strong&gt;forward propagation&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;For a single node in backpropagation:&lt;/p&gt;
 $$
 downstream\ gradient = upstream\ gradient \times local\ gradient
-$$&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+$$&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;For a node with multiple inputs, the upstream gradient remains the same, but each input has a different local gradient. The formula is unchanged.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Here is a concrete example with multiple inputs:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/backpropagation-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/backpropagation-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Based on this example, suppose the input value $y$ changes to 2.1. Then $a=x+y=3.1$, $b=max(y+z)=y=2.1$, and $a\times b=6.51$.&lt;/p&gt;
 &lt;p&gt;So a change of 0.1 in $y$ causes a change of 0.51 in the result. The gradient is:&lt;/p&gt;
 $$
@@ -526,15 +526,15 @@ $$&lt;ul&gt;
 &lt;p&gt;Ambiguity is common in language, and prepositional phrases create even more ambiguity in English. For example:&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;Scientists count whales from space&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;This can be understood as &lt;code&gt;Scientists [count] [whales from space]&lt;/code&gt;, or &lt;code&gt;Scientists [count whales] [from space]&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="dependency-grammar-and-treebanks"&gt;Dependency Grammar and Treebanks
 &lt;/h3&gt;&lt;p&gt;Dependency syntax assumes that syntactic structure consists of relations between lexical items, usually binary asymmetric relations called dependencies.&lt;/p&gt;
 &lt;p&gt;The figure below is an older example of a dependency structure.&lt;/p&gt;
 &lt;p&gt;An arrow connects a head, also called governor, superior, or regent, with a dependent, also called modifier, inferior, or subordinate.&lt;/p&gt;
 &lt;p&gt;Usually, dependencies form a tree: a connected, acyclic, single-root graph.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="annotated-data"&gt;Annotated Data
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;At first, building a treebank may look slower than manually writing grammar rules, and perhaps less useful. Manual annotation is indeed troublesome, but it has several major advantages:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Reusability: one annotated dataset can be used to train many parsers and POS taggers.&lt;/li&gt;
@@ -611,7 +611,7 @@ $$&lt;ul&gt;
 &lt;/h4&gt;&lt;p&gt;If the words of a sentence are arranged in linear order and all dependency arcs are drawn above the words, a parse is &lt;strong&gt;projective&lt;/strong&gt; when no two arcs cross. If arcs cross, the parse is non-projective, which usually indicates long-distance movement or overlapping structure.&lt;/p&gt;
 &lt;p&gt;Non-projective examples are common in real language, such as:&lt;/p&gt;
 &lt;p&gt;&lt;code&gt;Who did Bill buy the coffee from yesterday&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-4.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h3 id="transition-based-dependency-parser"&gt;Transition-Based Dependency Parser
 &lt;/h3&gt;&lt;p&gt;A transition-based dependency parser has a stack, a buffer, and three operations.&lt;/p&gt;
 &lt;p&gt;Start: $\sigma = [ROOT], \beta = w_1, ..., w_n, A = \emptyset$&lt;/p&gt;
@@ -634,7 +634,7 @@ $$&lt;ul&gt;
 &lt;li&gt;Left-$Arc_r$ and Right-$Arc_r$ are two reduction operations that establish whether one word depends on another, with left or right direction.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Now consider the example: analysis of &lt;code&gt;I ate fish&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-5.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-5.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;The &lt;strong&gt;Left Arc&lt;/strong&gt; operation creates an arc from the stack top toward the second element, establishing that &lt;code&gt;ate&lt;/code&gt; is the head and &lt;code&gt;I&lt;/code&gt; depends on &lt;code&gt;ate&lt;/code&gt;. Then &lt;code&gt;I&lt;/code&gt; is removed from the stack.&lt;/li&gt;
 &lt;li&gt;The &lt;strong&gt;Shift&lt;/strong&gt; operation moves &lt;code&gt;fish&lt;/code&gt; from the buffer into the stack.&lt;/li&gt;
@@ -643,7 +643,7 @@ $$&lt;ul&gt;
 &lt;/ol&gt;
 &lt;h4 id="evaluation-of-dependency-parsing"&gt;Evaluation of Dependency Parsing
 &lt;/h4&gt;&lt;p&gt;Dependency parsing is evaluated with &lt;strong&gt;UAS&lt;/strong&gt; (Unlabeled Attachment Score) and &lt;strong&gt;LAS&lt;/strong&gt; (Labeled Attachment Score). The following example uses &lt;code&gt;[ROOT] She saw the video lecture.&lt;/code&gt;; &lt;code&gt;Gold&lt;/code&gt; is the standard answer and &lt;code&gt;Parsed&lt;/code&gt; is the parser output.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-6.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-6.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;UAS checks whether the &lt;code&gt;Head&lt;/code&gt; is correct. In this example, the third word &lt;code&gt;the&lt;/code&gt; has a different head from the gold parse.&lt;/li&gt;
 &lt;li&gt;LAS checks whether both the &lt;code&gt;Head&lt;/code&gt; and the relation label are correct. In this example, only the relation between &lt;code&gt;She&lt;/code&gt; and &lt;code&gt;saw&lt;/code&gt; matches the gold parse.&lt;/li&gt;
@@ -651,7 +651,7 @@ $$&lt;ul&gt;
 &lt;h3 id="neural-dependency-parsing"&gt;Neural dependency parsing
 &lt;/h3&gt;&lt;p&gt;More than 95% of parsing time is consumed by feature computation.&lt;/p&gt;
 &lt;p&gt;Therefore, neural networks can be used to accelerate feature extraction. The method is still based on the transition-based dependency parser above, but it uses vectorization and non-linear neural network modeling. This led to the first neural-network-based dependency parser in 2014.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/dependency-7.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/dependency-7.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="recurrent-neural-networks"&gt;Recurrent Neural Networks
 &lt;/h2&gt;&lt;h3 id="language-modeling"&gt;Language Modeling
 &lt;/h3&gt;&lt;p&gt;In simple terms, a language model takes text, or tokens, as input and outputs probabilities.&lt;/p&gt;
@@ -704,7 +704,7 @@ $$&lt;p&gt;According to the corpus, &lt;code&gt;students opened their books&lt;/
 &lt;li&gt;If $n$ increases, the required corpus size and storage grow greatly.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h3 id="a-fixed-window-neural-language-model"&gt;A Fixed-window Neural Language Model
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/RNN-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/RNN-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Input layer (words / one-hot vectors)&lt;/strong&gt;: the inputs are one-hot vectors of words $\boldsymbol{x}^{(1)}, \boldsymbol{x}^{(2)}, \boldsymbol{x}^{(3)}, \boldsymbol{x}^{(4)}$.&lt;/p&gt;
@@ -748,7 +748,7 @@ $$
 &lt;h3 id="rnn-language-model"&gt;RNN Language Model
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://karpathy.github.io/2015/05/21/rnn-effectiveness/" target="_blank" rel="noopener"
  &gt;The Unreasonable Effectiveness of Recurrent Neural Networks&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/RNN-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/RNN-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Advantages of RNNs&lt;/strong&gt;:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;They can process input of &lt;strong&gt;any length&lt;/strong&gt;.&lt;/li&gt;
@@ -835,11 +835,11 @@ $$&lt;p&gt;&lt;strong&gt;Hidden state&lt;/strong&gt;: read, or output, some cont
 $$
 \boldsymbol{h}^{(t)} = \boldsymbol{o}^{(t)} \odot \tanh \boldsymbol{c}^{(t)}
 $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-chain.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-chain.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;In the figure above, each line carries a complete vector from one node&amp;rsquo;s output to other nodes&amp;rsquo; inputs. Pink circles represent pointwise operations such as vector addition, and yellow boxes represent learned neural network layers. Merged lines represent concatenation, and forked lines mean the content is copied and sent to different places.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-C-line.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-C-line.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;The key to LSTM is the cell state, the horizontal line running through the top of the diagram.&lt;/p&gt;
@@ -850,17 +850,17 @@ $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
 &lt;p&gt;A gate is a way to selectively allow information through. It consists of a sigmoid neural network layer and a pointwise multiplication operation.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-f.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-f.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;The first step of an LSTM is to decide what information to discard from the cell state. This decision is made by the forget gate layer, a sigmoid layer. It receives $h_{t-1}$ and $x_t$, and outputs a value between 0 and 1 for each number in the previous cell state $C_{t-1}$. A value of 1 means &amp;ldquo;keep completely&amp;rdquo;; 0 means &amp;ldquo;discard completely&amp;rdquo;.&lt;/li&gt;
 &lt;li&gt;Returning to the language-model example, the cell state may contain the gender of the current subject, so the model can use the correct pronoun. When a new subject appears, we want to forget the gender of the old subject.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-i.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-i.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;The next step is to decide what new information to store in the cell state. This has two parts. First, an input gate layer decides which values to update. Then a $\tanh$ layer creates a vector of new candidate values $\tilde{C}_t$ that can be added to the state. In the next step, these two parts are combined to update the state.&lt;/li&gt;
 &lt;li&gt;In the language-model example, we want to add the gender of the new subject into the cell state, replacing the old gender information we are forgetting.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-C.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-C.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;Now it is time to update the old cell state $C_{t-1}$ into the new cell state $C_t$. The previous steps already decided what to do; now we execute it.&lt;/p&gt;
@@ -870,7 +870,7 @@ $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
 &lt;p&gt;In the language-model example, this is where we actually remove the old subject-gender information and add the new information.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/cs224n/LSTM3-focus-o.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/cs224n/LSTM3-focus-o.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;Finally, we need to decide what to output. This output is based on the cell state, but it is a filtered version.&lt;/p&gt;
@@ -908,7 +908,7 @@ $$&lt;h4 id="step-by-step-lstm-walk-through"&gt;Step-by-Step LSTM Walk Through
 &lt;li&gt;The encoder reads the source-language sentence. While reading, it does not produce the translation directly; it continuously updates its hidden state. After the encoder processes the final word, its &lt;strong&gt;final hidden state&lt;/strong&gt; is treated as a compressed semantic representation of the whole sentence. This acts as an &amp;ldquo;information bottleneck&amp;rdquo;, because all complex meanings of the source sentence must be compressed into one fixed-dimensional vector.&lt;/li&gt;
 &lt;li&gt;The decoder-side LSTM is essentially a &lt;strong&gt;conditional language model&lt;/strong&gt;. Its initial hidden state is not random or all zero; it is set to the bottleneck vector output by the encoder. This means every generation step of the decoder is conditioned on the semantic vector of the source sentence.
 At each time step, it outputs the word with the highest probability according to the current hidden state, then feeds the last generated word into the next step until it produces the end-of-sentence token &lt;code&gt;&amp;lt;EOS&amp;gt;&lt;/code&gt;.&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Practical BM25</title><link>https://ottercoconut.github.io/en/p/practical-bm25/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/practical-bm25/</guid><description>&lt;h3 id="references"&gt;References
+&lt;/ul&gt;</description></item><item><title>Practical BM25</title><link>https://blog.kawausococo.top/en/p/practical-bm25/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/practical-bm25/</guid><description>&lt;h3 id="references"&gt;References
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://www.elastic.co/blog/practical-bm25-part-1-how-shards-affect-relevance-scoring-in-elasticsearch" target="_blank" rel="noopener"
  &gt;Practical BM25 - Part 1: How Shards Affect Relevance Scoring in Elasticsearch | Elastic Blog&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a class="link" href="https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables" target="_blank" rel="noopener"
@@ -1112,7 +1112,7 @@ $$&lt;p&gt;We can see that queries containing rarer terms have a higher multipli
 &lt;li&gt;Use analysis components such as fuzziness, typeahead, phonetic matching, and stemming to handle spelling mistakes, language differences, and word-form variations.&lt;/li&gt;
 &lt;li&gt;Use function score to adjust document scores based on publish time, geographical distance, or business features.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;As for the Explain API in the later part of the Elasticsearch article, I will not expand on it here.&lt;/p&gt;</description></item><item><title>Sparse Vectors and the SPLADE Model</title><link>https://ottercoconut.github.io/en/p/sparse-vectors-and-the-splade-model/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/sparse-vectors-and-the-splade-model/</guid><description>&lt;h2 id="references"&gt;References
+&lt;p&gt;As for the Explain API in the later part of the Elasticsearch article, I will not expand on it here.&lt;/p&gt;</description></item><item><title>Sparse Vectors and the SPLADE Model</title><link>https://blog.kawausococo.top/en/p/sparse-vectors-and-the-splade-model/</link><pubDate>Sat, 27 Jun 2026 00:00:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/sparse-vectors-and-the-splade-model/</guid><description>&lt;h2 id="references"&gt;References
 &lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;&lt;a class="link" href="https://github.com/naver/splade" target="_blank" rel="noopener"
  &gt;Naver SPLADE official repository&lt;/a&gt;&lt;/li&gt;
@@ -1285,7 +1285,7 @@ $$&lt;p&gt;This means document-side expansion can be precomputed offline, and th
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;SPLADE = weighted matching of neural expansion terms
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;In enterprise knowledge bases, technical documentation, customer-service FAQs, code documentation, policies, and regulations, both BM25 and SPLADE are valuable. BM25 is lighter, while SPLADE is stronger but more expensive.&lt;/p&gt;</description></item><item><title>Synology NAS Proxy and Emby Configuration</title><link>https://ottercoconut.github.io/en/p/synology-nas-proxy-and-emby-configuration/</link><pubDate>Mon, 16 Feb 2026 11:12:15 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/synology-nas-proxy-and-emby-configuration/</guid><description>&lt;p&gt;Recently, when using v2rayA on my Synology NAS, I encountered an issue where incorrect time synchronization caused it to stop working properly, which in turn prevented Emby from scraping metadata. Although I don&amp;rsquo;t know the exact reason, it&amp;rsquo;s an old problem. The version was very old, and I was using a Docker image from a third-party application store; currently, Docker can&amp;rsquo;t pull images via direct connection either. Here is my experience with solving this:&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;In enterprise knowledge bases, technical documentation, customer-service FAQs, code documentation, policies, and regulations, both BM25 and SPLADE are valuable. BM25 is lighter, while SPLADE is stronger but more expensive.&lt;/p&gt;</description></item><item><title>Synology NAS Proxy and Emby Configuration</title><link>https://blog.kawausococo.top/en/p/synology-nas-proxy-and-emby-configuration/</link><pubDate>Mon, 16 Feb 2026 11:12:15 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/synology-nas-proxy-and-emby-configuration/</guid><description>&lt;p&gt;Recently, when using v2rayA on my Synology NAS, I encountered an issue where incorrect time synchronization caused it to stop working properly, which in turn prevented Emby from scraping metadata. Although I don&amp;rsquo;t know the exact reason, it&amp;rsquo;s an old problem. The version was very old, and I was using a Docker image from a third-party application store; currently, Docker can&amp;rsquo;t pull images via direct connection either. Here is my experience with solving this:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Reinstall v2rayA&lt;/li&gt;
 &lt;li&gt;Configure the Docker version of Emby.&lt;/li&gt;
@@ -1553,7 +1553,7 @@ $$&lt;p&gt;This means document-side expansion can be precomputed offline, and th
 &lt;li&gt;
 &lt;p&gt;Complete the basic setup, install the previous anime-related plugins, and the scraping was successful.&lt;/p&gt;
 &lt;/li&gt;
-&lt;/ol&gt;</description></item><item><title>How to Use Host Proxy on WSL2</title><link>https://ottercoconut.github.io/en/p/how-to-use-host-proxy-on-wsl2/</link><pubDate>Fri, 30 Jan 2026 16:31:20 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/how-to-use-host-proxy-on-wsl2/</guid><description>&lt;p&gt;Since I&amp;rsquo;ve been frequently downloading various models with Python recently, I finally decided to solve the long-standing issue of WSL2 not being able to use the Windows host&amp;rsquo;s proxy. After wasting half an afternoon, I finally got it working. With the help of my capable assistant Gemini, the main steps are as follows:&lt;/p&gt;
+&lt;/ol&gt;</description></item><item><title>How to Use Host Proxy on WSL2</title><link>https://blog.kawausococo.top/en/p/how-to-use-host-proxy-on-wsl2/</link><pubDate>Fri, 30 Jan 2026 16:31:20 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/how-to-use-host-proxy-on-wsl2/</guid><description>&lt;p&gt;Since I&amp;rsquo;ve been frequently downloading various models with Python recently, I finally decided to solve the long-standing issue of WSL2 not being able to use the Windows host&amp;rsquo;s proxy. After wasting half an afternoon, I finally got it working. With the help of my capable assistant Gemini, the main steps are as follows:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;&lt;code&gt;.wslconfig&lt;/code&gt; settings in Windows&lt;/li&gt;
 &lt;li&gt;Core settings of v2rayN&lt;/li&gt;
@@ -1760,7 +1760,7 @@ $$&lt;p&gt;This means document-side expansion can be precomputed offline, and th
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;curl -v https://www.google.com
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;Then feed the output result to an AI, and it will tell you what to do.&lt;/p&gt;</description></item><item><title>PyTorch Basics</title><link>https://ottercoconut.github.io/en/p/pytorch-basics/</link><pubDate>Thu, 22 Jan 2026 10:49:28 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/pytorch-basics/</guid><description>&lt;p&gt;This post covers the learning of basic PyTorch usage, primarily based on Bilibili Xiaotudui&amp;rsquo;s &lt;a class="link" href="https://www.bilibili.com/video/BV1hE411t7RN/" target="_blank" rel="noopener"
+&lt;/div&gt;&lt;p&gt;Then feed the output result to an AI, and it will tell you what to do.&lt;/p&gt;</description></item><item><title>PyTorch Basics</title><link>https://blog.kawausococo.top/en/p/pytorch-basics/</link><pubDate>Thu, 22 Jan 2026 10:49:28 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/pytorch-basics/</guid><description>&lt;p&gt;This post covers the learning of basic PyTorch usage, primarily based on Bilibili Xiaotudui&amp;rsquo;s &lt;a class="link" href="https://www.bilibili.com/video/BV1hE411t7RN/" target="_blank" rel="noopener"
  &gt;https://www.bilibili.com/video/BV1hE411t7RN/&lt;/a&gt; and with the help of Gemini. In addition to practical applications, it also includes the principles of some deep learning models.&lt;/p&gt;
 &lt;h2 id="dataset"&gt;Dataset
 &lt;/h2&gt;&lt;p&gt;An abstract class representing a &lt;code&gt;Dataset&lt;/code&gt;.&lt;/p&gt;
@@ -2540,7 +2540,7 @@ $$&lt;p&gt;$W_{out}$ calculations follow a similar approach.&lt;/p&gt;
 &lt;/h2&gt;&lt;ul&gt;
 &lt;li&gt;A practical example of a simple classification model targeting the CIFAR10 image dataset.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/pytorch/Screenshot_2026-01-26_140919.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/pytorch/Screenshot_2026-01-26_140919.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;First, let&amp;rsquo;s understand &lt;code&gt;Sequential&lt;/code&gt;. &lt;code&gt;nn.Sequential&lt;/code&gt; is a special subclass of &lt;code&gt;nn.Module&lt;/code&gt; whose purpose is to &lt;strong&gt;automatically execute the &lt;code&gt;forward&lt;/code&gt; logic&lt;/strong&gt;. Note: each parameter inside is a class for a certain layer, meaning they must be comma-separated. &lt;code&gt;Sequential&lt;/code&gt; simplifies both the model definition and the &lt;code&gt;forward()&lt;/code&gt; operation.&lt;/li&gt;
 &lt;/ul&gt;
@@ -2814,7 +2814,7 @@ $$&lt;p&gt;$W_{out}$ calculations follow a similar approach.&lt;/p&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="n"&gt;writer&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="n"&gt;close&lt;/span&gt;&lt;span class="p"&gt;()&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description></item><item><title>Data Mining</title><link>https://ottercoconut.github.io/en/p/data-mining/</link><pubDate>Sun, 23 Nov 2025 21:42:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/data-mining/</guid><description>&lt;h3 id="data-mining-review"&gt;Data Mining Review
+&lt;/div&gt;</description></item><item><title>Data Mining</title><link>https://blog.kawausococo.top/en/p/data-mining/</link><pubDate>Sun, 23 Nov 2025 21:42:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/data-mining/</guid><description>&lt;h3 id="data-mining-review"&gt;Data Mining Review
 &lt;/h3&gt;&lt;p&gt;Content comes from PPTs and the key information highlighted at the end of the class.&lt;/p&gt;
 &lt;h4 id="review-question-ppt"&gt;Review Question PPT
 &lt;/h4&gt;&lt;p&gt;&lt;strong&gt;What relationships does association rule mining in data mining primarily aim to discover between data items?&lt;/strong&gt;&lt;/p&gt;
@@ -3088,7 +3088,7 @@ $$&lt;h4 id="32-data-preprocessing"&gt;3.2 Data Preprocessing
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4 id="324-correlation-analysis"&gt;3.2.4 Correlation Analysis
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/data-mining/Screenshot_2025-11-22_152834.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/data-mining/Screenshot_2025-11-22_152834.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="327-data-reduction-strategies"&gt;3.2.7 Data Reduction Strategies
 &lt;/h4&gt;&lt;ul&gt;
 &lt;li&gt;
@@ -3336,7 +3336,7 @@ $$
 &lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Maven Fundamentals</title><link>https://ottercoconut.github.io/en/p/maven-fundamentals/</link><pubDate>Tue, 01 Apr 2025 14:49:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/maven-fundamentals/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
+&lt;/ul&gt;</description></item><item><title>Maven Fundamentals</title><link>https://blog.kawausococo.top/en/p/maven-fundamentals/</link><pubDate>Tue, 01 Apr 2025 14:49:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/maven-fundamentals/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://liaoxuefeng.com/books/java/maven/index.html" target="_blank" rel="noopener"
  &gt;Maven Fundamentals - Java Tutorial - Liao Xuefeng&amp;rsquo;s Official Website&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="maven-fundamentals"&gt;Maven Fundamentals
@@ -3881,7 +3881,7 @@ $$
 &lt;li&gt;mvn clean package&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;Normally, we always execute the goals natively bound by default to the phase, so it is unnecessary to specify the goal.&lt;/p&gt;
-&lt;hr&gt;</description></item><item><title>Java Multithreading</title><link>https://ottercoconut.github.io/en/p/java-multithreading/</link><pubDate>Fri, 21 Mar 2025 14:50:07 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/java-multithreading/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
+&lt;hr&gt;</description></item><item><title>Java Multithreading</title><link>https://blog.kawausococo.top/en/p/java-multithreading/</link><pubDate>Fri, 21 Mar 2025 14:50:07 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/java-multithreading/</guid><description>&lt;h3 id="reference-websites"&gt;Reference Websites
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://liaoxuefeng.com/books/java/threading/index.html" target="_blank" rel="noopener"
  &gt;Multithreading - Java Tutorial - Liao Xuefeng&amp;rsquo;s Official Website&lt;/a&gt;&lt;/p&gt;
 
@@ -4574,7 +4574,7 @@ $$
  &gt;Thread State - Java Tutorial - Liao Xuefeng&amp;rsquo;s Official Website&lt;/a&gt;&lt;/p&gt;
 &lt;h4 id="the-system---five-states"&gt;The System - Five States
 &lt;/h4&gt;&lt;p&gt;Thread states can be divided into five states at the operating system level:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-1.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Initial state: The state when the thread object is created.&lt;/li&gt;
 &lt;li&gt;Runnable state (Ready state): After calling the &lt;code&gt;start()&lt;/code&gt; method, it enters the ready state, which implies it&amp;rsquo;s prepared to be scheduled and executed by the CPU.&lt;/li&gt;
@@ -4584,7 +4584,7 @@ $$
 &lt;/ol&gt;
 &lt;h4 id="java---six-states"&gt;Java - Six States
 &lt;/h4&gt;&lt;p&gt;In a Java program, a thread object can only call the &lt;code&gt;start()&lt;/code&gt; method once to initiate a new thread, and it executes the &lt;code&gt;run()&lt;/code&gt; method within the new thread. Once the &lt;code&gt;run()&lt;/code&gt; method finishes executing, the thread concludes. Hence, the states of a Java thread are as follows:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-2.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;NEW: The thread object is created.&lt;/li&gt;
 &lt;li&gt;Runnable: The thread enters this state after calling the &lt;code&gt;start()&lt;/code&gt; method. This state encompasses three scenarios:
@@ -4599,7 +4599,7 @@ $$
 &lt;li&gt;TIMED_WAITING: The state after calling methods like &lt;code&gt;sleep(time)&lt;/code&gt;, &lt;code&gt;wait(time)&lt;/code&gt;, or &lt;code&gt;join(time)&lt;/code&gt;.&lt;/li&gt;
 &lt;li&gt;TERMINATED: The state after the thread has finished executing or thrown an exception.&lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/java-multithreading/thread-status-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/java-multithreading/thread-status-3.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;After a thread starts, it can switch among the &lt;code&gt;Runnable&lt;/code&gt;, &lt;code&gt;Blocked&lt;/code&gt;, &lt;code&gt;Waiting&lt;/code&gt;, and &lt;code&gt;Timed Waiting&lt;/code&gt; states until it finally transitions to the &lt;code&gt;Terminated&lt;/code&gt; state, at which point the thread terminates.&lt;/p&gt;
 &lt;p&gt;The reasons for a thread to terminate include:&lt;/p&gt;
 &lt;ul&gt;
@@ -6979,7 +6979,7 @@ $$
 &lt;li&gt;In &lt;code&gt;FixedRate&lt;/code&gt; mode, assuming a task is triggered every second, if a particular execution takes longer than 1 second, will the subsequent tasks execute concurrently?&lt;/li&gt;
 &lt;li&gt;If a task throws an exception, will the subsequent tasks continue to execute?&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The Java Standard Library also provides the &lt;code&gt;java.util.Timer&lt;/code&gt; class, which can execute tasks periodically. However, a single &lt;code&gt;Timer&lt;/code&gt; is backed by a single &lt;code&gt;Thread&lt;/code&gt;. Because of this, one &lt;code&gt;Timer&lt;/code&gt; can only execute one task periodically; to run multiple scheduled tasks, you must start multiple &lt;code&gt;Timer&lt;/code&gt; instances. In contrast, a single &lt;code&gt;ScheduledThreadPool&lt;/code&gt; can schedule multiple periodic tasks. Therefore, we can completely replace the legacy &lt;code&gt;Timer&lt;/code&gt; class with &lt;code&gt;ScheduledThreadPool&lt;/code&gt;.&lt;/p&gt;</description></item><item><title>Deploying a Minecraft Server on Linux (CentOS)</title><link>https://ottercoconut.github.io/en/p/deploying-a-minecraft-server-on-linux-centos/</link><pubDate>Wed, 19 Mar 2025 18:48:59 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/deploying-a-minecraft-server-on-linux-centos/</guid><description>&lt;p&gt;I recently set up a physical server and wanted to use it to host a Minecraft server. After staying up late researching, I succeeded and am sharing this guide in hopes that it helps everyone, especially Linux users without a public IP environment (like me).&lt;/p&gt;
+&lt;p&gt;The Java Standard Library also provides the &lt;code&gt;java.util.Timer&lt;/code&gt; class, which can execute tasks periodically. However, a single &lt;code&gt;Timer&lt;/code&gt; is backed by a single &lt;code&gt;Thread&lt;/code&gt;. Because of this, one &lt;code&gt;Timer&lt;/code&gt; can only execute one task periodically; to run multiple scheduled tasks, you must start multiple &lt;code&gt;Timer&lt;/code&gt; instances. In contrast, a single &lt;code&gt;ScheduledThreadPool&lt;/code&gt; can schedule multiple periodic tasks. Therefore, we can completely replace the legacy &lt;code&gt;Timer&lt;/code&gt; class with &lt;code&gt;ScheduledThreadPool&lt;/code&gt;.&lt;/p&gt;</description></item><item><title>Deploying a Minecraft Server on Linux (CentOS)</title><link>https://blog.kawausococo.top/en/p/deploying-a-minecraft-server-on-linux-centos/</link><pubDate>Wed, 19 Mar 2025 18:48:59 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/deploying-a-minecraft-server-on-linux-centos/</guid><description>&lt;p&gt;I recently set up a physical server and wanted to use it to host a Minecraft server. After staying up late researching, I succeeded and am sharing this guide in hopes that it helps everyone, especially Linux users without a public IP environment (like me).&lt;/p&gt;
 &lt;h3 id="reference-websites"&gt;Reference Websites
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://docs.redhat.com/zh-cn/documentation/red_hat_build_of_openjdk/21/html-single/installing_and_using_red_hat_build_of_openjdk_21_on_rhel/index#installing-jre-on-rhel-using-yum_openjdk" target="_blank" rel="noopener"
  &gt;Installing and using Red Hat build of OpenJDK 21 on RHEL | Red Hat Product Documentation&lt;/a&gt;&lt;/p&gt;
@@ -7014,13 +7014,13 @@ $$
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;As shown below, we enter &lt;code&gt;2&lt;/code&gt; and press Enter to switch to the required version.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_191616.png" alt="Screenshot_2025-03-19_191616.png" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_191616.png" alt="Screenshot_2025-03-19_191616.png" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h2 id="game-deployment"&gt;Game Deployment
 &lt;/h2&gt;&lt;p&gt;First, download the Minecraft server software from the following URL. Here I downloaded Banner (1.20.1), which supports Fabric.&lt;/p&gt;
 &lt;p&gt;[MohistMC](&lt;a class="link" href="https://www.mohistmc.com/" target="_blank" rel="noopener"
  &gt;MohistMC - Home&lt;/a&gt;)&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_185204.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_185231.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_185204.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_185231.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Once downloaded, you will get a file like &lt;code&gt;banner-1.20.1-800-server.jar&lt;/code&gt;. Next, open your SSH client to operate on the server:&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -7223,7 +7223,7 @@ $$
 &lt;/div&gt;&lt;p&gt;I successfully installed docker up to this point. If the test still fails, please check the content of &lt;code&gt;daemon.json&lt;/code&gt; to see if there are missing or extra commas and brackets.&lt;/p&gt;
 &lt;h3 id="sakurafrp"&gt;SakuraFrp
 &lt;/h3&gt;&lt;p&gt;For deploying &lt;code&gt;SakuraFrp&lt;/code&gt; on Linux, the official documentation provides a detailed solution.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_203047.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_203047.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;First, run the following command as an administrator in the terminal:&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -7234,7 +7234,7 @@ $$
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;After installation, it should automatically output logs and prompt you to fill in the access token. This (or the subsequent operations) can be found in the management panel on the &lt;code&gt;SakuraFrp&lt;/code&gt; official website.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_203530.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_203530.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;After logging in, you will be able to see its log files. Below are the common operations to start it and view logs:&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -7247,19 +7247,19 @@ $$
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;As shown below, we now need to physically operate the server.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Image_146159838978722.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Image_146159838978722.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;Open a browser (Linux usually comes with Firefox) and access the URL after &amp;ldquo;Usage&amp;rdquo; to open the &lt;code&gt;WebUI&lt;/code&gt;.&lt;/p&gt;
 &lt;p&gt;Then you will see there is nothing under &amp;ldquo;Tunnels&amp;rdquo;, only a plus sign. At this time, we enter the &lt;code&gt;SakuraFrp&lt;/code&gt; management panel, find &lt;code&gt;Tunnel List&lt;/code&gt; under Services, and create two new tunnels as shown below:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_204855.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Screenshot_2025-03-19_205010.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_204855.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Screenshot_2025-03-19_205010.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;The first one with port 7102 is the &lt;code&gt;WebUI&lt;/code&gt; for &lt;code&gt;SakuraFrp&lt;/code&gt; on the server, intended for remote management.&lt;/p&gt;
 &lt;p&gt;The second one with port 25565 is for the Minecraft server.&lt;/p&gt;
 &lt;p&gt;Return to the &lt;code&gt;WebUI&lt;/code&gt; interface and refresh, you will see the two tunnels just created. Double-click them respectively, and then go back to the terminal log interface.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/Image_146585201484185.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/Image_146585201484185.png" alt="" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;The links in red characters as shown in the image are the remote access links for the &lt;code&gt;WebUI&lt;/code&gt; and Minecraft. Just copy the Minecraft one into the game, and you can connect to it.&lt;/p&gt;
 &lt;h2 id="conclusion"&gt;Conclusion
 &lt;/h2&gt;&lt;p&gt;We are done! (A screenshot of my server&amp;rsquo;s spawn point &amp;gt;w&amp;lt;)&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/Minecraft-server/792C7ECDA8518FCCDC8FA8E5E4E726CF.png" alt="" loading="lazy" /&gt;&lt;/p&gt;</description></item><item><title>Redis</title><link>https://ottercoconut.github.io/en/p/redis/</link><pubDate>Tue, 18 Mar 2025 15:41:00 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/redis/</guid><description>&lt;p&gt;Redis (Remote Dictionary Server) is a high-performance, open-source, in-memory data structure store, used as a database, cache, and message broker.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/Minecraft-server/792C7ECDA8518FCCDC8FA8E5E4E726CF.png" alt="" loading="lazy" /&gt;&lt;/p&gt;</description></item><item><title>Redis</title><link>https://blog.kawausococo.top/en/p/redis/</link><pubDate>Tue, 18 Mar 2025 15:41:00 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/redis/</guid><description>&lt;p&gt;Redis (Remote Dictionary Server) is a high-performance, open-source, in-memory data structure store, used as a database, cache, and message broker.&lt;/p&gt;
 &lt;h3 id="references"&gt;References
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="https://zhuanlan.zhihu.com/p/411888708" target="_blank" rel="noopener"
  &gt;知乎 超强、超详细Redis入门教程&lt;/a&gt;&lt;/p&gt;
@@ -8050,7 +8050,7 @@ $$
 &lt;/div&gt;&lt;h4 id="considerations-for-sorted_set-type-data-operations"&gt;Considerations for sorted_set Type Data Operations
 &lt;/h4&gt;&lt;p&gt;The data storage space for the score is 64-bit; for an integer, the range is -9007199254740992 to 9007199254740992.
 The data saved in the score can also be a double-precision floating-point number. Based on the characteristics of double-precision floating-point numbers, precision might be lost, so it should be used with caution.
-The underlying storage of sorted_set is still based on the set structure. Therefore, data cannot be duplicated. If identical data is added repeatedly, the score value will simply be overwritten repeatedly, keeping the result of the last modification.&lt;/p&gt;</description></item><item><title>MySQL</title><link>https://ottercoconut.github.io/en/p/mysql/</link><pubDate>Mon, 17 Mar 2025 20:06:34 +0800</pubDate><guid>https://ottercoconut.github.io/en/p/mysql/</guid><description>&lt;h3 id="references"&gt;References
+The underlying storage of sorted_set is still based on the set structure. Therefore, data cannot be duplicated. If identical data is added repeatedly, the score value will simply be overwritten repeatedly, keeping the result of the last modification.&lt;/p&gt;</description></item><item><title>MySQL</title><link>https://blog.kawausococo.top/en/p/mysql/</link><pubDate>Mon, 17 Mar 2025 20:06:34 +0800</pubDate><guid>https://blog.kawausococo.top/en/p/mysql/</guid><description>&lt;h3 id="references"&gt;References
 &lt;/h3&gt;&lt;p&gt;&lt;a class="link" href="http://xuesql.cn/" target="_blank" rel="noopener"
  &gt;自学SQL网(教程 视频 练习全套)&lt;/a&gt;&lt;/p&gt;
 
@@ -8641,10 +8641,10 @@ The underlying storage of sorted_set is still based on the set structure. Theref
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;h4 id="example-problem"&gt;Example Problem
-&lt;/h4&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_132438.png" alt="Example Problem 1" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h4&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_132438.png" alt="Example Problem 1" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="select-review-problems"&gt;SELECT Review Problems
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_134213.png" alt="Example Problem 2" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_134213.png" alt="Example Problem 2" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="using-expressions-in-queries"&gt;&lt;strong&gt;Using Expressions in Queries&lt;/strong&gt;
 &lt;/h3&gt;&lt;p&gt;Actually, &lt;code&gt;AS&lt;/code&gt; is not only used for assigning aliases to expressions; standard attribute columns and even tables can be assigned an alias, making the SQL easier to grasp.&lt;/p&gt;
@@ -8680,10 +8680,10 @@ The underlying storage of sorted_set is still based on the set structure. Theref
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="c1"&gt;-- (The condition requires the absolute value of this attribute multiplied by 10 to be greater than 500);
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-13_164705.png" alt="Example Problem 3" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-13_164705.png" alt="Example Problem 3" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="performing-statistics-in-queries"&gt;&lt;strong&gt;Performing Statistics in Queries&lt;/strong&gt;
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/v2-89b10c80ff69acdb02494042f55c59d2_1440w.webp" alt="Sample Image 1" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/v2-89b10c80ff69acdb02494042f55c59d2_1440w.webp" alt="Sample Image 1" loading="lazy" /&gt;&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
@@ -8747,7 +8747,7 @@ The number of data rows resulting from a &lt;code&gt;GROUP BY&lt;/code&gt; group
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;GROUP&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;BY&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="k"&gt;column&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-13_170736.png" alt="Example Problem 4" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-13_170736.png" alt="Example Problem 4" loading="lazy" /&gt;&lt;/p&gt;
 &lt;p&gt;In the &lt;code&gt;GROUP BY&lt;/code&gt; grouping syntax, we know that the database first filters the data with &lt;code&gt;WHERE&lt;/code&gt;, and then groups the results. What if we want to filter out a few more rows from the already grouped data?
 A less commonly utilized syntax, the &lt;code&gt;HAVING&lt;/code&gt; syntax, will be employed to resolve this problem; it allows further &lt;code&gt;SELECT&lt;/code&gt; filtering on the post-grouping data.&lt;/p&gt;
 &lt;p&gt;The &lt;code&gt;HAVING&lt;/code&gt; syntax is identical to &lt;code&gt;WHERE&lt;/code&gt;, except the result set it operates on is different. In the case of the small datasets in our examples, &lt;code&gt;HAVING&lt;/code&gt; may not seem very useful, but when your data volume hits the thousands or millions with numerous attributes, it can be of immense help.&lt;/p&gt;
@@ -8781,7 +8781,7 @@ A less commonly utilized syntax, the &lt;code&gt;HAVING&lt;/code&gt; syntax, wil
 &lt;h4 id="inner-join-inner-connections"&gt;&lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; (Inner) Connections
 &lt;/h4&gt;&lt;p&gt;First, combine the data from two tables together, any data from either table that fails to find a counterpart via ID will be discarded. At this stage, you may envision the post-join data as an aggregation of two tables, where the remaining SQL clauses will continue their execution upon this combination (imagine it&amp;rsquo;s exactly the same as the previous single-table operations).
 Another method for comprehending an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; is to think of an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/code&gt;&lt;/strong&gt; as the intersection of two sets.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_142245.png" alt="Example Problem 5" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_142245.png" alt="Example Problem 5" loading="lazy" /&gt;&lt;/p&gt;
 &lt;h4 id="outer-join-outer-connections"&gt;&lt;code&gt;OUTER JOIN&lt;/code&gt; Outer Connections
 &lt;/h4&gt;&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
@@ -8807,10 +8807,10 @@ Another method for comprehending an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/cod
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;When executing a connection on Table A to Table B, a &lt;strong&gt;&lt;code&gt;LEFT JOIN&lt;/code&gt;&lt;/strong&gt; retains all elements of A, unaffected by if they match successfully with B, conversely, a &lt;strong&gt;&lt;code&gt;RIGHT JOIN&lt;/code&gt;&lt;/strong&gt; retains all elements present inside B. Concluding, a &lt;strong&gt;&lt;code&gt;FULL JOIN&lt;/code&gt;&lt;/strong&gt; will simultaneously conserve all row items originating from both A and B regardless of achieving any matches.&lt;/p&gt;
 &lt;p&gt;Establishing a 1-to-1 linkage connecting two table schemas reserves A&amp;rsquo;s or B&amp;rsquo;s intrinsic entries, where if a provided column doesn&amp;rsquo;t reside within the opposite table, a &lt;code&gt;NULL&lt;/code&gt; is to fill up the consequential data.&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_151348.png" alt="Example Problem 6" loading="lazy" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_151348.png" alt="Example Problem 6" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h3 id="query-execution-order"&gt;Query Execution Order
-&lt;/h3&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/v2-d414289449f1dcaaa8c81e13de989b57_1440w.webp" alt="Sample Image 2" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/h3&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/v2-d414289449f1dcaaa8c81e13de989b57_1440w.webp" alt="Sample Image 2" loading="lazy" /&gt;&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
 &lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
 &lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt; 1
@@ -8875,7 +8875,7 @@ Another method for comprehending an &lt;strong&gt;&lt;code&gt;INNER JOIN&lt;/cod
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="k"&gt;AND&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="k"&gt;OR&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="err"&gt;…&lt;/span&gt;&lt;span class="p"&gt;;&lt;/span&gt;&lt;span class="w"&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;&lt;p&gt;&lt;img src="https://ottercoconut.github.io/uploads/posts/MySQL/Screenshot_2025-03-11_203039.png" alt="Example Problem 7" loading="lazy" /&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;p&gt;&lt;img src="https://blog.kawausococo.top/uploads/posts/MySQL/Screenshot_2025-03-11_203039.png" alt="Example Problem 7" loading="lazy" /&gt;&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="modifying-data"&gt;Modifying Data
 &lt;/h2&gt;
