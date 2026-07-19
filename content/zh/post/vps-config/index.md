@@ -1,7 +1,7 @@
 +++
 title = "从零开始配置 VPS"
 date = 2026-06-30T15:17:20+08:00
-lastmod = 2026-07-12T00:49:55+08:00
+lastmod = 2026-07-15T00:18:41+08:00
 translationKey = "vps-config"
 tags = ["代理", "网络"]
 categories = ["技术", "实用技术"]
@@ -21,12 +21,14 @@ toc = true
 3. 3x-ui 安装
 4. 入站与客户端配置
 5. 订阅配置
-6. Cloudflare Tunnel 安全发布订阅
+6. 安全发布订阅
 7. 公网 IP 被封后的 XHTTP 恢复方案
 8. ECH、DoH 与 H3 优化
 9. 性能测试、安全边界与故障排查
+10. 使用 Sub-Store 处理订阅
 
-此外，笔者最初撰写本博客时，3x-ui 的版本是 v3.4.1。本文记录的是一个特定时间点的配置，3x-ui、Xray、Mihomo 和 XHTTP 本身变化都很快，尤其是客户端字段与协议支持，实际部署前仍应检查官方文档和发布记录。补充XHTTP相关内容时，3x-ui 的版本来到 v3.4.2 。
+此外，笔者最初撰写本博客时，3x-ui 的版本是 v3.4.1。本文记录的是一个特定时间点的配置，3x-ui、Xray、Mihomo 和 XHTTP 本身变化都很快，尤其是客户端字段与协议支持，实际部署前仍应检查官方文档和发布记录。
+补充XHTTP相关内容时，3x-ui 的版本来到 v3.4.2 。
 
 参考网站：
 
@@ -42,6 +44,7 @@ toc = true
 - [XHTTP: Beyond REALITY / Discussion #4113](https://github.com/XTLS/Xray-core/discussions/4113)
 - [Mihomo XHTTP transport 文档](https://wiki.metacubex.one/en/config/proxies/transport/)
 - [Mihomo Releases](https://github.com/MetaCubeX/mihomo/releases)
+- [Sub-Store 官方项目](https://github.com/sub-store-org/Sub-Store)
 - [RFC 9849：TLS Encrypted Client Hello](https://datatracker.ietf.org/doc/rfc9849/)
 - [USENIX Security 2025：GFW 的 QUIC SNI 研究](https://www.usenix.org/conference/usenixsecurity25/presentation/zohaib)
 - [FOCI 2025：ECH 与加密 DNS 研究](https://www.petsymposium.org/foci/2025/foci-2025-0016.php)
@@ -344,7 +347,7 @@ Host vps
    或者说去筛选一下域名，而不是随便填，原因如下：
    - REALITY 的目标域名不是随便拿来“装样子”的，它参与服务端对外握手特征的构造，也要求你的 VPS 到这个目标站能正常建立 TLS 1.3 / h2 连接。
    - 所以不能无脑填大网站：大网站往往有复杂 CDN、区域策略、TLS 策略差异。某个域名在你本地能访问，不代表从 VPS 所在机房访问也正常。
-   - 更合理的做法是结合 VPS 的物理位置和网络出口，选一个从 VPS 访问稳定、延迟较低、支持 TLS 1.3 和 h2、不会跳转异常的目标站。简单说：REALITY 目标域名要按“VPS 视角”测试，而不是按“用户浏览器视角”随便填。比如 VPS 的物理位置在日本，那么这里填微软的域名，显得非常假，因为微软在本地也有可用的服务节点，不需要用户特意访问一个日本的 IP。
+   - 更合理的做法是从 VPS 上实际测试候选目标，确认它长期可达、支持 TLS 1.3 和 h2、握手稳定，并且不会因为地区或 CDN 策略频繁变化。VPS 的物理位置可以作为延迟和稳定性的参考，但不能仅凭“日本 VPS 访问某个美国公司的域名”就断言它看起来不真实；这种判断缺少可靠依据。简单说，REALITY 目标域名要按“VPS 视角”实测，而不是按主观印象选择。
 4. 最后下滑，选择 “创建”，第一个入站就创建好了。
 
 ### 客户端配置
@@ -374,45 +377,68 @@ Host vps
 
 路由规则的作用是分流：需要代理的服务走 VPS，例如 OpenAI、GitHub、Google；本来就能直连且更快的流量直接走本地网络。这样延迟更低、VPS 流量消耗更少，也更不容易触发网站风控。国内网站、本地局域网、银行/政务/支付、部分游戏和 CDN，如果都走 VPS，可能变慢、风控、定位异常，甚至访问失败。像 NAS、路由器、打印机这类内网地址更不应该走代理。
 
-具体 “全局路由规则” 该填什么，笔者给出 ChatGPT 生成的模板：
+笔者最初使用的是直接写在配置里的 GEOSITE/GEOIP 规则。它能工作，但规则数据会跟着客户端内核或本地 geodata 版本走，不利于单独更新。后来改成了 Mihomo 的 Rules Provider：规则本身使用 MetaCubeX 维护的 `.mrs` 文件，客户端每天检查一次更新，而配置只负责定义优先级。
+
+下面是笔者目前实际使用的模板，可以直接填进 3x-ui 的“全局路由规则”：
 
 ```yaml
-# 1. 私网 / 广告
-GEOSITE,private,DIRECT
-GEOIP,private,DIRECT,no-resolve
-GEOSITE,category-ads-all,REJECT
+rule-providers:
+  private-domain:
+    type: http
+    behavior: domain
+    format: mrs
+    interval: 86400
+    proxy: PROXY
+    path: ./ruleset/private-domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"
 
-# 2. AI / Agent 显式代理
-GEOSITE,openai,PROXY
-DOMAIN-SUFFIX,openai.com,PROXY
-DOMAIN-SUFFIX,chatgpt.com,PROXY
-DOMAIN-SUFFIX,oaistatic.com,PROXY
-DOMAIN-SUFFIX,oaiusercontent.com,PROXY
-DOMAIN-SUFFIX,anthropic.com,PROXY
-DOMAIN-SUFFIX,claude.ai,PROXY
-DOMAIN-SUFFIX,githubcopilot.com,PROXY
-DOMAIN-SUFFIX,copilot.microsoft.com,PROXY
+  # 中间的 Provider 按同样格式定义，此处省略：
+  # private-ip、ads、apple-cn、microsoft-cn、steam-cn、games-cn、
+  # cn-domain、openai、anthropic、github-copilot、ai-non-cn、
+  # google、github、microsoft-global、youtube、telegram-domain、
+  # telegram-ip、twitter、gfw、geolocation-non-cn
 
-# 3. 常用代理
-GEOSITE,google,PROXY
-GEOSITE,github,PROXY
-GEOSITE,youtube,PROXY
-GEOSITE,telegram,PROXY
-GEOIP,telegram,PROXY,no-resolve
-GEOSITE,twitter,PROXY
-GEOSITE,gfw,PROXY
-GEOSITE,geolocation-!cn,PROXY
+  cn-ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    interval: 86400
+    proxy: PROXY
+    path: ./ruleset/cn-ip.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"
 
-# 4. 国内直连
-GEOSITE,apple-cn,DIRECT
-GEOSITE,microsoft@cn,DIRECT
-GEOSITE,steam@cn,DIRECT
-GEOSITE,category-games@cn,DIRECT
-GEOSITE,cn,DIRECT
-GEOIP,CN,DIRECT,no-resolve
+rules:
+  - RULE-SET,private-domain,DIRECT
+  - RULE-SET,private-ip,DIRECT,no-resolve
+  - RULE-SET,ads,REJECT
+
+  - RULE-SET,apple-cn,DIRECT
+  - RULE-SET,microsoft-cn,DIRECT
+  - RULE-SET,steam-cn,DIRECT
+  - RULE-SET,games-cn,DIRECT
+  - RULE-SET,cn-domain,DIRECT
+
+  - RULE-SET,openai,PROXY
+  - RULE-SET,anthropic,PROXY
+  - RULE-SET,github-copilot,PROXY
+  - RULE-SET,ai-non-cn,PROXY
+  - RULE-SET,google,PROXY
+  - RULE-SET,github,PROXY
+  - RULE-SET,microsoft-global,PROXY
+  - RULE-SET,youtube,PROXY
+  - RULE-SET,telegram-domain,PROXY
+  - RULE-SET,telegram-ip,PROXY,no-resolve
+  - RULE-SET,twitter,PROXY
+  - RULE-SET,gfw,PROXY
+  - RULE-SET,geolocation-non-cn,PROXY
+
+  - RULE-SET,cn-ip,DIRECT
+  - MATCH,PROXY
 ```
 
-## Cloudflare Tunnel：安全发布订阅
+这里的顺序不能随意调整。私网、广告和中国大陆域名必须先处理，之后才是需要代理的服务；`cn-ip` 放在靠后位置，作为域名规则没有命中时的 IP 兜底，最后才交给 `MATCH,PROXY`。所有 Provider 都通过 `PROXY` 下载，主要是为了保证 GitHub Raw 可达；如果代理暂时失效，已经下载到本地的 `.mrs` 缓存仍可继续使用，但这期间无法取得新的规则版本。
+
+## 安全发布订阅
 
 如果和笔者一样，没有给面板配置域名的话，经过了上述一系列操作，订阅现在仍然无法从公网获取。接下来，我们为订阅服务创建 Cloudflare Tunnel，保证订阅正常的获取和更新。当然，面板还是不会暴露给公网的，代理入站还是走 VPS IP 443 端口。
 
@@ -486,11 +512,11 @@ systemctl status cloudflared --no-pager
 
 这一条 Tunnel 只负责发布订阅，不能和后面的代理 Tunnel 混为一谈。它把极少数订阅路径转发到 3x-ui 的订阅服务，面板管理端口依然只通过 SSH Tunnel 访问；真正承载 VLESS + XHTTP 流量的是另一个独立 hostname 和本机端口。
 
-## 公网 IP 被封后的恢复：VLESS + XHTTP/H3 + Cloudflare Tunnel
+## VLESS + XHTTP
 
-前面的 RAW + REALITY 入站有一个很直接的问题：客户端必须先找到 VPS 的公网 IP。但是，如果 IP 被 GFW 或是其他原因封禁，还是可以解救的。
+前面配置的 RAW + REALITY，需要客户端直接连接 VPS 的公网 IP。正常使用时，这种方式很简单；但是一旦 IP 被封，VPS 上的 SSH、Xray 和其他服务可能都还好好的，客户端却已经连不上了。
 
-一般来说 SSH、Xray 和 VPS 的出站网络都不会坏，真正断掉的只是从客户端到 VPS 的入口。既然旧入口走不通，那么可以换一个入口，让客户端先连接 Cloudflare，再由 Cloudflare 把请求送回 VPS。
+笔者后来使用的 XHTTP + Cloudflare Tunnel，就是为这台 VPS 换了一个入口：客户端不再直连 VPS，而是先连接 Cloudflare，再由 Cloudflare 把流量送回去。它不会让被封的 IP 恢复正常，只是绕开了原来的入口。
 
 ### 为什么原 IP 被封后仍然可以使用
 
@@ -498,27 +524,22 @@ systemctl status cloudflared --no-pager
 
 ```text
 Mihomo
-  → H3/QUIC + ECH
-  → Cloudflare 边缘
-  → Cloudflare Tunnel QUIC
+  → Cloudflare（H3 + ECH）
+  → Cloudflare Tunnel
   → VPS 上的 cloudflared
-  → HTTP/TCP 回源到 127.0.0.1:44433
+  → 127.0.0.1:44433
   → Xray
 ```
 
-这张图看起来像是整条线路都在跑 H3，其实不是，这里把它们分清：
+这里需要注意，H3 只用在 Mihomo 到 Cloudflare 的这一段。Cloudflare Tunnel 是另外一条连接；流量到达 VPS 后，`cloudflared` 再通过普通的 HTTP/TCP，把它交给本机的 Xray。
 
-1. Mihomo 到 Cloudflare 使用 H3，也就是基于 QUIC 的 HTTP/3。
-2. Cloudflare 再通过 Tunnel 把请求交给 VPS 上的 `cloudflared`。Tunnel 自己也可以使用 QUIC，但它和第一段不是同一条连接。
-3. 到了 VPS 内部，`cloudflared` 只需要访问 `127.0.0.1:44433`，这里仍然是普通的 HTTP/TCP。
+所以，Xray 只监听 `127.0.0.1:44433/TCP` 就可以了，x-ui 中的 QUIC Params 也不用打开。Cloudflare 目前不支持通过 HTTP/3 连接源站，如果把 Tunnel 后面的服务错写成 HTTPS、UDP 或其他端口，通常只会得到 502 错误，并不会让速度更快。
 
-Cloudflare 目前不支持 HTTP/3 回源，所以没有必要为了这套方案去开启 x-ui 里的 QUIC Params。Xray 监听 `127.0.0.1:44433/TCP` 反而是正确的。如果回源协议写错，Cloudflare 还可能返回 502；如果绕开 Tunnel，把 Xray 的 UDP 端口直接开放到公网，又会重新依赖已经无法连接的 VPS IP。
+### 建立 XHTTP 入站
 
-### 在 3x-ui 建立 XHTTP 入站
+笔者没有删除原来的 REALITY 入站，而是另外创建了一条 XHTTP。这样旧线路仍然可以作为备用，出现问题时，也方便判断是公网 IP、Cloudflare 还是 XHTTP 本身出了故障。
 
-笔者没有删除原来的 RAW + REALITY 入站，而是另外新建一条 XHTTP 入站。这样做比较方便：旧线路还能用的时候继续保留，出了问题也不会因为改动太多而无从排查。
-
-面板里的选项很多，不过这次真正需要修改的主要是下面这些。其余不确定的实验性参数，先保持默认即可：
+登录面板后，找到 “入站” -> “新建入站”。真正需要关注的设置并不多：
 
 | 字段 | 配置 |
 | --- | --- |
@@ -527,32 +548,31 @@ Cloudflare 目前不支持 HTTP/3 回源，所以没有必要为了这套方案�
 | 本地端口 | `44433`（示例，可自定义） |
 | Transport | `XHTTP` |
 | Host | `<XHTTP_HOST>` |
-| Path | 128-bit CSPRNG 随机路径 |
+| Path | 一条足够长的随机路径 |
 | Mode | `packet-up` |
 | Padding | `100-1000` |
 | Uplink HTTP method | `POST` |
-| 服务端 XMUX | 关闭 |
-| x-ui QUIC Params | 关闭 |
-| Flow | `xtls-rprx-vision` |
-| VLESS Encryption | 由面板成对生成服务端 `decryption` 与订阅端 `encryption` |
+| 服务端 XMUX、QUIC Params | 关闭 |
+| Flow | 启用 VLESS Encryption 时可使用 `xtls-rprx-vision`；否则留空 |
+| VLESS Encryption | 由面板成对生成服务端与客户端配置 |
 
-其中 Path 可以理解为这条 XHTTP 入站的一道隐藏入口。它不应该使用日期、用户名或者几个能猜到的单词。如果不用面板自带的 CSPRNG，可以在本地运行：
+其中，Path 可以理解为这条入站的隐藏入口，不要使用日期、用户名或常见单词。除了使用面板自带的随机生成功能，也可以在本地运行：
 
 ```bash
 python3 -c 'import secrets; print("/" + secrets.token_hex(16))'
 ```
 
-这条命令会生成 16 个随机字节，也就是 128-bit 的随机值。只需要生成一次，然后分别填进服务端和客户端。（Path、UUID 和完整的 VLESS Encryption 字符串都不要出现在公开截图或日志中。）
+命令会生成一条随机路径，生成一次就够了。Path、UUID 和完整的 VLESS Encryption 字符串都需要妥善保存，不要放进公开截图或日志中。
 
-VLESS Encryption 在面板里分成服务端的 `decryption` 和订阅端的 `encryption`。这两个值是一对，应由面板同时生成，不能从其他节点复制一个过来，也不要手工截掉其中一部分。脚本只会修改 H3、ECH 和 XMUX 等运行参数，不会替我们生成这些凭据。
+VLESS Encryption 在服务端显示为 `decryption`，在客户端显示为 `encryption`，两者需要由面板成对生成，不能只复制其中一项。这里也顺便说明一下 Flow：如果服务端仍然是 `decryption: none`，Flow 就应该留空；如果已经正确启用了 VLESS Encryption，则可以同时使用 `xtls-rprx-vision`。所以，XHTTP 并不是一律不能使用 Vision。
 
-还有一个容易看糊涂的地方：XHTTP 入站的安全层这里使用 `none`，客户端节点却要开启 TLS。原因是 TLS 到 Cloudflare 就结束了，Cloudflare 后面通过已有的加密 Tunnel 回到 VPS，并不等于后半段在公网明文传输。
+此外，面板中 XHTTP 入站的“安全”仍然填写 `none`，而客户端节点却需要开启 TLS。两处看上去矛盾，其实是因为 TLS 在 Cloudflare 结束；Cloudflare 再通过加密 Tunnel 回到 VPS，最后一小段只在本机的 `127.0.0.1` 上传输。
 
-### 复用现有 Tunnel，并使用独立 hostname
+### 复用现有 Tunnel，并使用独立域名
 
-前面已经为订阅服务建立过 Tunnel，所以不需要再安装一套 `cloudflared`。可以继续使用原来的 Tunnel，只为 XHTTP 增加一个独立 hostname。笔者这里把订阅域名记作 `<SUB_HOST>`，把 XHTTP 域名记作 `<XHTTP_HOST>`，两者用途不同，不要混用。
+前面发布订阅时已经安装过 `cloudflared`，所以这里不需要再安装一套，也不需要新建第二条 Tunnel。笔者直接复用了原来的 Tunnel，只为 XHTTP 准备一个新的域名。下面把订阅域名写作 `<SUB_HOST>`，XHTTP 域名写作 `<XHTTP_HOST>`，两者不要混用。
 
-在已有的 `/etc/cloudflared/config.yml` 中加入 XHTTP 规则，同时保留订阅路径限制和最后的 404：
+编辑 `/etc/cloudflared/config.yml`，内容大致如下：
 
 ```yaml
 tunnel: <TUNNEL_ID>
@@ -572,7 +592,7 @@ ingress:
   - service: http_status:404
 ```
 
-然后为 `<XHTTP_HOST>` 单独创建 DNS 路由：
+接着，为 XHTTP 域名创建 DNS 路由，并检查规则是否正确：
 
 ```bash
 cloudflared tunnel route dns <TUNNEL_ID> <XHTTP_HOST>
@@ -581,103 +601,72 @@ cloudflared --config /etc/cloudflared/config.yml tunnel ingress rule https://<XH
 systemctl restart cloudflared
 ```
 
-这里的顺序不能随意调整。`cloudflared` 会从第一条开始往下匹配，最后一条 404 用来接住其他所有请求。3x-ui 的管理端口不应加入这里，它继续通过 SSH Tunnel 访问就好。
+这些规则会从上往下匹配，所以最后的 404 必须保留，用来拒绝没有写进配置的域名和路径。3x-ui 的管理端口也不要放进 Tunnel，继续使用前文的 SSH Tunnel 访问即可。
 
-配置完成后，如果直接在浏览器里打开 XHTTP 域名，看到 404 不用马上怀疑 Tunnel 坏了。普通浏览器请求没有正确的 Path、UUID 和 XHTTP 请求结构，本来就不是一次有效连接。
+配置完成后，如果直接用浏览器打开 XHTTP 域名，看到 404 也不用着急。普通网页请求没有正确的 Path、UUID 和 XHTTP 请求格式，本来就不应该被当作有效连接。
 
 ### Cloudflare 侧的设置
 
-Cloudflare 这边实际要改的内容不多。首先在 Speed 的 Protocol Optimization 中开启 HTTP/3。然后建立一条只匹配 XHTTP hostname 的 Configuration Rule，把 Request Body Buffering 和 Response Body Buffering 都设为 `None`。
+接下来进入 Cloudflare，完成下面三项设置：
 
-所谓 Buffering，可以理解成 Cloudflare 是否先把请求或响应攒一部分，再继续转发。普通网页这么做便于安全检查，但 XHTTP 需要持续传输数据，等待缓冲反而可能拖慢连接。所以这里关闭缓冲，但只对 XHTTP hostname 生效，不能直接套到整个 Zone。
+1. 找到 “Speed” -> “Settings” -> “Protocol Optimization”，开启 “HTTP/3”。
+2. 找到 “Rules” -> “Overview” -> “Create rule” -> “Configuration Rule”，新建一条只匹配 XHTTP 域名的规则，把 “Request Body Buffering” 和 “Response Body Buffering” 都设为 `None`。
+3. 不要给这个域名添加 Cloudflare Access、网页挑战或过于严格的 Bot/WAF 规则。
 
-同理，也不要给这个 hostname 添加 Cloudflare Access 登录页、Managed Challenge 或太激进的 Bot/WAF 规则。XHTTP 客户端不是浏览器，不会点击登录按钮，也无法完成网页挑战，结果往往是把自己的连接一起拦住。
+Buffering 可以理解成“先把数据攒起来，再继续转发”。普通网页这样做问题不大，但是 XHTTP 需要持续传输，等待缓冲反而容易变慢。这里一定要让规则只匹配 XHTTP 域名，不要直接应用到整个站点（Zone）。
 
-### 关联现有客户端并供多客户端使用
+### 关联现有客户端
 
-新建入站以后，还要把客户端关联进来。笔者最初差点在新入站里重新创建一批用户，后来发现 3x-ui 可以直接把已有客户端附加到另一条入站。这样既不需要复制 UUID，也不用更换原来的订阅链接；客户端刷新订阅后，会同时看到旧 Reality 节点和新 XHTTP 节点。
+XHTTP 入站创建完成后，不需要重新创建一批客户端。找到之前创建的客户端，把新的 XHTTP 入站加入“关联入站”即可。这样 UUID 和订阅链接都不用更换，客户端刷新原来的订阅后，就能同时看到 REALITY 和 XHTTP 节点。
 
-每个客户需要完成以下步骤：
-
-1. 被附加到 XHTTP 入站。
-2. 继续使用自己的订阅链接。
-3. 刷新订阅，取得属于自己的 UUID、Path、Flow 和完整 VLESS Encryption 字段。
-4. 在 Clash Verge Rev 中安装后文的 Global Extend Script。
-5. 使用支持 XHTTP/H3、ECH、`reuse-settings` 和 VLESS Encryption 的新版 Mihomo。
-
-这里又踩到一个坑：笔者自己的设备已经可以连接，但是在其他客户端上使用同一套处理方法时却一直失败。起初怀疑过 VPS、UUID 和入站关联，最后发现只是那些设备的 Mihomo 内核太旧。
-
-从发布记录来看，`reuse-settings` 是 v1.19.23 才加入的，XHTTP 客户端的 H3 支持则从 v1.19.24 开始。截至 2026-07-11，稳定版已经到了 v1.19.28。不过版本更新很快，这里的数字只用来说明“旧内核确实可能不支持”，实际安装时还是应该去 Releases 页面确认。
-
-脚本应用后，日志必须出现：
-
-```text
-[XHTTP-H3-ECH] updated 1 proxy(s)
-```
-
-如果显示 `skipped`，意思不是脚本运行失败，而是它没有找到符合条件的节点。这时检查最终配置中的 `type`、`network`、`server` 和 `tls` 即可，没有必要先去重装 VPS。
+这里还有一个容易忽略的问题：客户端使用的 Mihomo 内核不能太旧。笔者曾经在一台设备上连接成功，换到其他设备却始终失败，最后发现并不是 VPS 配错了，而是那些设备的内核还不支持 XHTTP/H3、ECH 或 `reuse-settings`。版本更新得很快，所以这里不必死记某个版本号，直接使用近期的稳定版更省事。
 
 ### Clash Verge Global Extend Script
 
-3x-ui 生成的订阅并不会自动包含笔者想要的全部 H3、ECH 和 XMUX 设置，所以还需要 Clash Verge Rev 的 Global Extend Script，在配置加载时补上这些字段。
+在使用文末的 Sub-Store 之前，3x-ui 生成的订阅里没有笔者需要的 H3、ECH 和连接复用设置。因此，笔者最初在 Clash Verge Rev 中使用 Global Extend Script，在每次加载订阅时自动补上这些内容。如果已经部署了后文的 Sub-Store，这一节可以跳过，不要让两套脚本重复修改同一个节点。
 
-下面是笔者实际使用脚本的匿名化版本。使用前把 `TARGET_HOST` 换成自己的 XHTTP hostname。再次强调，它只修改加载到 Mihomo 里的运行参数，不会生成 UUID、Path、Encryption 或其他节点凭据；这些内容必须先由每个用户自己的订阅提供。
+这个脚本不会生成 UUID、Path 或 VLESS Encryption，也不会代替 3x-ui 管理客户端。它只负责四件事：把目标 XHTTP 节点改为 H3、开启 ECH、加入连接复用设置，并为目标域名准备加密 DNS。节点本身的凭据，仍然来自每个客户端自己的订阅。
+
+下面保留一份可以直接使用的精简版：
 
 ```javascript
-// Clash Verge Rev persistent Global Extend Script.
-// 只覆写目标 VLESS + XHTTP + TLS 节点，不生成任何节点凭据。
-
-const TARGET_HOST = "xh.example.com"; // 改成自己的 XHTTP hostname
+const TARGET_HOST = "xh.example.com";
 const DOH_SERVER = "https://dns.alidns.com/dns-query";
 const DOH_BOOTSTRAP = "223.5.5.5";
 
 function main(config) {
-  if (!config || typeof config !== "object") return config;
-
   const proxies = Array.isArray(config.proxies) ? config.proxies : [];
-  let changed = 0;
+  const proxy = proxies.find((item) =>
+    item &&
+    item.type === "vless" &&
+    item.network === "xhttp" &&
+    item.server === TARGET_HOST &&
+    item.tls === true
+  );
 
-  for (const proxy of proxies) {
-    if (!proxy || typeof proxy !== "object") continue;
-
-    const isTarget =
-      proxy.type === "vless" &&
-      proxy.network === "xhttp" &&
-      proxy.server === TARGET_HOST &&
-      proxy.tls === true;
-
-    if (!isTarget) continue;
-
-    // H3 在 Cloudflare 边缘终止；VPS 上的 Xray 仍使用本机 TCP 回源。
-    proxy.alpn = ["h3"];
-
-    const previous =
-      proxy["ech-opts"] && typeof proxy["ech-opts"] === "object"
-        ? proxy["ech-opts"]
-        : {};
-    proxy["ech-opts"] = Object.assign({}, previous, { enable: true });
-
-    const xhttp =
-      proxy["xhttp-opts"] && typeof proxy["xhttp-opts"] === "object"
-        ? proxy["xhttp-opts"]
-        : {};
-    xhttp.mode = "packet-up";
-    xhttp["reuse-settings"] = {
-      "max-concurrency": "16-32",
-      "h-max-reusable-secs": "1800-3000",
-      "h-keep-alive-period": 0
-    };
-    proxy["xhttp-opts"] = xhttp;
-    changed += 1;
-  }
-
-  if (changed === 0) {
+  if (!proxy) {
     console.log("[XHTTP-H3-ECH] skipped: target proxy not found");
     return config;
   }
 
-  const dns =
-    config.dns && typeof config.dns === "object" ? config.dns : {};
+  proxy.alpn = ["h3"];
+  proxy["ech-opts"] = Object.assign({}, proxy["ech-opts"] || {}, {
+    enable: true,
+    "query-server-name": TARGET_HOST
+  });
+
+  const xhttp = Object.assign({}, proxy["xhttp-opts"] || {});
+  xhttp.mode = "packet-up";
+  xhttp["reuse-settings"] = {
+    "max-concurrency": "16-32",
+    "h-max-reusable-secs": "1800-3000",
+    "h-keep-alive-period": 0
+  };
+  proxy["xhttp-opts"] = xhttp;
+
+  const dns = config.dns && typeof config.dns === "object"
+    ? config.dns
+    : {};
   config.dns = dns;
   dns.enable = true;
 
@@ -703,106 +692,186 @@ function main(config) {
   policy[TARGET_HOST] = [DOH_SERVER];
   dns["proxy-server-nameserver-policy"] = policy;
 
-  console.log("[XHTTP-H3-ECH] updated " + changed + " proxy(s)");
+  console.log("[XHTTP-H3-ECH] updated 1 proxy(s)");
   return config;
 }
 ```
 
-脚本做的事情可以拆成三部分：把 `alpn` 固定为 H3，打开 ECH，再加入 XHTTP 的 `reuse-settings`。最后这一项就是 XMUX，它会尽量复用已经建立的连接，减少反复握手。服务端面板中的 XMUX 仍然关闭，Clash 的全局 smux 也不用再加，否则反而会多套一层复用。
+脚本保存并运行后，日志中应该出现：
 
-脚本还会为目标 hostname 补上 DoH。只有找到目标 XHTTP 节点时，它才会修改 DNS，所以不会无条件影响其他订阅。
+```text
+[XHTTP-H3-ECH] updated 1 proxy(s)
+```
 
-### ECH 与 DoH：隐藏了什么，又没有隐藏什么
+如果显示 `skipped`，说明脚本没有找到目标节点。这时先检查最终配置中的 `type`、`network`、`server` 和 `tls` 是否与脚本一致，没有必要一开始就重装 VPS。
 
-客户端建立 TLS 连接时，会先发出一个 ClientHello。没有 ECH 的情况下，这个“你好，我要访问哪个域名”的信息里会直接带上真实 hostname，也就是常说的 SNI。ECH 会把真正的 ClientHello 放进加密的内层，外面只留下 Cloudflare 提供的公共名称。RFC 9849 对这一过程进行了标准化；Cloudflare 当前使用的公共名称是 `cloudflare-ech.com`。
+### ECH 与 DoH
 
-不过 ECH 只负责隐藏 ClientHello 中的真实域名，并不是把整条连接都藏起来。外部仍能看到 Cloudflare IP、UDP/443、连接时间和流量大小。Cloudflare 本身需要把请求转发到正确的 hostname，所以它仍然能看到真实 hostname、Path 和 HTTP 请求结构。到了 VPS，Xray 也需要知道通过认证的客户端和最终要访问的目标。
+客户端连接网站时，需要先告诉服务器自己要访问哪个域名，这个信息就是常说的 SNI。没有 ECH 时，SNI 会出现在 TLS 连接开始阶段，沿途网络也就能看到 XHTTP 域名。开启 ECH 后，这部分信息会被加密，外面只留下 Cloudflare 共用的名称 `cloudflare-ech.com`。
 
-DNS 是另一回事。如果客户端先用普通 DNS 查询 `<XHTTP_HOST>`，域名可能在 TLS 握手之前就已经出现了。因此还需要 DoH 或 DoT，让 Mihomo 通过加密 DNS 查询 HTTPS/TYPE65 记录，并从中取得 ECHConfig。
+不过，ECH 并不等于完全隐身。外部仍然能看到 Cloudflare IP、UDP/443、连接时间和流量大小；Cloudflare 为了把请求送到正确的位置，也仍然知道真实域名、Path 和请求形式。
 
-ECHConfig 不是长期不变的，Cloudflare 可能会轮换它。笔者没有把某一次查询得到的 Base64 直接写死，而是让 Mihomo 每次通过 DNS 获取。免费 Cloudflare Zone 的控制台里也不一定能找到单独的 ECH 开关，这不代表一定要购买 Advanced Certificate Manager；先检查 HTTPS/TYPE65 记录里有没有 `ech=` 更直接。
+DNS 也需要单独处理。如果客户端先通过普通 DNS 查询 XHTTP 域名，那么域名可能在建立 TLS 连接之前就已经暴露。因此，Mihomo 还要使用 DoH 或 DoT 查询 HTTPS/TYPE65 记录，从中取得 ECH 所需的配置。
+
+这份 ECH 配置会由 Cloudflare 更新，所以不要把某一次查询得到的结果长期写死。按照 Cloudflare 当前的说明，免费套餐中的域名默认启用 ECH；其他套餐可以在 “SSL/TLS” -> “Edge Certificates” 中找到 “Encrypted ClientHello (ECH)” 开关。设置完成后，还要检查 XHTTP 域名的 HTTPS/TYPE65 记录，确认其中确实带有 ECH 配置。
 
 ## 性能测试、安全边界与故障排查
 
-连接恢复以后，笔者第一件事就是测速。毕竟“能够连接”和“能够正常使用”还是两回事。下面的数据只来自笔者当时的网络和 VPS，用来说明排查过程，不能直接套到所有线路上。
+连接恢复以后，笔者做的第一件事就是测速。毕竟“能够连接”和“能够正常使用”还是两回事。下面的数据只来自笔者当时使用的网络和 VPS，用来记录排查过程，不能直接套用到其他线路上。
 
 ### 从 H2 到 H3 的实测历程
 
-最开始使用 H2 时，网页和小请求勉强正常，但是下载速度只有零点几 MB/s。VPS 直连测速却接近 92 Mbps，CPU 和内存也很空闲，所以问题不像是 VPS 性能不足。
+最开始使用 H2 时，网页和小请求勉强正常，但是下载速度只有零点几 MB/s。与此同时，VPS 直连测速接近 92 Mbps，CPU 和内存也很空闲，所以问题应该不在 VPS 的性能上。
 
-为了确认是不是 H2 的问题，笔者做了一轮最简单的对比：UUID、Path、ECH、Encryption、XMUX、当前网络和下载文件都不动，只把 ALPN 从 H2 改成 H3。ALPN 是 TLS 握手时用来商量后续采用哪种应用层协议的字段，这里可以简单理解成只切换 H2/H3。结果如下：
+为了确认问题是否来自 H2，笔者做了一轮简单的对比：UUID、Path、ECH、Encryption、XMUX、当前网络和下载文件都不变，只把 ALPN 从 H2 改成 H3。ALPN 是 TLS 连接中用来选择后续协议的设置，在这次测试里，可以简单理解成只切换 H2 和 H3。结果如下：
 
 | 传输 | 20 MB 下载结果 | 观察 |
 | --- | --- | --- |
-| H2 + packet-up | 约 0.525–0.674 MB/s | 高 RTT、丢包下受 TCP 队头阻塞影响明显 |
-| H3 + packet-up | 约 5.07–5.79 MB/s | 三轮 20 MB 均成功，约提升 10 倍 |
+| H2 + packet-up | 约 0.525–0.674 MB/s | 延迟和丢包较高时，TCP 容易出现排队等待 |
+| H3 + packet-up | 约 5.07–5.79 MB/s | 三轮 20 MB 均成功，速度约提升 10 倍 |
 
-差距比预想得还大。H3 的三轮 20 MB 测试全部成功，速度大约提高了 10 倍。原因不在于 H3 能降低物理延迟，而是它使用 QUIC，遇到丢包时不会像同一条 TCP 连接那样让后面的数据都排队等待，也就是文档里常说的“减少队头阻塞”。
+这个差距比笔者预想得还大。H3 的三轮 20 MB 测试全部成功，速度大约提高了 10 倍。H3 并不能降低实际距离带来的延迟，但是它使用 QUIC，遇到丢包时，不会像同一条 TCP 连接那样让后面的数据全部排队等待。
 
-之后继续测试，单连接 20 MB 大约为 4.79–6.60 MB/s；四路同时下载，合计约 9.5 MB/s，也就是约 76 Mbps。这个结果已经比较接近 VPS 直连的 92 Mbps，说明 XHTTP 并没有把整条线路卡死。剩下的差距更可能来自单连接、较长延迟、丢包，以及 Cloudflare 根据当前网络分配到的 Anycast 路径；如果 VPS 套餐本来就是 100 Mbps 端口，也已经离上限不远了。
+笔者又继续测试了几次：单连接下载 20 MB 文件时，速度大约为 4.79–6.60 MB/s；同时开启四路下载时，合计大约为 9.5 MB/s，也就是约 76 Mbps。这个结果已经比较接近 VPS 直连的 92 Mbps，说明 XHTTP 本身没有卡住整条线路。剩下的差距，更可能来自较长的延迟、丢包、单连接限制，以及当时分配到的 Cloudflare 路径。如果 VPS 套餐本来就是 100 Mbps 端口，这个结果也已经离上限不远了。
 
-当然，这只是笔者这条线路在当时的结果，不能保证换一个网络也能提高 10 倍。当前脚本只允许 H3，如果某个网络不能使用 UDP/443，它也不会自动退回 H2/TCP。速度变快的同时，也多了一个需要接受的限制。
+当然，这只是笔者这条线路在当时的结果，不能保证换一个网络也能提高 10 倍。另外，当前脚本只允许使用 H3；如果某个网络不允许 UDP/443，它不会自动退回 H2/TCP。这是速度提高以后，需要同时接受的限制。
 
 ### 后续性能优化的边界
 
-测速不理想时，很容易继续搜索“优化参数”，然后把能找到的开关全部打开。笔者也考虑过 BBRv3 和 x-ui 的 QUIC Params，但检查以后没有这么做。
+测速不理想时，很容易继续搜索“优化参数”，然后把能找到的开关全部打开。笔者也考虑过 BBRv3 和 x-ui 中的 QUIC Params，但是检查以后没有这么做。
 
-VPS 本来已经使用 `bbr + fq`，`cloudflared` 也有 4 条连接到东京 NRT 的 QUIC Tunnel，CPU 和内存都很空闲。更重要的是，慢的这一段是客户端到 Cloudflare 的 QUIC 连接，继续调整 VPS 的 TCP 拥塞控制并不能直接解决它。Xray 入站 QUIC 也不在当前连接路径中，所以仍然关闭。
+VPS 本来已经使用 `bbr + fq`，CPU 和内存也很空闲。检查 `cloudflared` 日志时，还能看到东京 VPS 发出的 4 条 Tunnel 连接都落在 NRT，也就是 Cloudflare 的东京节点。不过，这里很容易产生一个误会：它只能说明 **VPS 这一侧的 cloudflared 连接到了东京**，不能证明客户端也从东京进入 Cloudflare。
+
+POP 可以简单理解为 Cloudflare 分布在各地的边缘机房。把路径拆开以后会更容易理解：
+
+```text
+客户端
+  → 客户端所在网络选择的 Cloudflare 入口 POP
+  → Cloudflare 内部网络
+  → cloudflared 连接的 Tunnel POP
+  → VPS
+```
+
+Cloudflare 在很多地区使用同一组 IP，再根据网络情况把连接送到不同的机房，这就是 Anycast。客户端会进入哪个机房，取决于所在地区、运营商、IPv4/IPv6 和当时的网络路由；VPS 连接哪个机房，则由 VPS 到 Cloudflare 的网络决定。两者可能相同，也可能完全不同。
+
+例如，东京 VPS 的 `cloudflared` 当前连接到了 NRT，而另一台洛杉矶 VPS 的 Tunnel 连接实测会分布在 LAX 和 PHX。普通用户没有一个开关，可以让所有客户端都固定进入 NRT。中国不同运营商，甚至同一网络在不同时段，也可能进入 HKG、LAX、SJC 等其他机房。
+
+如果要确认客户端进入了哪里，需要在对应客户端的网络下查看 `CF-Ray` 后缀，或者访问 `/cdn-cgi/trace`；如果要确认 VPS 一侧连接了哪里，则需要查看 `cloudflared` 日志。单独使用 ping、traceroute 或 IP 地址归属库，都不能证明实际连接的是哪个 Cloudflare 机房。
+
+回到速度问题上，较慢的是客户端到 Cloudflare 的 QUIC 连接，继续调整 VPS 的 TCP 拥塞控制并不能直接解决它。Xray 入站的 QUIC 也不在当前连接路径中，所以仍然保持关闭。
 
 后面如果继续优化，笔者认为下面这些更值得逐项测试：
 
-- 保持 Mihomo 稳定版更新，并在升级后重新检查脚本日志和最终配置。
-- A/B 测试把 XMUX `max-concurrency` 从 `16-32` 降到 `4-8`。这个值控制复用连接上的并发量，并不是越高越快。
-- 只有上传慢时才测试 `sc-min-posts-interval-ms`；它影响 packet-up 的上传发包节奏，不是下载加速开关。
-- 分别测试 IPv4 与 IPv6 的 Cloudflare 路由，记录实际 POP、RTT 和丢包。
-- 改善运营商或 Anycast POP，往往比继续调 VPS 内核更直接。
-- 大文件使用多连接下载，可以更接近线路总上限。
-- 如果套餐确实只有 100 Mbps，想突破只能升级端口或更换 VPS。
+- 使用 Mihomo 的近期稳定版，并在升级后重新检查脚本日志和最终配置。
+- 对比测试 XMUX 的 `max-concurrency`。可以先从 `16-32` 降到 `4-8`，因为并发量并不是越高越快。
+- 只有上传速度较慢时，才测试 `sc-min-posts-interval-ms`。它控制 packet-up 的上传节奏，对下载速度没有直接帮助。
+- 分别测试 IPv4 和 IPv6，记录实际连接的 Cloudflare 机房、延迟和丢包。
+- 换一个网络或运营商进行测试，有时比继续调整 VPS 内核更直接。
+- 下载大文件时使用多个连接，可以更接近线路的总上限。
+- 如果套餐只有 100 Mbps 端口，想要继续提高上限，只能升级套餐或更换 VPS。
 
-这里的关键是一次只改一项。QUIC Params、BBRv3 或者一些很激进的发包参数，看起来都像是“性能开关”，但如果一起改，即使速度偶然提高，也不知道究竟是哪一项起了作用，更不知道它会不会带来新的不稳定。
+这里最重要的是一次只修改一项。QUIC Params、BBRv3 和一些激进的发包参数，看上去都像是“性能开关”，但是如果同时修改，即使速度偶然提高，也无法确认是哪一项起了作用，更不知道是否会带来新的不稳定。
 
 ### 安全边界与可能的 GFW 故障点
 
-这套方案解决了笔者最直接的问题：客户端不再连接单独的 VPS IP，真实 SNI 也不会直接出现在 TLS ClientHello 里。但它并不是“开启以后就不会再出问题”。
+这套方案解决了笔者最直接的问题：客户端不再连接 VPS 的公网 IP，真实 SNI 也不会直接出现在 TLS 连接的开头。但是，它并不是“开启以后就不会再出问题”。
 
-Cloudflare 仍然能看到 XHTTP 外层的 hostname、Path 和 HTTP 请求形式，只是内部的 VLESS 数据又由 VLESS Encryption 保护。换句话说，它减少了暴露给沿途网络的信息，却没有让 Cloudflare 这一层完全看不见请求。
+Cloudflare 仍然能看到 XHTTP 外层的域名、Path 和 HTTP 请求形式，只是里面的 VLESS 数据又受到 VLESS Encryption 保护。换句话说，它减少了暴露给沿途网络的信息，却不能让 Cloudflare 完全看不到请求。
 
-为了不把不同问题混在一起，笔者把它们整理成下面这张表。有些问题可以靠自己更换配置解决，有些则发生在客户端到 Cloudflare 的网络上，继续修改 VPS 并没有用。
+为了不把不同问题混在一起，笔者把可能遇到的情况整理成了下面这张表。有些问题可以通过修改自己的配置解决，有些则发生在客户端到 Cloudflare 的网络上，继续修改 VPS 并没有用。
 
 | 风险 | 谁能处理 | 实际应对 |
 | --- | --- | --- |
 | 订阅、Path、UUID 泄露 | 使用者可控制 | 独立凭据、可信渠道、泄露后轮换，不公开截图和日志 |
-| UDP/443/QUIC 干扰 | 运营商或网络策略主导 | 换网络或承载协议；本地调 Xray 参数无法解决系统性阻断 |
+| UDP/443/QUIC 干扰 | 运营商或网络策略主导 | 换网络或改用其他传输方式；本地调整 Xray 参数无法解决系统性阻断 |
 | DoH/TYPE65 干扰 | 解析器与网络共同决定 | 换可达解析器或网络；系统性封锁不能只靠 VPS 解决 |
-| Cloudflare Anycast 路由差 | Cloudflare/运营商主导 | 比较 IPv4/IPv6、网络和 POP，保留实测记录 |
-| `cloudflare-ech.com` + ECH 被整体处理 | Cloudflare、客户端实现和网络策略共同决定 | 等待实现或公共名变化，或改用其他承载；调 Path、BBR 无效 |
+| Cloudflare 分配的线路较差 | Cloudflare/运营商主导 | 比较 IPv4/IPv6、不同网络和实际连接的机房，保留实测记录 |
+| ECH 或公共名称 `cloudflare-ech.com` 受到干扰 | Cloudflare、客户端实现和网络策略共同决定 | 等待实现或公共名称变化，或改用其他传输方式；调整 Path、BBR 无效 |
 | VPS/Xray/cloudflared 故障 | 使用者可控制 | 监控服务、备份配置、检查监听与日志 |
 
-为什么表里还要单独写 UDP/443 和 DoH？因为公开研究已经表明，GFW 可以读取 QUIC Initial 中仍然可见的 SNI；另外，ECH 又依赖加密 DNS 取得配置，如果 DoH 或 TYPE65 查询本身受到干扰，ECH 也可能无法正常工作。
+这里需要区分 UDP/443、ECH 和 DoH。没有 ECH 时，QUIC 连接开头的 SNI 仍然可以被读取，公开研究也已经观察到 GFW 会利用这项信息。ECH 可以把 SNI 加密，但是它又需要通过加密 DNS 取得配置；如果 DoH 或 TYPE65 查询本身受到干扰，ECH 也可能无法正常工作。
 
-所以笔者更愿意把这套方案理解为：它提高了针对单一 VPS IP 和真实 SNI 进行处理的难度，但外部仍能看到 Cloudflare IP、公共外层名、QUIC 连接和流量大小。它比原来的单 IP 直连多了几层保护，却不代表不可识别，更不代表以后永远不会失效。
+所以，笔者更愿意把这套方案理解为：它提高了针对单一 VPS IP 和真实 SNI 进行处理的难度，但是外部仍然能看到 Cloudflare IP、ECH 的公共名称、QUIC 连接和流量大小。它比原来的单 IP 直连多了几层保护，却不代表无法识别，更不代表以后永远不会失效。
 
 ### 故障排查
 
-这套连接经过的环节比较多，出错时很容易在 VPS 和客户端之间来回乱改。笔者现在会从客户端开始，按照“客户端配置 → DNS/ECH → Cloudflare → Tunnel → 本机端口 → Xray”的顺序检查，并且每次只修改一个地方。
+这套连接经过的环节比较多，出错时很容易在 VPS 和客户端之间来回修改。笔者现在会从客户端开始，按照“客户端配置 -> DNS/ECH -> Cloudflare -> Tunnel -> 本机端口 -> Xray”的顺序检查，并且每次只修改一个地方。
 
 | 症状 | 优先检查 |
 | --- | --- |
 | 脚本显示 `skipped` | 节点的 `type`、`network`、`server`、`tls` 没有同时匹配 |
 | 配置解析报错 | Mihomo 版本过旧，或当前内核不支持相应字段 |
-| ECH/TYPE65 错误 | DoH 是否可达、HTTPS 记录是否含 ECHConfig、配置是否过期 |
+| ECH/TYPE65 错误 | DoH 是否可用、HTTPS 记录中是否带有 ECH 配置 |
 | H3 握手超时但 Tunnel 正常 | 客户端到 Cloudflare 的 UDP/443 和运营商路径 |
-| Cloudflare 404 | hostname、Path、ingress 顺序及 Host/SNI 是否一致；裸请求 404 可为正常 |
+| Cloudflare 404 | 域名、Path、规则顺序及 Host/SNI 是否一致；直接用浏览器访问时，404 也可能是正常的 |
 | Cloudflare 502 | `127.0.0.1:44433` 是否监听，`service` 的 HTTP/HTTPS 与端口是否写对 |
-| 单流慢、并发快 | 长 RTT、单流拥塞、丢包、Anycast 路径和套餐上限 |
-| `stream canceled by remote with error code 0`，但请求成功 | 可能只是 packet-up 请求被关闭或取消时的生命周期日志；结合失败率、客户端错误和 Tunnel 重连判断，不能只凭这一行认定故障 |
+| 单连接慢、同时下载快 | 延迟、丢包、Cloudflare 路径和 VPS 套餐上限 |
+| 出现 `stream canceled by remote with error code 0`，但请求成功 | 可能只是 packet-up 请求正常结束时留下的日志，需要结合实际失败率、客户端错误和 Tunnel 是否重连判断 |
 
-其中 404 和 502 最容易混淆。404 通常表示请求已经到达某条规则，只是 hostname、Path 或请求形式没有匹配；502 更像是 Cloudflare 已经找到 Tunnel，却无法连接后面的服务。例如 Xray 没有监听 `127.0.0.1:44433`，或者本来是 HTTP 回源，却误写成 HTTPS。遇到 502 时先检查本机端口和回源协议，比反复更换 UUID 更有效。
+其中，404 和 502 最容易混淆。404 通常表示请求已经到达 Tunnel，只是域名、Path 或请求形式没有匹配；502 则表示 Cloudflare 已经找到了 Tunnel，却无法连接后面的服务。例如，Xray 没有监听 `127.0.0.1:44433`，或者本来应该使用 HTTP，却误写成了 HTTPS。遇到 502 时，先检查本机端口和 Tunnel 后面的协议，比反复更换 UUID 更有效。
 
-## 结语
+## 使用 Sub-Store 处理订阅
 
-至此，从 VPS 选购、安全加固、代理入站到订阅配置，基本流程就算走完了。更意外的是，公网 IP 后来无法连接以后，这台 VPS 也没有直接报废。通过 XHTTP 和 Cloudflare Tunnel 换一个入口，它仍然可以继续使用。
+前面的 Global Extend Script 虽然解决了 H3 和 ECH 的问题，但是它只存在于 Clash Verge Rev 中。换到手机上的 Clash Meta 后，3x-ui 原始订阅仍然只有面板生成的配置，脚本补上的 H3、ECH 和连接复用设置也就消失了。
 
-这次折腾最大的收获，倒不只是多配置了一条线路，而是终于弄明白了几件之前一直混在一起的事情：订阅 Tunnel 和代理 Tunnel 不是同一个用途；客户端的 H3 不会一路跑到 Xray；BBR 也不是看到速度慢就一定有效的开关。
+当然，也可以把处理好的 YAML 文件直接导入手机，但是这样又失去了订阅的意义：3x-ui 中新增的节点、流量、到期时间和规则无法自动更新。笔者最后加入了 Sub-Store，把原来运行在客户端中的脚本搬到了服务器端。
 
-实测中，H3 确实把单连接速度从不足 1 MB/s 提高到了约 5 MB/s，四路同时下载也接近 VPS 的直连上限。但换一个网络以后是否仍有同样效果，笔者也不敢保证。UDP/443、Cloudflare 路由和加密 DNS 仍然可能出问题，所以这篇文章还是和前面一样，只记录笔者在这个时间点真正配置、测试过的结果。以后再遇到新的问题，再继续补充吧。
+### 订阅如何更新
+
+Sub-Store 并没有取代 3x-ui。3x-ui 仍然负责客户端、入站、流量、到期时间和原始订阅；Sub-Store 只是在原始订阅生成以后，再补上面板无法输出的字段。
+
+笔者把这套更新过程拆成了两部分：
+
+```text
+3x-ui 原始订阅（仅监听 127.0.0.1）
+  → 每 60 秒同步一次
+  → Sub-Store 读取并处理
+  → 为每个有效 subId 保存一份最终配置
+
+客户端
+  → 原来的订阅域名、路径和 subId
+  → Cloudflare Tunnel
+  → 只读订阅网关
+  → Sub-Store 中已经处理好的配置
+```
+
+对客户端来说，订阅链接没有变化，也不需要重新导入。改变的只是 Cloudflare Tunnel 后面的目标：以前直接连接 3x-ui 的原始订阅端口，现在先经过只读网关，再从 Sub-Store 取得最终配置。
+
+这里的“每 60 秒同步”也不是说配置会主动推送到客户端。它只表示 3x-ui 的改动通常等待约一分钟就会进入 Sub-Store；客户端仍然要按照自己的更新间隔，或者手动刷新订阅，才能取得新配置。
+
+前文写在 Clash Verge Global Extend Script 中的主要内容，现在由 Sub-Store 的 Script Operator 完成。以 XHTTP 节点为例，最终配置会直接包含：
+
+```yaml
+alpn:
+  - h3
+ech-opts:
+  enable: true
+  query-server-name: <XHTTP_HOST>
+xhttp-opts:
+  mode: packet-up
+  reuse-settings:
+    max-concurrency: "16-32"
+    h-max-reusable-secs: "1800-3000"
+    h-keep-alive-period: 0
+```
+
+DoH 和目标域名的 DNS 规则也在同一次转换中加入。这样，无论使用桌面端还是手机端，只要客户端采用较新的 Mihomo 内核，从订阅中拿到的就是处理完成的配置，不再依赖 Clash Verge 的全局脚本。
+
+转换脚本一定要准确匹配节点的协议、域名和 TLS 设置，不能给所有节点统一添加 H3。例如，标准 WebSocket 使用 HTTP/1.1，如果把它也强制改成 H3，节点反而会无法连接。
+
+Sub-Store 的管理接口不应该直接暴露到公网。笔者实际使用的 3x-ui 原始订阅、Sub-Store 后端和只读网关都只监听 `127.0.0.1`；Cloudflare Tunnel 只能到达只读网关，不能访问 Sub-Store 的管理 API。
+
+只读网关还会检查 subId 是否属于当前启用的客户端，拒绝其他路径和请求方法，不缓存订阅，也不会把完整订阅路径写进日志。这样即使增加了 Sub-Store，也不会顺手把新的管理入口暴露出去。
+
+这套方案的代价是服务器上多了几个需要维护的服务。如果 Sub-Store 暂时停止，客户端刷新订阅时会收到 502；不过，已经加载到客户端中的旧配置仍然可以继续使用。排查时可以按照“3x-ui 原始订阅 -> 同步任务 -> Sub-Store -> 只读网关 -> Cloudflare Tunnel”的顺序逐项检查。
+
+### 各部分分别负责什么
+
+| 部分 | 负责的内容 |
+| --- | --- |
+| 3x-ui | 客户端、UUID、subId、入站、流量、总额、到期时间、原始订阅和 Rules Provider |
+| Sub-Store | 读取原始订阅、运行转换脚本、保存并输出最终的 Mihomo 配置 |
+| 只读订阅网关 | 检查路径和 subId，只允许仍然启用的客户端读取自己的配置 |
+| Cloudflare Tunnel | 继续使用原来的域名和路径，把公开订阅请求送到只读网关 |
+
+这样一来，笔者仍然可以在 3x-ui 中管理客户端和查看用量；Sub-Store 输出时，也会保留订阅标题、更新间隔和流量信息。它只是多了一道“加工”步骤，并没有变成新的用户管理面板。

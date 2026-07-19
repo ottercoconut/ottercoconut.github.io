@@ -188,6 +188,195 @@ confirmed so, far, to know, which speakers, have been
 
 ---
 
+## Write an Email
+
+### Giving Suggestions
+
+例题：
+
+**Situation**:
+Your friend Emma has recently moved to a new city and is feeling a bit overwhelmed. She has reached out to you for advice on how to adjust to her new environment and make new friends. You have lived in several cities before, and you have experience with finding ways to settle into new places.
+
+**Write an email to Emma. In your email**:
+1. Describe how you adjusted to a new city.
+2. Give Emma suggestions on how she can make new friends.
+3. Offer different ways to help her if she needs more advice.
+
+#### Elements
+
+**First : To whom? Why? What are the points?**
+
+1. **Describe how you adjusted to a new city.**
+   - your own experiences
+   - First person; specific details(actions and results); with some feelings
+
+2. **Give Emma suggestions on how she can make new friends.**
+   - 2-3 suggestions
+   - Operable actions(e.g. taking part in activities, using apps, start a conversation, etc.)
+
+3. **Offer different ways to help her if she needs more advice.**
+   - further help and in which ways you can provide
+   - Show your concern (e.g. video call, introduce friends, etc.)
+
+#### Structure
+
+- Greet the reader
+- State experience
+- Offer further help
+- Close the message
+
+For example :
+
+```text
+Hi Emma,
+I'm sorry to hear ...
+[...]
+Feel free to reach out anytime. I'm confident you'll settle in beautifully.
+Take care,
+[Name]
+```
+
+#### Prompt
+
+**Opening**
+
+Hi Emma,
+
+I'm sorry to hear you've been feeling a bit overwhelmed — that's completely normal when you move somewhere new.
+
+**My Experience**
+
+When I relocated to Seattle a few years ago, I felt the same way. What helped me most was exploring the city gradually—starting with nearby cafes, parks, and local events—which made it feel more familiar and less intimidating.
+
+**Suggestions for Making Friends**
+
+To make new friends, I'd suggest joining activities you enjoy. Look for local clubs, fitness classes, volunteer groups, or community workshops. These are great places to meet people who share your interests. Also, don't hesitate to start conversations with neighbors or coworkers; sometimes a simple hello can lead to a coffee invite.
+
+**How I Can Help**
+
+If you'd like more ideas or just want someone to talk to, I'm here. We can chat over the phone, I can recommend helpful apps for local events, or even connect you with a friendly group I know in your area.
+
+**Close the message**
+
+Feel free to reach out anytime. I'm confident you'll settle in beautifully.
+Take care,
+[Name]
+
+#### Common Sentence Patterns
+
+**开头暖场**
+- I'm sorry to hear you've been feeling...
+- I completely understand how ... can be. — I've been there.
+- Thanks for reaching out — I'm happy to ...
+
+**描述经历**
+- When I first moved to ..., I felt ...
+- The thing that/What helped me most was ...
+- I found it useful to ...
+
+**给出建议**
+- To ..., I'd suggest doing ...
+- It might help to...
+- Don't hesitate to ...
+
+**提供帮助**
+- If you need/ If you'd like more advice, just...
+- You can always...
+- I'm happy to...
+
+### Thank-you note
+
+例题：
+
+**Situation**:
+
+You recently took a tour of the city's Grand Kabwe Theater with some friends. You observed the following.
+
+- Pictures on display showing the theater's construction
+- Actors rehearsing for the opening of a new play
+
+**Write an email to the theater. In your email**:
+
+1. Thank the tour guide for the tour.
+2. Describe something you remember seeing at the theater.
+3. Ask whether your friend's mobile phone has been found.
+
+#### Elements
+
+**First: → Who are you writing to? → What is the purpose of each bullet point?**
+
+1. **Thank the tour guide for the tour.**
+   - *First person; express genuine appreciation; mention a specific detail*
+   - Reference the guide by role (e.g. 'your knowledgeable guide') → Warm and natural
+
+2. **Describe something you remember seeing at the theater.**
+   - *Specific detail; sensory or emotional description*
+   - 2–3 descriptive sentences → Include your reaction or feeling
+
+3. **Ask whether your friend's mobile phone has been found.**
+   - *Polite inquiry; provide context; suggest next steps*
+   - Describe the phone briefly if possible → Offer contact info for reply
+
+#### Prompt
+
+**Opening + Thanks**
+
+Dear Manager,
+
+I am writing on behalf of myself and a group of friends who visited the Grand Kabwe Theater yesterday. We had a wonderful time, and I would like to express our sincere gratitude to our tour guide, who was incredibly knowledgeable and welcoming throughout the entire visit.
+
+**Describe what you remember seeing**
+
+One highlight of the tour was the gallery of photographs documenting the theater's construction. Seeing the progression from an empty space to this magnificent building was truly inspiring. We were also treated to a glimpse of actors rehearsing for an upcoming production — the energy in the rehearsal room was electric.
+
+**Ask about the lost mobile phone**
+
+I am also writing to inquire about a mobile phone that one of our group members may have left behind during the tour. It is a black smartphone with a cracked screen protector. I was wondering if it has been handed in to your lost and found office. If so, please do not hesitate to contact me at the email address above.
+
+**Close the message**
+
+Thank you again for a truly memorable experience. We will certainly recommend the Grand Kabwe Theater to our friends and family.
+Warm regards,
+[Name]
+
+#### Common Sentence Patterns
+
+1. Thank the tour guide for the tour.
+
+- express our sincere gratitude for...
+- truly appreciated the time and effort
+- incredibly welcoming and informative
+- on behalf of my friends and myself
+
+I am writing __________________________
+
+- I am writing to express our ________ for the wonderful tour we had ________.
+
+2. Describe something you saw
+
+- one thing that particularly stood out to me was...
+- seeing how... evolved from... to...
+- was truly inspiring / impressive / fascinating
+- a gallery of photographs documenting...
+- the energy in the room was electric
+
+One thing that __________________________
+
+- One thing that particularly ________ was the ________ that displayed ________.
+
+3. Ask about the lost phone
+
+- inquire about...
+- may have left... behind
+- I was wondering if... has been handed in ...
+- please do not hesitate to contact me if...
+
+I am also writing to __________________________
+
+- I was wondering if/whether ________. If so, please do not hesitate to contact me at the email address above.
+
+---
+
 ## Academic Discussion
 
 ### Intro
@@ -220,8 +409,6 @@ confirmed so, far, to know, which speakers, have been
 ---
 
 ### Prompt
-
-- 例文：
 
 From my perspective, social media companies should regulate their platforms themselves rather than governments since it is the most effective way to build up tailored regulation systems.
 
@@ -402,6 +589,7 @@ I believe that … / I firmly hold the idea that … / In my opinion, … / As f
 [示例范文]： 
 
 **评分标准**
+
 **Score 5**
 A fully successful response
 The response is a relevant and very clearly expressed contribution to the online discussion, and it demonstrates consistent facility in the use of language.
