@@ -1051,7 +1051,7 @@ Some people prefer spending time alone because they need some qu_ _ _ ti_ _ in t
 > - 生词：oven and stove
 
 6. If you need utensils or pans, check the cabinets and drawers.
-> - 生词：utensils, cabinets, drawers. cabinets 指的是橱柜 / 储物柜
+> - 生词：utensils, cabinets, drawers. cabinets 指橱柜 / 储物柜
 
 7. Please keep the kitchen clean, and dispose of waste properly after use.
 > - 连读：dispose of waste properly
@@ -1101,7 +1101,7 @@ Some people prefer spending time alone because they need some qu_ _ _ ti_ _ in t
 > - 可答：(Even though the sculpture area's usually quiet), there might be a school group visiting this afternoon.
 
 7. When you're ready to leave, remember that parking validation requires your ticket from the entrance gate.
-> - 生词：validation. parking validation 指停车验证 / 停车减免
+> - 生词：validation, parking validation 指停车验证 / 停车减免
 > - 可答：(When you're ready to leave), remember that parking validation requires your ticket (from the entrance gate）.
 
 题目：You are learning to guide visitors at the **sports arena**. Listen to the supervisor and repeat what she says. Repeat only once.
@@ -1137,7 +1137,7 @@ Some people prefer spending time alone because they need some qu_ _ _ ti_ _ in t
 > - 生词：deflate （使）放气
 
 3. Carefully locate the puncture hole and mark it with a pen.
-> - 生词：puncture hole （尤指轮胎上被尖物刺出的）小孔
+> - 生词：puncture hole 指（尤指轮胎上被尖物刺出的）小孔
 
 4. Select a patch from the repair kit and apply it firmly.
 > - 连读：apply it
@@ -1147,8 +1147,51 @@ Some people prefer spending time alone because they need some qu_ _ _ ti_ _ in t
 > - 生词：inflate （使）充气
 
 6. Check for additional leaks by submerging the tube in a bucket of water.
-> - 生词：submerge （使）潜入水中，（使）没入水中；浸没
+> - 生词：submerge （使）潜入水中 /（使）没入水中 / 浸没
 > - 可答：Check for additional leaks (by submerging the tube in a bucket of water).
 
 7. If there are no new problems, reattach the wheel tightly back on the bicycle.
 > - 可答：(If there are no new problems,)reattach the wheel (tightly) back on the bicycle.
+
+(7.29) Travel Agency - Trip Planning: You are working at a travel agency as part of an internship. Your manager is teaching you how to assist customers with booking vacation packages. Listen to the manager and repeat what the manager says. Repeat only once.
+
+1. Start with the customer's travel dates.
+
+2. Suggest flights that match their traveling times.
+
+3. Propose lodgings that fit their budget and are close to attractions.
+> - 生词：lodgings 寄宿的地方 / 借宿的地方 close to attractions 指靠近景点
+
+4. Offer travel insurance options to give clients peace of mind.
+> - 生词：insurance 保险
+> - 连读：peace of mind
+
+5. Recommend guided tours that highlight the local culture.
+
+6. Before booking the reservation, go over the details with the client.
+> - 可答：(Before booking the reservation,) go over the details with the client.
+
+7. When customers are ready to pay, process the payment to confirm their booking.
+> - 可答：(When customers are ready to pay,) process the payment to confirm their booking.
+
+(7.29) Online Learning Platform: You are being trained to help students use the university’s online learning platform. Listen to your trainer and repeat what she says. Repeat only once.
+
+1. Log into the dashboard with your credentials.
+
+2. Check the Assignments tab for homework due dates.
+
+3. Access your course materials to read and download them.
+> - 连读：your course materials
+
+4. Participate in discussion boards to engage with peers.
+> - 生词：engage with peers 指与同龄人（或同学、同行）互动/交流
+
+5. Track your progress by viewing your grades regularly online.
+> - 连读：by viewing your grades
+
+6. Set up your daily notifications to stay updated on any new posts.
+> - 语速过快
+> - 可答：Set up your daily notifications (to stay updated on any new posts.)
+
+7. Please use the help section we provided if you feel the need to resolve any issues.
+> - 可答：(Please) use the help section (we provided if you feel the need to resolve any issues.)

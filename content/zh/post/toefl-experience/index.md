@@ -55,7 +55,7 @@ toc = true
 
 根据做模拟题的情况来看，"Complete the Words" 部分是最难的，反而学术阅读比之前简单一些。
 
-## TOEFL (before 2026 Jan.)
+## TOEFL Test (before 2026 Jan.)
 
 ### Reading
 
@@ -1747,3 +1747,126 @@ To be more specific, space research often acts as an incubator for civilian inno
 While Kelly argues that the exorbitant costs make space funding controversial, I believe this is a short-sighted view. Although the initial capital outlay is massive, the subsequent **economic dividends**—from job creation in high-tech sectors to the birth of entirely new industries—far outweigh the costs, making it a vital investment for any visionary government.
 
 ---
+
+## TOEFL Test (after 2026 Jan.)
+
+### Complete the Words
+
+#### Comparative Advantage (7.29)
+
+In analyzing global trade dynamics, the principle of comparative advantage plays a foundational role. It suggests that nations should specialize in producing goods they can create most efficiently, thereby enhancing ove_ _ _ _ economic produc_ _ _ _ _ _ and fost_ _ _ _ _ international interde _ _ _ _ _ _ _ _ . However, exce_ _ _ _ _ reliance o_ this mo_ _ _ can exp_ _ _ economies t_ significant ri_ _ _. Countries that concentrate on a limited range of exports may become vulnerable to market volatility, such as shifts in global demand or price fluctuations. While comparative advantage can stimulate growth, it must be strategically managed to ensure long-term economic sustainability.
+
+> 1. overall 2. **productivity** 3. fostering 4. **interdependence** 5. **excessive** 6. on 7. model 8. expose 9. to 10. risks
+> - productivity 生产率
+> - interdependence 互相依赖，互相依存
+> - excessive 过分的；过度的；过多的
+> - expose ... to ...
+
+#### Realism in Theater (7.29)
+
+Realism in theater is a movement that emerged in the 19th century, aiming to portray everyday life with authenticity and truthfulness. It rejects exaggerated sentime_ _ _ _ _ _ _ and theat_ _ _ _ _ conventions, ins_ _ _ _ focusing o_ believable chara_ _ _ _ _ , natural conver_ _ _ _ _ _ , and sett_ _ _ _ that ref_ _ _ _ real soc_ _ _ environments. Real_ _ _ _ plays often explore complex moral and social issues, emphasizing psychological depth and the influence of environment and circumstance on human behavior. Realism continues to influence contemporary theatre by encouraging honest, nuanced storytelling.
+
+> 1. **sentimentality** 2. **theatrical** 3. instead 4. on 5. characters 6. conversation 7. **settings** 8. **reflect** 9. social 10. **Realists**
+> - sentimentality n. 感伤，多愁善感 sentimental adj. 多愁善感的；感情用事的 sentimentalism n. 感伤主义
+> - theatrical adj. 剧场的；演剧的
+> - settings 设置 符合题目戏剧的主题
+> - realist n. 现实主义者 realism n. 现实，现实主义
+
+#### Conversion Ecology (7.29)
+
+Conservation ecology focuses on preserving biodiversity and protecting ecosystems from degradation. This disci_ _ _ _ _ involves stud_ _ _ _ the intera_ _ _ _ _ _ between spe_ _ _ _ and th_ _ _ environments t_ develop strat_ _ _ _ _ for maint_ _ _ _ _ _ ecological bal_ _ _ _ . Efforts inc_ _ _ _ habitat restoration, sustainable resource management, and the establishment of protected areas. Conservation ecologists work to mitigate the impacts of human activities such as deforestation, pollution, and climate change. Public awareness campaigns and policy advocacy are crucial components of conservation initiatives. By safeguarding natural habitats, conservation ecology aims to ensure the survival of diverse species and the health of the planet.
+
+> 1. **discipline** 2. studying 3. interactions 4. species 5. **their** 6. to 7. strateigies 8. maintaining 9. balance 10. **include**
+> - discipline n. 训导；训练；纪律；约束
+
+#### Honeybee Social Structure (7.29)
+
+Honeybee social structure is a fascinating example of cooperation and division of labor in the animal kingdom. The main role of the queen bee is to lay thou_ _ _ _ _ of eg_ _ to ke_ _ the col_ _ _ growing. Wor_ _ _ bees a_ _ the bu_ _ multitaskers; th_ _ collect nec_ _ _ and pol_ _ _, feed baby bees, clean the hive, and stand guard against intruders. The only job of the male drones is to mate with a queen from another hive. Each bee plays a unique role, and this organized system of cooperation helps the colony survive and thrive.
+> 1. thousands 2. eggs 3. keep 4. **colony** 5. Worker 6. **are** 7. busy 8. they 9. **nectar** 10. pollen
+> - colony n. 殖民地 colonize  v.（使）殖民地化
+> - nectar n. 花蜜
+
+### Academic Passage
+
+#### Linguistic Structural Diversity
+
+Linguistic typology investigates structural features across languages, revealing both universal patterns and language-specific variation. A central area of study is word order—the arrangement of subjects, verbs, and objects. English follows a subject-verb-object (SVO) pattern, while Japanese uses subject-object-verb (SOV). Most languages conform to a limited set of dominant word orders, which may reflect cognitive efficiency: Placing the subject first helps listeners quickly identify the sentence's main actor, aiding comprehension.
+
+Beyond syntax, languages differ in morphological complexity—the degree to which inflection (such as noun or verb endings) marks grammatical relationships. Turkish uses extensive inflection to express subtle distinctions, whereas Mandarin Chinese relies more on word order and context. These contrasts suggest that languages balance morphology and syntax based on communicative needs. Highly inflected languages can afford flexible word order because grammatical roles are marked morphologically. In contrast, languages with minimal inflection often depend on fixed word order to maintain clarity.
+
+[A] This trade-off reflects deeper functional **pressures**. [B] Languages evolve not randomly but in response to cognitive constraints and social factors, including contact with other languages and cultural shifts. [C] Studying this evolution helps linguists understand not only how languages differ but why certain grammatical strategies emerge and persist across communities. [D]
+
+Q1. Which of the following is NOT mentioned in the passage as an aspect of the study of linguistic typology?
+A. It has revealed both diversity and universality among structural linguistic features.
+B. It includes the study of word order as a means of aiding comprehension.
+**C. It identifies three basic structural patterns across all languages.**
+D. It examines differences in morphological complexity among languages.
+> 文章第一段提到了主谓宾（SVO）和主宾谓（SOV）两种语序，并且说“Most languages conform to a limited set of dominant word orders”（大多数语言遵循有限的一组主导语序），但并没有指出所有语言中总共只有“三个”基本结构模式。
+> 错因：把subject, object, verb当作了"three basic structural patterns"
+
+Q2. Why does the author note that placing the subject first in a sentence aids comprehension?
+**A. To provide an example of a structural feature that follows a universal pattern**
+B. To suggest that a larger set of available word orders increases cognitive efficiency
+C. To help explain why there is only a small set of dominant word orders across languages
+D. To suggest that languages that follow a different pattern are harder to learn
+
+Q3. What is suggested about the morphological complexity of Turkish?
+**A. It is greater than the morphological complexity of Mandarin Chinese.**
+B. It is balanced by a relatively simple inflection system.
+C. It developed independently of other elements of Turkish.
+D. It requires Turkish to adhere to a relatively rigid word order.
+
+Q4. The word "pressures" in the passage is closest in meaning to
+A. difficulties
+B. conflicts
+C. features
+**D. influences**
+
+Q5. Such changes can alter the communicative priorities of a speech community, affecting which features are emphasized or simplified over time.
+Look at the four positions [A], [B], **[C]**, and [D] in paragraph 3. Choose where the sentence best fits.
+
+#### The Ascent of the Italian Lute Song
+
+Some historians explain the mid-sixteenth-century surge of Italian lute songs as the product of technological innovation combined with shifting social tastes. Around 1500, Ottavio dei Petrucci developed a groundbreaking movable-type printing technique for music, making it easier and cheaper to produce books of lute music. Suddenly, amateur musicians from Naples to Venice could acquire fashionable arrangements of madrigals, villanellas, and solo ricercars. This ease of access dovetailed with an expanding culture of private performance in aristocratic homes. Other historians point to a different catalyst: courtly patronage. Alfonso d'Este, the duke of Ferrara, played a decisive role by commissioning virtuosos like Francesco da Milano and Antonio Valente, whose published collections set a high artistic benchmark.
+
+Evidence for both theories emerges in extant manuscripts: Some contain personalized annotations indicating home practice, while **lavish** presentation copies bear **heraldic emblems** of noble households. Furthermore, stylistic borrowings from the Spanish vihuela and French lute idioms suggest a pan-European dialogue that reinforced Italian composers' ambitions. While the printing press democratized repertoire, it was the symbiosis of domestic enthusiasm and aristocratic sponsorship—each reinforcing the other—that, arguably, propelled the Italian lute song to its enduring prominence.
+
+Q1. Which of the following best expresses the main idea of the passage?
+A. Innovations in printing have emerged as the most likely cause of a surge in the composition of sixteenth-century Italian lute songs, replacing older, now disproven theories.
+**B. The increased availability of printed lute music, together with courtly patronage, fostered a flourishing culture of lute music in sixteenth-century Italy.**
+C. Italian lute songs became more sophisticated in the sixteenth century as a result of Italian musicians' incorporation of foreign influences.
+D. As professional sixteenth-century Italian musicians began to offer more private performances in aristocratic homes, composers altered the kind of music written for the lute.
+
+Q2. The passage suggests which of the following about amateur musicians in sixteenth-century Italy?
+A. Their repertoire prior to the sixteenth-century did not include compositions for the lute.
+B. Their musical tastes influenced the types of compositions commissioned for the lute by patrons like Alfonso d'Este.
+C. They performed in private homes alongside professional musicians invited by aristocratic patrons.
+**D. The extent to which they performed lute music in private homes was affected by an innovation in the printing industry.**
+> amateur adj. 业余爱好的，非职业的 the extent to which... 指“……的程度（到什么地步）”
+> 第一段总的逻辑是：乐谱变得便宜、容易买到 -> 业余爱好者（amateur musicians）得以大量获取这些乐谱 -> 当时正好流行在私宅（private homes）进行私人表演 -> 所以这些业余爱好者得以在私宅中演奏这些鲁特琴音乐
+
+Q3. The word "lavish" in the passage is closest in meaning to
+A. traditional
+B. practical
+**C. fancy**
+D. common
+> 选 fancy 奢华的、考究的，与前文"personalized annotations indicating home practice"相对应
+> 错因：生词过多
+> - heraldic adj. 纹章的，纹章学的 
+> - emblem n. 象征；标志；符号；徽章 
+> - noble adj.（尤指出身）贵族的，显贵的
+
+Q4. The author mentions "heraldic emblems" primarily to
+**A. cite evidence of the influence of patronage on Italian lute music**
+B. provide evidence that printed lute music grew more complex over time
+C. demonstrate that music written for the lute became very fashionable
+D. indicate one way in which aristocrats personalized books of printed music
+> 第二段开头指出"Evidence for both theories emerges in extant manuscripts"，题目的"heraldic emblems"对应了第一段的内容。那么第一段和其有关的，也就是和“贵族”有关的，是第一段两个因素中的后者"courtly patronage"。
+> 错因：没读懂全文 + 生词过多
+> - patronage n. 赞助，资助 patron n. 赞助人，保护人
+
+Q5. Which of the following is NOT mentioned in the passage as contributing to the mid-sixteenth-century surge of Italian lute songs?
+A. The availability of printed lute music
+B. Courtly patronage of virtuosos
+**C. Improvements in lute construction**
+D. Stylistic borrowings from the Spanish vihuela
