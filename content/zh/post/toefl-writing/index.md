@@ -221,6 +221,7 @@ Your friend Emma has recently moved to a new city and is feeling a bit overwhelm
 
 - Greet the reader
 - State experience
+- Give actionable suggestions
 - Offer further help
 - Close the message
 
@@ -374,7 +375,413 @@ I am also writing to __________________________
 
 - I was wondering if/whether ________. If so, please do not hesitate to contact me at the email address above.
 
----
+
+### Complaint & Resolution
+
+例题：
+
+**Situation**:
+
+You recently purchased a new laptop for school, and you are satisfied with the purchase. However, you noticed some issues with its performance. You need to contact customer service to resolve this issue.
+
+**Write an email to customer service. In your email**:
+
+1. Explain what you liked about the laptop.
+2. Describe the issues with the laptop performance.
+3. Suggest a resolution for this issue.
+
+#### Elements
+
+**First : To whom? Why? What are the points?**
+
+1. **Explain what you liked about the laptop.**
+  - Positive experience with the product
+  - 1-2 specific features + benefits
+  - Keep it brief; this provides context before introducing the problem
+  - e.g. lightweight → easy to carry; long battery life → useful for classes
+
+2. **Describe the issues with the laptop performance.**
+  - Specific problems instead of general complaints
+  - Give 1-2 concrete examples
+  - Problem + situation/result
+  - e.g. becomes slow when several programs are open; restarts while working on assignments
+
+3. **Suggest a resolution for this issue.**
+  - State clearly how you want the problem to be handled
+  - The resolution should directly respond to the problem
+  - e.g. inspection, repair, technical support, replacement, refund
+
+#### Structure
+
+- Greet the reader
+- State the purpose and briefly mention the positive experience
+- Describe the problem with specific examples
+- Suggest a reasonable resolution
+- Close the message
+
+For example :
+
+```text
+Dear Customer Service Team,
+
+I am writing about a laptop I recently purchased from your store. Overall, I have been pleased with it, especially ...
+
+However, I have noticed ...
+
+I would appreciate it if you could ...
+
+Thank you for your assistance. I look forward to hearing from you.
+
+Best regards,
+[Name]
+```
+
+#### Prompt
+
+**Opening + Positive Experience**
+
+Dear Customer Service Team,
+
+I am writing about a laptop I recently purchased for school. Overall, I have been pleased with it, especially its lightweight design and long battery life. It is easy to carry between classes, and the battery usually lasts throughout the school day.
+
+**Describe the Problem**
+
+However, I have noticed some performance problems. The laptop often becomes very slow when I have several programs open, and it has restarted unexpectedly twice while I was working on assignments. This has been quite inconvenient since I rely on it for schoolwork.
+
+**Suggest a Resolution**
+
+I would appreciate it if your technical team could inspect the laptop and repair the problem. If the issue cannot be fixed, I would like to request a replacement.
+
+**Close the message**
+
+Thank you for your assistance. I look forward to hearing from you.
+
+Best regards,
+[Name]
+
+#### Common Sentence Patterns
+
+**开头 + 正面评价**
+
+- I am writing about ... that I recently purchased.
+- Overall, I have been pleased with ...
+- One feature I particularly like is ...
+- I especially appreciate ... because ...
+
+I am writing __________________________
+
+- I am writing about ________ that I recently purchased from ________.
+- Overall, I have been pleased with ________, especially ________.
+
+**描述问题**
+
+- However, I have noticed some issues with ...
+- Unfortunately, ...
+- The main problem is that ...
+- ... often happens when ...
+- On several occasions, ...
+- This has made it difficult to ...
+
+The main problem __________________________
+
+- The main problem is that ________ whenever ________.
+- On several occasions, ________, which has made it difficult to ________.
+
+**提出解决方案**
+
+- I would appreciate it if you could ...
+- I would like to request ...
+- Could you please ...?
+- If the problem cannot be fixed, I would like to ...
+- I would be grateful if ...
+
+I would appreciate __________________________
+
+- I would appreciate it if you could ________.
+- If the issue cannot be resolved, I would like to request ________.
+
+**结尾**
+
+- Thank you for your assistance.
+- Thank you for looking into this issue.
+- I look forward to hearing from you.
+- I would appreciate your help in resolving this issue.
+
+### Planning & Coordination
+
+例题：
+
+**Situation**:
+
+You are helping plan a surprise farewell party for a colleague who is leaving the university. You need to make arrangements for the celebration and want to contact the university's event coordinator, Ms. Lee.
+
+**Write an email to Ms. Lee. In your email**:
+
+1. Explain the purpose of the event.
+2. Describe the type of venue and decoration options you are looking for.
+3. Request a meeting to finalize the arrangements.
+
+#### Elements
+
+**First : To whom? Why? What are the points?**
+
+1. **Explain the purpose of the event.**
+   - Briefly introduce the event and why it is being organized
+   - Give necessary context: who, what, and occasion
+   - Keep the background concise and move quickly to the arrangements
+
+2. **Describe the type of venue and decoration options you are looking for.**
+   - State specific preferences instead of saying "a good venue"
+   - 1-2 concrete requirements for the venue
+   - Add simple decoration preferences if required
+   - e.g. a small private room, space for 20 people, simple balloons and banners
+
+3. **Request a meeting to finalize the arrangements.**
+   - Clearly state the next step you want
+   - Ask politely about availability
+   - Mention the purpose of the meeting
+   - e.g. discuss available rooms, confirm decorations, finalize the details
+
+#### Structure
+
+- Greet the reader
+- State the purpose of the plan or event
+- Describe the arrangements or preferences
+- Request the next step for coordination
+- Close the message
+
+For example :
+
+```text
+Dear Ms. Lee,
+
+I am writing to ask for your help in arranging ...
+
+We are looking for ...
+
+Would it be possible to meet sometime this week to discuss the available options and finalize the arrangements?
+
+Thank you for your help. I look forward to hearing from you.
+
+Best regards,
+[Name]
+```
+
+#### Prompt
+
+**Opening + Purpose**
+
+Dear Ms. Lee,
+
+I am writing to ask for your help in arranging a surprise farewell party for a colleague who will be leaving the university soon. We would like to give her a chance to celebrate with friends and coworkers before she leaves.
+
+**Describe the Arrangements**
+
+We are looking for a small private room that can accommodate about 20 people and has enough space for some food and drinks. For decorations, we would prefer something simple, such as balloons, a farewell banner, and a few table decorations.
+
+**Request the Next Step**
+
+Would it be possible to meet sometime this week to discuss the available venues and decoration options? I would like to finalize the arrangements as soon as possible.
+
+**Close the message**
+
+Thank you for your help. I look forward to hearing from you.
+
+Best regards,
+[Name]
+
+#### Common Sentence Patterns
+
+**开头 + 说明计划目的**
+
+- I am writing to ask for your help in arranging ...
+- We are planning ... and would like to ...
+- The purpose of the event is to ...
+- We would like to organize ... for ...
+
+I am writing __________________________
+
+- I am writing to ask for your help in arranging ________.
+- We are planning ________ in order to ________.
+
+**描述具体安排**
+
+- We are looking for ...
+- We would prefer ...
+- Ideally, the venue should ...
+- We would like the space to ...
+- For decorations, we are thinking of ...
+- Something simple such as ... would be ideal.
+
+We are looking __________________________
+
+- We are looking for a venue that can ________ and has ________.
+- For decorations, we would prefer ________, such as ________.
+
+**征求意见或协调下一步**
+
+- Would it be possible to ...?
+- Could we arrange a meeting to ...?
+- Please let me know when you are available to ...
+- I would like to discuss ... and finalize ...
+- I would appreciate the opportunity to ...
+
+Would it be possible __________________________
+
+- Would it be possible to meet sometime ________ to discuss ________?
+- Could we arrange a meeting to finalize ________?
+
+**结尾**
+
+- Thank you for your help.
+- Thank you for assisting us with the arrangements.
+- I look forward to hearing from you.
+- I look forward to discussing the details with you.
+
+### Issue Report / Situation Explanation
+
+例题：
+
+**Situation**:
+
+Your professor, Dr. Smith, recently assigned a group project due in two weeks. You are frustrated because not all of your group members are contributing equally to the project.
+
+**Write an email to Dr. Smith. In your email**:
+
+1. Describe the issue you are facing with your group members.
+2. Describe your specific contribution to the project.
+3. Explain why you and the group have been unable to address this issue.
+
+#### Elements
+
+**First : To whom? Why? What are the points?**
+
+1. **Describe the issue you are facing with your group members.**
+   - Clearly report what is happening
+   - Give 1-2 specific examples instead of making general complaints
+   - Keep the tone factual rather than emotional
+   - e.g. missing meetings, not completing assigned work, not responding to messages
+
+2. **Describe your specific contribution to the project.**
+   - Explain what you have personally completed
+   - Use concrete tasks or results
+   - Avoid simply saying "I worked hard"
+   - e.g. completed research, organized slides, drafted part of the report
+
+3. **Explain why you and the group have been unable to address this issue.**
+   - Explain what the group has already tried
+   - State why those attempts have not worked
+   - Show that the problem still remains despite reasonable efforts
+   - e.g. group members rarely respond, repeatedly miss meetings, or do not complete agreed tasks
+
+#### Structure
+
+- Greet the reader
+- State the purpose and briefly introduce the issue
+- Describe the specific problem and your own contribution
+- Explain what has been tried and why the issue remains unresolved
+- Close the message
+
+For example :
+
+Dear Dr. Smith,
+
+I am writing to let you know about an issue our group has been having with the project ...
+
+Several group members have ...
+
+For my part, I have ...
+
+We have tried to ..., but ...
+
+Thank you for your time and understanding.
+
+Best regards,
+[Name]
+
+#### Prompt
+
+**Opening + Describe the Issue**
+
+Dear Dr. Smith,
+
+I am writing to let you know about an issue our group has been having with the project. Two members have missed several group meetings and have not completed the sections they agreed to work on.
+
+**Describe Your Contribution**
+
+For my part, I have completed the research for our introduction and drafted several slides for the presentation. I have also helped organize the remaining tasks so that everyone knows what they are responsible for.
+
+**Explain Why the Issue Remains**
+
+We have tried to address the problem by sending reminders and dividing the work more clearly. However, the two members rarely respond to our messages and have continued to miss meetings, so we have not been able to resolve the issue ourselves.
+
+**Close the message**
+
+Thank you for your time and understanding. I wanted to make you aware of the situation before the project deadline.
+
+Best regards,
+[Name]
+
+#### Common Sentence Patterns
+
+**开头 + 汇报问题**
+
+- I am writing to let you know about ...
+- I am writing to make you aware of ...
+- I wanted to inform you about an issue with ...
+- Our group has been having some difficulty with ...
+
+I am writing __________________________
+
+- I am writing to let you know about an issue involving ________.
+- Our group has been having difficulty with ________.
+
+**描述具体情况**
+
+- The main issue is that ...
+- Several members have ...
+- On several occasions, ...
+- Some group members have not ...
+- This has made it difficult for us to ...
+
+The main issue __________________________
+
+- The main issue is that ________ have not ________.
+- On several occasions, ________, which has made it difficult to ________.
+
+**说明自己的贡献**
+
+- For my part, I have ...
+- I have been responsible for ...
+- I have already completed ...
+- My main contribution has been ...
+- I have also helped with ...
+
+For my part __________________________
+
+- For my part, I have completed ________ and helped with ________.
+- I have been responsible for ________, including ________.
+
+**解释为什么问题仍未解决**
+
+- We have tried to ...
+- We have already discussed ...
+- However, ...
+- Despite our efforts to ..., ...
+- The problem has continued because ...
+- We have been unable to resolve the issue because ...
+
+We have tried __________________________
+
+- We have tried to ________, but ________.
+- Despite our efforts to ________, the problem has continued because ________.
+
+**结尾**
+
+- Thank you for your time and understanding.
+- I wanted to make you aware of the situation before ...
+- Thank you for taking the time to read my message.
+- I hope this helps explain the situation clearly.
 
 ## Academic Discussion
 

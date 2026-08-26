@@ -1786,9 +1786,49 @@ Honeybee social structure is a fascinating example of cooperation and division o
 > - colony n. 殖民地 colonize  v.（使）殖民地化
 > - nectar n. 花蜜
 
+#### Geological Formations / Sedmentary Rocks (7.25)
+
+The study of geological formations provides insights into Earth's dynamic processes. Metamorphic rocks are rocks that have been transformed by heat and pressure. Sedimentary rocks fo⁠_ _ as lay⁠_ _ _ of mate⁠_ _ _ _ build u⁠_ over ti⁠_ _ and a⁠_ _ eventually pre⁠_ _ _ _ and fu⁠_ _ _ together t⁠_ create so⁠_ _ _ rock. The strata inside these formations serve as historical records of environmental conditions, revealing changes in climate, sea levels, and biological evolution. Analyzing rocks allows geologists to reconstruct past geological events.
+> 1. form 2. **layers** 3. materials 4. **up** 5. time 6. are 7. **pressed** 8. **fused** 9. to 10. solid
+> - build up 固定搭配
+> - press v. 按，压；推；挤 结合语境指岩石层层堆积，最终挤压...
+> - fuse v. 熔合；结合 (n. 保险丝，导火索；导火线引信；信管) 这句就是指沉积物在压紧后会粘合（结合）在一起
+
+#### Terrestrial Mammals (7.25)
+
+Terrestrial mammals exhibit a fascinating array of adaptations that help them survive and thrive in diverse environments. From com⁠_ _ _ _ social intera⁠_ _ _ _ _ _ that imp⁠_ _ _ _ group surv⁠_ _ _ _ to ingen⁠_ _ _ _ _ _ designed lu⁠_ _ _ that enh⁠_ _ _ _ oxygen absor⁠_ _ _ _ _ , these crea⁠_ _ _ _ _ are bu⁠_ _ _ for resilience. Some have evolved powerful limbs for digging deep burrows, while others have agile bodies perfect for scaling trees or sprinting across open plains. Their sharp senses and stealthy movements are often the result of a high-stakes evolutionary arms race between predator and prey.
+> 1. complex 2. interactions 3. improve 4. survival 5. **ingeniously** 6. lungs 7. enhance 8. **absorption** 9. creatures 10. built
+> - ingeniously adv.（人）灵巧地;（物品等）制作精巧地;（方法等）巧妙地
+> - absorption n. 吸收（着迷） absorb v. 吸收（消减；缓解，理解；掌握） 变名词时需要注意 'p'
+
+#### Glaciers (7.25)
+
+Glaciers play a crucial role in Earth's climate and ecosystems. They store about 70% of the planet's freshwater and help regulate global temperatures by reflecting sunlight. As they move, glaciers shape lands⁠_ _ _ _ _ , carving val⁠_ _ _ _ and transp⁠_ _ _ _ _ _ sediment. Th⁠_ _ _ seasonal mel⁠_ _ _ _ feeds riv⁠_ _ _ and la⁠_ _ _ , supporting agric⁠_ _ _ _ _ _ and wild⁠_ _ _ _ . Glaciers se⁠_ _ _ as indicators of climate change—rapid melting signals shifts in global temperatures. Studying glaciers helps scientists understand past climate patterns and predict future environmental impacts, making them vital to global research.
+> 1. landscapes 2. **valleys** 3. transporting 4. Their 5. melting 6. rivers 7. **lakes** 8. agriculture 9. **wildlife** 10. **serve**
+> - valleys, lakes 和 rivers 都属于这种题目下的场景词
+> - wildlife n. 野生动植物，野生生物
+> - serve as 固定搭配 指 to function, act, or perform the role of something else
+
+#### Early Agriculture (7.19)
+
+At the dawn of civilization, humans relied heavily on their natural surroundings to meet basic needs. Early humans moved often to find food. Over ti _ _, they obse _ _ _ _ natural patt _ _ _ _ and be _ _ _ planting se _ _ _, sparking t _ _ agricultural revol _ _ _ _ _. This cha _ _ _ allowed perm _ _ _ _ _ settlements a _ _ growing communities. With larger populations came complex social structures, trade, and specialized crafts.
+> 1. time 2. observed 3. patterns 4. **began** 5. seeds 6. the 7. revolution 8. change 9. **permanent** 10. and
+
+#### Artifical Intelligence (7.19)
+
+Understanding the potential and limitations of artificial intelligence is crucial for harnessing its benefits while mitigating associated risks. AI technologies enable computers to mim _ _ human intelligence and cogni _ _ _ _ functions, all _ _ _ _ _ them t _ analyze lar _ _ datasets and make pred _ _ _ _ _ _ _ with spe _ _ and accu _ _ _ _. These capa _ _ _ _ _ _ _ _ have been particularly beneficial in fields like healthcare, where AI assists in diagnosing diseases by reviewing patterns in medical images. As AI continues to evolve, eth _ _ _ _ considerations surrounding data privacy and employment displacement must be addressed.
+> 1. **mimic** 2. cognitive 3. **allowing** 4. to 5. large 6. predictions 7. **speed** 8. **accuracy** 9. **capabilities** 10. **ethical**
+> - mimic v. 模仿，学...的样子
+
+#### The Gupta Empire
+
+The Gupta Empire, known as the Golden Age of India, thrived from around 320 to 550 C.E. and saw major advancements in science, mathematics, astronomy, literature, and philosophy. Scholars like Aryabhata introduced the concept of zero and approximated pi. Intell _ _ _ _ _ _ achievements flour _ _ _ _ _, and t _ _ empire's infl _ _ _ _ _ spread thr _ _ _ _ trade, educ _ _ _ _ _, and cul _ _ _ _. The e _ _ _ _ _ also feat _ _ _ _ architectural struc _ _ _ _ _ such as Nalanda University, a renowned center of learning that drew students from across Asia. This left a lasting legacy that shaped neighboring regions and continues to be celebrated today.
+> 1. **Intellectual** 2. flourished 3. the 4. influence 5. through 6. education 7. culture 8. empire 9. **featured** 10. structions
+> - feature sth. 包含、拥有、以...为特色
+
 ### Academic Passage
 
-#### Linguistic Structural Diversity
+#### Linguistic Structural Diversity (7.29)
 
 Linguistic typology investigates structural features across languages, revealing both universal patterns and language-specific variation. A central area of study is word order—the arrangement of subjects, verbs, and objects. English follows a subject-verb-object (SVO) pattern, while Japanese uses subject-object-verb (SOV). Most languages conform to a limited set of dominant word orders, which may reflect cognitive efficiency: Placing the subject first helps listeners quickly identify the sentence's main actor, aiding comprehension.
 
@@ -1804,18 +1844,6 @@ D. It examines differences in morphological complexity among languages.
 > 文章第一段提到了主谓宾（SVO）和主宾谓（SOV）两种语序，并且说“Most languages conform to a limited set of dominant word orders”（大多数语言遵循有限的一组主导语序），但并没有指出所有语言中总共只有“三个”基本结构模式。
 > 错因：把subject, object, verb当作了"three basic structural patterns"
 
-Q2. Why does the author note that placing the subject first in a sentence aids comprehension?
-**A. To provide an example of a structural feature that follows a universal pattern**
-B. To suggest that a larger set of available word orders increases cognitive efficiency
-C. To help explain why there is only a small set of dominant word orders across languages
-D. To suggest that languages that follow a different pattern are harder to learn
-
-Q3. What is suggested about the morphological complexity of Turkish?
-**A. It is greater than the morphological complexity of Mandarin Chinese.**
-B. It is balanced by a relatively simple inflection system.
-C. It developed independently of other elements of Turkish.
-D. It requires Turkish to adhere to a relatively rigid word order.
-
 Q4. The word "pressures" in the passage is closest in meaning to
 A. difficulties
 B. conflicts
@@ -1824,8 +1852,9 @@ C. features
 
 Q5. Such changes can alter the communicative priorities of a speech community, affecting which features are emphasized or simplified over time.
 Look at the four positions [A], [B], **[C]**, and [D] in paragraph 3. Choose where the sentence best fits.
+> 首先注意"such changes"指代的对象，应该对应了[B]之后这一句，而[C]之后的句子开头"Studying this evolution ..."的"evolution"，可以对应题目句
 
-#### The Ascent of the Italian Lute Song
+#### The Ascent of the Italian Lute Song (7.29)
 
 Some historians explain the mid-sixteenth-century surge of Italian lute songs as the product of technological innovation combined with shifting social tastes. Around 1500, Ottavio dei Petrucci developed a groundbreaking movable-type printing technique for music, making it easier and cheaper to produce books of lute music. Suddenly, amateur musicians from Naples to Venice could acquire fashionable arrangements of madrigals, villanellas, and solo ricercars. This ease of access dovetailed with an expanding culture of private performance in aristocratic homes. Other historians point to a different catalyst: courtly patronage. Alfonso d'Este, the duke of Ferrara, played a decisive role by commissioning virtuosos like Francesco da Milano and Antonio Valente, whose published collections set a high artistic benchmark.
 
@@ -1863,10 +1892,119 @@ C. demonstrate that music written for the lute became very fashionable
 D. indicate one way in which aristocrats personalized books of printed music
 > 第二段开头指出"Evidence for both theories emerges in extant manuscripts"，题目的"heraldic emblems"对应了第一段的内容。那么第一段和其有关的，也就是和“贵族”有关的，是第一段两个因素中的后者"courtly patronage"。
 > 错因：没读懂全文 + 生词过多
-> - patronage n. 赞助，资助 patron n. 赞助人，保护人
+> - patronage n. 赞助，资助 
+> - patron n. 赞助人，保护人
 
-Q5. Which of the following is NOT mentioned in the passage as contributing to the mid-sixteenth-century surge of Italian lute songs?
-A. The availability of printed lute music
-B. Courtly patronage of virtuosos
-**C. Improvements in lute construction**
-D. Stylistic borrowings from the Spanish vihuela
+#### Dinosaur Feathers (7.25)
+
+... These feathers were similar to those of modern birds, suggesting that feathers evolved in stages, becoming more sophisticated over time.
+[A] Researchers are now studying how feathered dinosaurs might have used their plumage. [B] Some theories suggest that feathers helped regulate body temperature, while other theories propose that feathers were used for mating displays or camouflage. [C] Understanding feather function in dinosaurs provides insights into their behavior and evolution. [D]
+The idea that birds are direct descendants of dinosaurs has gained support from the findings about feathers ...
+
+Q5. Dinosaurs may have also used their feathers to protect their eggs. 
+Look at the four positions [A], [B], **[C]**, and [D] in paragraph 3. Choose where the sentence best fits.
+> 在 [B] 和 [C] 附近，文章正在列举恐龙羽毛的各种可能用途，题目中的句子也属于羽毛的用途之一，自然可以放在[C]处 
+
+#### Circadian Rhythm Disruption (7.25)
+
+Circadian rhythms, the internal clocks regulating organisms' physiological processes, are primarily driven by light exposure. These rhythms may be disrupted by the increased artificial light of urban environments, leading to what scientists call "circadian misalignment." This misalignment not only affects sleep patterns but is linked to a **higher prevalence of metabolic disorders**. Interestingly, research on nocturnal animals reveals that these creatures have evolved mechanisms, such as unique melatonin production cycles, for thriving in conditions that disrupt human circadian rhythms. Such adaptations could inform potential human therapies.
+
+Recent studies suggest that manipulating light exposure can help reset circadian clocks. Experiments demonstrated that disrupted rhythms can be realigned by the simulation of natural light cycles. However, this approach is not universally effective. Some individuals experience persistent misalignment, suggesting that other environmental or genetic factors may play significant roles.
+
+Moreover, the factors affecting circadian regulation extend beyond light: temperature, diet, and social interactions all influence these rhythms. This complex causal web requires a multidisciplinary approach to develop comprehensive solutions. Cutting-edge research is now exploring therapeutic drugs that can **rectify** disruptions to the natural circadian rhythmic cycles. Whether these efforts will yield sustainable treatment options remains to be seen.
+
+Q4. What is the relationship between paragraph 2 and paragraph 3?
+A. Paragraph 2 defines a concept; paragraph 3 provides more detail by discussing specific examples.
+**B. Paragraph 2 evaluates a focused approach; paragraph 3 points to broader challenges and solutions.**
+C. Paragraph 2 proposes a theory; paragraph 3 notes potential objections to it and suggests responses.
+D. Paragraph 2 outlines a methodology; paragraph 3 reports the results of applying it to a problem.
+> B 选项的前半部分解释了第二段"the simulation of natural light cycles"的内容，然后选项的后半部分则提出了新的因素和解决方法，总结了第三段
+> 错因：把第二段的最后一句当作了 A 选项的"defines a concept"，但实际上并非定义，同时第三段也没有"specific examples"，而都是说理性质的内容
+
+Q5. The word "rectify" in the passage is closest in meaning to
+A. disclose
+B. approve
+**C. relieve**
+D. document
+> - disclose 公开，公布；透露，揭露 
+> - approve 赞成；同意；称许 
+> - relieve 缓解，减轻；使宽心，使宽慰 
+> - document 记录，记载
+
+#### The Role of AI in Diagnosing Diseases
+
+... Artificial Intelligence (AI) is transforming health informatics, particularly in diagnosing diseases. AI algorithms can analyze medical images, detecting abnormalities in X-rays, MRIs, and CT scans with accuracy comparable to trained radiologists. By processing vast amounts of data quickly, AI helps radiologists identify conditions that might be missed during routine examinations.
+
+AI's capabilities extend beyond image analysis. AI predicts disease outbreaks by analyzing data from social media, search engines, and health records. AI systems track the spread of infectious diseases by identifying patterns and trends human analysts might overlook. This predictive capability allows for faster responses and better allocation of medical resources ...
+
+Q11. What is one advantage of using AI in medical diagnostics? 
+A. AI eliminates the need for radiologists.
+B. AI reduces the number of medical images needed for diagnosis.
+**C. AI is capable of analyzing large datasets efficiently.**
+D. AI can predict patient outcomes based solely on diagnoses.
+> 正确选项C的根据是第一段的最后一句："By processing vast amounts of data quickly ..."
+> 错因：原文的“AI predicts disease outbreaks ...”是预测疾病爆发而不是D选项所指。D选项中"patient outcomes"，医学里通常指“患者最终会怎么样”，也就是疾病后续的发展结果。
+> - solely adv. 唯一地，单独地，仅有地
+> - diagnose v. 诊断（病症）;查出（问题）
+
+#### Data Science and the Buildings of Tomorrow
+
+ ... Despite high initial costs, building data science offers long-term benefits. Studies show that buildings using these systems can reduce energy consumption by up to 30 percent, making them attractive for sustainable development. As urban populations grow, building data science will be key to creating adaptable spaces. A skyscraper that adjusts its internal climate based on external weather conditions exemplifies this potential. Other applications include optimizing the layouts of hospitals for better patient flow or using occupancy data to redesign underutilized office spaces.
+
+Q34. Why does the author mention "hospitals" and "office spaces"?
+A. To give examples of city structures that are often poorly designed.
+**B. To demonstrate how building data science can improve urban infrastructure.**
+C. To show the limitations of building data science.
+D. To contradict the claim that building data science will be key to creating adaptable spaces.
+> 正确选项B就是对这段的总结
+> 错因：contradict指反驳，否定，错在不知道词义
+> - exemplify v. 作为...的典范（或范例、典型、榜样等）；举例说明
+> - underutilized adj. 未充分利用的；使用不足的
+
+#### Hidden Structures in Discrete Geometry
+
+... Packing problems involve finding the most efficient arrangement of objects in a given space. While this might sound like a simple exercise--such as fitting oranges into boxes--it has far-reaching applications in fields like computer-chip design, where components must be arranged to maximize performance and minimize space, and in data storage, where digital information is packed efficiently to save memory and speed up access. Researchers have discovered intriguing connections between the arrangement of shapes and space utilization, challenging assumptions about efficiency.
+
+Tiling problems further illustrate the depth of discrete geometry. Arranging figures so they cover a surface without gaps or overlaps creates a pattern with non-repeating order, making underlying symmetries apparent. The tiling derived from such figures may take the form of architectural designs and artworks. **[A]** For instance, patterns can repeat regularly or follow more complex nonperiodic rules. [B] Mathematicians continue to show how these structures drive innovation across fields. [C] The coloring, abstract nature of discrete geometry can also serve a practical use. [D] ...
+
+Q12. Why does the author mention "fitting oranges into boxes"?
+A. To help describe the historical development of packing problems.
+**B. To help communicate the idea that packing problems are not as simple as they sound.**
+C. To explain the basic principles of discrete geometry to nonspecialists.
+D. To highlight one of the challenges faced by researchers in discrete geometry.
+> "fitting oranges into boxes"出现的一句："While this might sound like a simple exercise--such as fitting oranges into boxes--it has far-reaching applications in fields like computer-chip design ..." 意思是 “虽然 this(packing problems) 听起来像‘把橙子装进箱子’这么简单，但实际上它有非常广泛、重要的应用...” 也就是说它并不简单。
+> 错因：理解太浅，C选项看起来通用，但是对象"discrete geometry"是错的，而且不如B选项合适。
+
+Q15. There are four locations [] in the passage that indicate where the following sentence could be added. For example, Penrose-inspired patterns have been used in mosaic art and floor designs to create visually striking compositions that evoke mathematical harmony. Where would the sentence best fit? Select a location [] to add the sentence to the passage.
+> 虽然题目句以""For example"开头，而后面的句子又以"For instance"开头，但实际上并不冲突。题目句呼应了前一句的"architectural designs and artworks"，后一句呼应的是"The tiling"。总的来看，是：“tiling 可以用于艺术设计。例如 Penrose 图案用于马赛克和地板设计。另外，例如在图案规律上，它又可以是周期性的或非周期性的。”
+
+### Academic Lecture
+
+#### GIS: Making Informed Decisions (7.25)
+
+Q4. According to the speaker, what can GIS predict about farms?
+**A. Where the chemicals used in farming will end up**
+B. When farmers should plant their crops
+C. Whether streams will make fertilizer less useful
+D. What effect a new building will have on crops
+> 对应材料中：where the fertilizer is likely to wind up polluting a stream
+> wind up 在这表示“最终处于... / 最后到了...” 相当于选项的 end up
+
+### Build a Sentence
+
+#### Favorite Place to Take a Walk
+
+Q: Where is your favorite place to take a walk?
+
+R: ... that ...
+> A: The park that near my campus is my favorite spot.
+
+Word Bank: the park, near the, my, favorite spot, campus is, is
+
+#### Library Renovations
+Q: Why didn't you go to one of the school libraries yesterday?
+
+R: ... renovations.
+> A: The library that was supposed to be open was closed for renovations.
+
+Word Bank: the library, that, open was, closed for, was supposed, to be
