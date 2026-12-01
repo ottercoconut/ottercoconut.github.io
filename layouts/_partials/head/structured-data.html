@@ -1,0 +1,47 @@
+{{- $description := partial "data/description" . -}}
+{{- $author := dict "@type" "Person" "name" "ottercoconut" "url" "https://github.com/ottercoconut/" -}}
+{{- if .IsHome -}}
+{{- $schema := dict
+    "@context" "https://schema.org"
+    "@type" "WebSite"
+    "name" .Site.Title
+    "url" .Permalink
+    "inLanguage" .Site.Language.Locale
+    "description" $description
+    "author" $author
+-}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+{{- else if and .IsPage (in .Site.Params.mainSections .Section) -}}
+{{- $schema := dict
+    "@context" "https://schema.org"
+    "@type" "BlogPosting"
+    "headline" .Title
+    "description" $description
+    "url" .Permalink
+    "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+    "inLanguage" .Site.Language.Locale
+    "author" $author
+    "publisher" (dict "@type" "Person" "name" .Site.Title "url" .Site.Home.Permalink)
+-}}
+{{- if not .Date.IsZero -}}
+    {{- $schema = merge $schema (dict "datePublished" (.Date.Format "2006-01-02T15:04:05-07:00")) -}}
+{{- end -}}
+{{- if not .Lastmod.IsZero -}}
+    {{- $schema = merge $schema (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05-07:00")) -}}
+{{- else if not .Date.IsZero -}}
+    {{- $schema = merge $schema (dict "dateModified" (.Date.Format "2006-01-02T15:04:05-07:00")) -}}
+{{- end -}}
+{{- with .Params.tags -}}
+    {{- $schema = merge $schema (dict "keywords" .) -}}
+{{- end -}}
+{{- $breadcrumb := dict
+    "@context" "https://schema.org"
+    "@type" "BreadcrumbList"
+    "itemListElement" (slice
+        (dict "@type" "ListItem" "position" 1 "name" .Site.Title "item" .Site.Home.Permalink)
+        (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink)
+    )
+-}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+<script type="application/ld+json">{{ $breadcrumb | jsonify | safeJS }}</script>
+{{- end -}}

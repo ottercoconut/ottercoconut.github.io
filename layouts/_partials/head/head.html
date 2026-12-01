@@ -28,6 +28,21 @@
 <link rel="canonical" href="{{ .Permalink }}">
 {{ end }}
 
+{{- if and (not $shouldNoindex) .IsTranslated -}}
+    {{- range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+    {{- end -}}
+    {{- range .AllTranslations -}}
+        {{- if eq .Language.Lang hugo.Sites.Default.Language.Lang }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+        {{- end -}}
+    {{- end -}}
+{{- end -}}
+
+{{- if not $shouldNoindex -}}
+    {{- partial "head/structured-data.html" . -}}
+{{- end -}}
+
 {{- partial "head/custom-font.html" . -}}
 {{- partial "head/style.html" . -}}
 {{- partial "head/script.html" . -}}

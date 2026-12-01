@@ -10,8 +10,6 @@ toc = true
 
 +++
 
-# CS 224n Spring 2024: Assignment #3
-
 [a3_spr24_student_handout.pdf](https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1246/assignments/a3_spr24_student_handout.pdf)
 
 本post从cs224n独立出来，旨在尽可能掌握Assignment3中基于RNN的NMT背后各步的数学原理，以及将代码部分和数学部分对应起来。

@@ -46,10 +46,42 @@ def is_global_site_change(path: str) -> bool:
     return first in GLOBAL_SITE_FILES
 
 
+def has_noindex_frontmatter(path_str: str) -> bool:
+    if not path_str:
+        return False
+    path = Path(path_str)
+    if not path.is_file():
+        return False
+    try:
+        text = path.read_text(encoding="utf-8", errors="ignore")
+    except OSError:
+        return False
+    if not text.startswith("---"):
+        return False
+    parts = text.split("---", 2)
+    if len(parts) < 3:
+        return False
+    frontmatter = parts[1].lower()
+    for line in frontmatter.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("robotsnoindex:") and "true" in stripped:
+            return True
+        if stripped.startswith("layout:") and "search" in stripped:
+            return True
+    return False
+
+
 def is_indexable_page(row: dict[str, str]) -> bool:
     if row.get("draft", "").lower() == "true":
         return False
-    return row.get("kind") in {"home", "page"}
+    if row.get("kind") not in {"home", "page"}:
+        return False
+    permalink = row.get("permalink", "")
+    if permalink.rstrip("/").endswith("/search"):
+        return False
+    if has_noindex_frontmatter(row.get("path", "")):
+        return False
+    return True
 
 
 def main() -> int:

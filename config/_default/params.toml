@@ -1,7 +1,7 @@
 # Pages placed under these sections will be shown on homepage and archive page.
 mainSections = ["post"]
 # Output page's full content in RSS.
-rssFullContent = true
+rssFullContent = false
 favicon        = "img/favicon.png"
 googleSiteVerification = ""
 
@@ -55,7 +55,7 @@ SortBy              = "default"
 
 ## Comments
 [comments]
-    enabled  = true
+    enabled  = false
     provider = "disqus"
 
     # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml

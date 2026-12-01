@@ -19,7 +19,7 @@ toc = true
 - [Sentence Transformers Sparse Encoder training overview](https://www.sbert.net/docs/sparse_encoder/training_overview.html)
 - [Sentence Transformers Sparse Encoder inference efficiency](https://sbert.net/docs/sparse_encoder/usage/efficiency.html)
 
-# Sparse Vectors and the SPLADE Model
+## Overview
 
 In RAG systems, dense vectors have become the most common retrieval method. They map text into a continuous vector space and are good at capturing semantically similar expressions, such as "employee resignation process" and "personnel exit procedure". However, dense vectors also have clear weaknesses: they are not always good at exact matching for entities, IDs, terminology, error codes, product models, table field names, and code snippets.
 

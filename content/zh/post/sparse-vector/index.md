@@ -20,7 +20,7 @@ toc = true
 - [Sentence Transformers Sparse Encoder 训练概览](https://www.sbert.net/docs/sparse_encoder/training_overview.html)
 - [Sentence Transformers Sparse Encoder 推理加速](https://sbert.net/docs/sparse_encoder/usage/efficiency.html)
 
-# 稀疏向量与 SPLADE 模型
+## 概述
 
 在 RAG 系统里，dense vector 已经是最常见的召回方式。它把文本映射到连续向量空间中，适合捕捉语义相近的表达，例如“员工离职流程”和“人员退出手续”。但 dense vector 也有明显短板：它不一定擅长精确匹配实体、编号、术语、错误码、产品型号、表格字段名和代码片段。
 

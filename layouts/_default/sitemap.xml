@@ -7,10 +7,14 @@
     <lastmod>{{ .Format "2006-01-02T15:04:05-07:00" }}</lastmod>
     {{- end }}
     {{- if .IsTranslated }}
-      {{- range .Translations }}
+      {{- range .AllTranslations }}
     <xhtml:link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}"/>
       {{- end }}
-    <xhtml:link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}"/>
+      {{- range .AllTranslations }}
+        {{- if eq .Language.Lang hugo.Sites.Default.Language.Lang }}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ .Permalink }}"/>
+        {{- end }}
+      {{- end }}
     {{- end }}
   </url>
   {{- end }}
@@ -24,10 +28,14 @@
     <lastmod>{{ .Format "2006-01-02T15:04:05-07:00" }}</lastmod>
     {{- end }}
     {{- if .IsTranslated }}
-      {{- range .Translations }}
+      {{- range .AllTranslations }}
     <xhtml:link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}"/>
       {{- end }}
-    <xhtml:link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}"/>
+      {{- range .AllTranslations }}
+        {{- if eq .Language.Lang hugo.Sites.Default.Language.Lang }}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ .Permalink }}"/>
+        {{- end }}
+      {{- end }}
     {{- end }}
   </url>
     {{- end }}
