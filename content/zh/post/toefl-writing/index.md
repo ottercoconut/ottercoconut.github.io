@@ -189,9 +189,511 @@ confirmed so, far, to know, which speakers, have been
 
 ## Write an Email
 
-### Giving Suggestions
+### 任务分析
 
-例题：
+每道邮件题可以拆成四项：
+
+1. **Situation**：发生了什么；
+2. **Reader**：写给谁，双方是什么关系；
+3. **Purpose**：整封邮件最终要完成什么；
+4. **Three points**：必须逐一完成的三个交际动作。
+
+因此，审题时不先判断“这是不是投诉题”，而是直接标注三个要点：
+
+```text
+Reader → 语气
+Point 1 → 功能 + 需要提供的信息
+Point 2 → 功能 + 需要提供的信息
+Point 3 → 功能 + 需要提供的信息
+```
+
+写作的基本单位不是“题型”，也不是机械的一段，而是：
+
+```text
+一个要点 = 完成交际动作 + 提供具体内容 + 必要时说明原因、结果或下一步
+```
+
+在七分钟内，一般让每个要点得到 2—3 个有效句子。句数不是硬性规则；简单要点可以一句完成，需要 `explain` 或 `describe in detail` 的要点应当充分展开。
+
+审题时，用题目本身的核心动词进行 Annotation，不按第一、第二、第三的位置分类。
+
+| 标签 | 要点功能 | 常见题目动词 |
+|---|---|---|
+| `PURPOSE` | 说明背景或目的 | explain the purpose, explain why you are writing |
+| `THANK` | 表达感谢 | thank, express gratitude, explain why you are thankful |
+| `EVALUATE` | 表达评价或感受 | explain what you liked, mention what you enjoyed, express excitement/disappointment |
+| `DESCRIBE` | 描述经历、事物、计划或贡献 | describe, mention, provide details |
+| `PROBLEM` | 描述问题或冲突 | describe the issue, explain the problem, describe the conflict |
+| `REASON` | 解释原因、价值或影响 | explain why, explain how ... is affecting, explain why unresolved |
+| `SUGGEST` | 给出建议、方案或替代办法 | suggest, give advice, propose a solution |
+| `REQUEST` | 请求对方采取行动 | request, ask someone to do, arrange a meeting |
+| `INQUIRE` | 询问信息、建议或意见 | ask whether, inquire about, ask for advice/opinion |
+| `CONTRIBUTION` | 说明自己的行动、努力或成果 | describe your contribution, explain what you have done |
+| `OFFER` | 主动提供进一步帮助 | offer help, explain how you can help |
+
+这些标签可以组合，也可以嵌套。例如：
+
+- `Describe what aspects ... and explain why` = `DESCRIBE + REASON`
+- `Request an adjustment and state suitable times` = `REQUEST + DESCRIBE`
+- `Ask for advice and request resources` = `INQUIRE + INQUIRE`
+
+其中 `CONTRIBUTION` 是 `DESCRIBE` 的高频子类，相关展开方法归在描述功能中；单独保留标签，是为了练习时快速检索“说明个人贡献”的题目。
+
+语气是独立于要点功能的第二个维度。同一种功能，面对不同收件人时写法不同。
+
+| 关系 | 常见对象 | 语气 |
+|---|---|---|
+| 熟人、朋友 | Emma, John, coworker | 亲切、直接、自然 |
+| 同学、同事 | classmates, group member | 合作、清楚、避免指责 |
+| 教师、工作人员 | professor, event coordinator, HR | 礼貌、简洁、说明必要背景 |
+| 商家、机构 | customer service, manager | 客观、明确、合理提出诉求 |
+
+不要为“正式”而堆砌复杂表达。语气主要体现在：称呼、礼貌程度、事实是否客观、请求是否给对方留有回应空间。
+
+> I'm sorry to hear you've been feeling a bit overwhelmed—that's completely normal when you move somewhere new.
+
+---
+
+### 要点
+
+#### 1. `PURPOSE`：说明背景或写信目的
+
+让收件人迅速知道“为什么收到这封邮件”。只保留理解后文所需的背景，不复述整个题目。
+
+近期真题中的相关要点：
+
+- Farewell Party Planning: `Explain the purpose of the event.`
+
+##### 常用句式
+
+- I am writing to ask for your help in arranging ...
+- I am writing to let you know about ...
+- I am writing to make you aware of ...
+- I wanted to inform you about an issue with ...
+- We are planning ... and would like to ...
+- The purpose of the event is to ...
+- We would like to organize ... for ...
+
+##### 可填充骨架
+
+- I am writing to ask for your help in arranging ________.
+- We are planning ________ in order to ________.
+- I am writing to let you know about an issue involving ________.
+
+> I am writing to ask for your help in arranging a surprise farewell party for a colleague who will be leaving the university soon. We would like to give her a chance to celebrate with friends and coworkers before she leaves.
+
+##### 控制重点
+
+- 背景通常一两句足够；
+- 如果第一个 bullet 本身就是 `PURPOSE`，开头应直接完成它；
+- 不要写了很长的开场，却没有开始回答三个要点。
+
+#### 2. `THANK`：表达感谢
+
+感谢不能只有 `Thank you`。要说明感谢的对象、具体行为以及它为什么对自己有价值。
+
+近期真题中的相关要点：
+
+- Photography Workshop: `Express your gratitude for the workshop experience.`
+- Cooking Class: `Explain why you enjoyed the class and why you are writing to thank her.`
+- Cooking Class: `Express your gratitude to her.`
+- Library Work Hours: `Explain why you are thankful for the teacher's help.`
+
+##### 常用句式
+
+- I am writing to express my sincere gratitude for ...
+- I would like to thank you for ...
+- On behalf of my friends and myself, I would like to thank you for ...
+- We truly appreciated the time and effort you put into ...
+- You were incredibly welcoming and informative throughout ...
+- Thank you for making ... both informative and engaging.
+- Your explanation of ... was particularly helpful because ...
+
+##### 可填充骨架
+
+- I am writing to express my gratitude for the wonderful ________.
+- I particularly appreciated ________ because it helped me ________.
+- Thank you again for ________; it made the experience ________.
+
+> I am writing on behalf of myself and a group of friends who visited the Grand Kabwe Theater yesterday. We had a wonderful time, and I would like to express our sincere gratitude to our tour guide, who was incredibly knowledgeable and welcoming throughout the entire visit.
+
+> Thank you again for a truly memorable experience. We will certainly recommend the Grand Kabwe Theater to our friends and family.
+
+##### 控制重点
+
+- `THANK` 和 `EVALUATE` 经常相邻，但不完全相同；
+- 感谢回答“感谢对方做了什么”，正面评价回答“自己喜欢什么、为什么”；
+- 如果感谢在第三个要点，不必机械重复开头原句，可以用具体价值深化感谢。
+
+#### 3. `EVALUATE`：表达喜欢、满意、兴奋或其他感受
+
+给出具体评价，而不是只写 `It was good`。把特点和对自己的好处连接起来。
+
+近期真题中的相关要点：
+
+- Cooking Class: `Explain why you enjoyed the class and why you are writing to thank her.`
+- Damaged Furniture: `Explain why you are disappointed with the situation.`
+- Car Rental Feedback: `Explain what features of the car you liked most.`
+- Laptop Performance: `Explain what you liked about the laptop.`
+- Sunny Beach Resort: `Mention what you enjoyed about your stay.`
+- Direct Deposit: `Express your excitement for joining the team.`
+
+##### 常用句式
+
+- Overall, I have been pleased with ..., especially ...
+- One feature I particularly like is ...
+- I especially appreciate ... because ...
+- One thing that particularly stood out to me was ...
+- I found ... especially valuable because ...
+- I am very excited to join the team and ...
+- I was disappointed because I had been looking forward to ...
+
+##### 可填充骨架
+
+- Overall, I was pleased with ________, especially ________.
+- I particularly enjoyed ________ because it allowed me to ________.
+- I am excited about ________, and I look forward to ________.
+
+> I am writing about a laptop I recently purchased for school. Overall, I have been pleased with it, especially its lightweight design and long battery life. It is easy to carry between classes, and the battery usually lasts throughout the school day.
+
+##### 控制重点
+
+- 正面评价尽量使用“特点 → 作用”，如 `lightweight → easy to carry`；
+- `Explain why you are disappointed` 也属于感受表达，但必须写出原因；
+- 感受应服务于交际目的，不需要夸张。
+
+#### 4. `DESCRIBE`：描述经历、事物、安排或偏好
+
+提供能让收件人看清情况的具体信息。根据名词选择内容，不背一套万能细节。
+
+近期真题中的相关要点：
+
+- Photography Workshop: `Describe what aspects of the workshop you found most valuable and explain why.`
+- Damaged Furniture: `Describe the item you purchased and the damage it sustained.`
+- Farewell Party Planning: `Describe the type of venue and decoration options you are looking for.`
+- Europe Trip: `Describe the destinations you have researched.`
+- Group Project: `Describe your specific contribution to the project.`
+- Library Work Hours: `Request an adjustment and state suitable times.`
+
+##### 描述经历
+
+- When I first moved to ..., I felt ...
+- What helped me most was ...
+- I found it useful to ...
+- When I relocated to ..., I began by ...
+
+骨架：
+
+- When I first ________, I felt ________. What helped me most was ________, which ________.
+
+> When I relocated to Seattle a few years ago, I felt the same way. What helped me most was exploring the city gradually—starting with nearby cafes, parks, and local events—which made it feel more familiar and less intimidating.
+
+##### 描述看见或记得的事物
+
+- One thing that particularly stood out to me was ...
+- I especially remember seeing ...
+- Seeing how ... evolved from ... to ... was truly inspiring.
+- The energy in the room was electric.
+- ... was truly inspiring / impressive / fascinating.
+
+骨架：
+
+- One thing that particularly stood out was the ________ that displayed ________.
+
+> One highlight of the tour was the gallery of photographs documenting the theater's construction. Seeing the progression from an empty space to this magnificent building was truly inspiring. We were also treated to a glimpse of actors rehearsing for an upcoming production—the energy in the rehearsal room was electric.
+
+##### 描述安排、场地或偏好
+
+- We are looking for ...
+- We would prefer ...
+- Ideally, the venue should ...
+- We would like the space to ...
+- For decorations, we are thinking of ...
+- Something simple such as ... would be ideal.
+
+骨架：
+
+- We are looking for a venue that can ________ and has ________.
+- For decorations, we would prefer ________, such as ________.
+
+> We are looking for a small private room that can accommodate about 20 people and has enough space for some food and drinks. For decorations, we would prefer something simple, such as balloons, a farewell banner, and a few table decorations.
+
+##### 描述个人贡献
+
+- For my part, I have ...
+- I have been responsible for ...
+- I have already completed ...
+- My main contribution has been ...
+- I have also helped with ...
+
+骨架：
+
+- For my part, I have completed ________ and helped with ________.
+- I have been responsible for ________, including ________.
+
+> For my part, I have completed the research for our introduction and drafted several slides for the presentation. I have also helped organize the remaining tasks so that everyone knows what they are responsible for.
+
+##### 控制重点
+
+- `Describe` 通常需要具体名词和动作；
+- 不要只写评价词；
+- 题目提供的细节可以使用，但必须用自己的完整句子组织，不能只抄 bullet。
+
+#### 5. `PROBLEM`：描述问题或冲突
+
+让收件人准确知道问题是什么、什么时候发生、造成了什么实际影响。保持事实性，避免情绪化指责。
+
+近期真题中的相关要点：
+
+- Damaged Furniture: `Describe the item you purchased and the damage it sustained.`
+- Car Rental Feedback: `Describe the issues that occurred during your customer service experience.`
+- Laptop Performance: `Describe the issues with the laptop performance.`
+- Sunny Beach Resort: `Describe the issues you had.`
+- Group Project: `Describe the issue you are facing with your group members.`
+- Direct Deposit: `Explain the problem you are having with setting the direct deposit.`
+- Library Work Hours: `Describe the conflict between your shifts and study time.`
+
+##### 常用句式
+
+- However, I have noticed some issues with ...
+- Unfortunately, ...
+- The main problem is that ...
+- ... often happens when ...
+- On several occasions, ...
+- Several members have ...
+- Some group members have not ...
+- This has made it difficult to ...
+
+##### 可填充骨架
+
+- The main problem is that ________ whenever ________.
+- On several occasions, ________, which has made it difficult to ________.
+- The main issue is that ________ have not ________.
+
+> However, I have noticed some performance problems. The laptop often becomes very slow when I have several programs open, and it has restarted unexpectedly twice while I was working on assignments. This has been quite inconvenient since I rely on it for schoolwork.
+
+> I am writing to let you know about an issue our group has been having with the project. Two members have missed several group meetings and have not completed the sections they agreed to work on.
+
+##### 控制重点
+
+- 避免 `It does not work well` 这类过于笼统的句子；
+- 产品问题写“故障 + 使用场景 + 后果”；
+- 人际问题写“可观察行为 + 对任务的影响”，不要攻击人格；
+- 工作或时间冲突写清两个时间安排如何重叠。
+
+#### 6. `REASON`：解释原因、价值、影响或问题为何仍未解决
+
+回答 `why` 或 `how`，建立清楚的因果关系。不能只是换词重复前一个要点。
+
+近期真题中的相关要点：
+
+- Photography Workshop: `Describe what aspects of the workshop you found most valuable and explain why.`
+- Cooking Class: `Explain why you enjoyed the class and why you are writing to thank her.`
+- Damaged Furniture: `Explain why you are disappointed with the situation.`
+- Europe Trip: `Explain why you think these destinations would be enjoyable.`
+- Group Project: `Explain why you and the group have been unable to address this issue.`
+- Library Work Hours: `Explain why you are thankful for the teacher's help.`
+
+##### 解释价值或喜欢的原因
+
+- I found ... valuable because ...
+- This was especially useful to me because ...
+- What I learned about ... will help me ...
+- I think these destinations would be enjoyable because ...
+
+##### 解释影响
+
+- This has made it difficult for us to ...
+- As a result, ...
+- This is important because ...
+- Without ..., we may not be able to ...
+
+##### 解释已经尝试过但仍未解决
+
+- We have tried to ...
+- We have already discussed ...
+- However, ...
+- Despite our efforts to ..., ...
+- The problem has continued because ...
+- We have been unable to resolve the issue because ...
+
+骨架：
+
+- We have tried to ________, but ________.
+- Despite our efforts to ________, the problem has continued because ________.
+
+> We have tried to address the problem by sending reminders and dividing the work more clearly. However, the two members rarely respond to our messages and have continued to miss meetings, so we have not been able to resolve the issue ourselves.
+
+##### 控制重点
+
+- `Explain` 的信息密度通常高于 `Mention`；
+- 至少给出一个真正的因果连接，而不是并列两个事实；
+- “为什么失望”应说明期待如何落空；“为什么重要”应说明不处理的后果。
+
+#### 7. `SUGGEST`：给建议、解决方案或替代办法
+
+建议必须可执行，并且与前文问题或目标直接对应。
+
+近期真题中的相关要点：
+
+- Car Rental Feedback: `Suggest ways to improve the pick-up and drop-off process.`
+- Laptop Performance: `Suggest a resolution for this issue.`
+- Sunny Beach Resort: `Suggest ways to improve the service.`
+
+##### 给朋友或熟人的建议
+
+- To ..., I'd suggest doing ...
+- It might help to ...
+- Don't hesitate to ...
+- Another option would be to ...
+- You could also ...
+
+##### 给机构的建议
+
+- One way to improve ... would be to ...
+- I would suggest ... so that ...
+- It may be helpful to ...
+- Providing ... would make the process ...
+
+##### 提出解决方案或替代方案
+
+- To address this issue, I suggest ...
+- A possible solution would be to ...
+- Alternatively, ...
+- If that is not possible, we could ...
+
+##### 可填充骨架
+
+- To ________, I'd suggest ________. This would help ________.
+- One way to improve ________ would be to ________, so that ________.
+- A possible solution would be to ________. Alternatively, ________.
+
+> To make new friends, I'd suggest joining activities you enjoy. Look for local clubs, fitness classes, volunteer groups, or community workshops. These are great places to meet people who share your interests. Also, don't hesitate to start conversations with neighbors or coworkers; sometimes a simple hello can lead to a coffee invite.
+
+##### 控制重点
+
+- 避免 `You should try harder` 这种空泛建议；
+- 朋友类建议可以给 2—3 个简短选项；
+- 机构类建议要与已描述的问题一一对应；
+- 替代方案要现实，不能只是重复原请求。
+
+#### 8. `REQUEST`：请求行动、调整、会面、退款或更换
+
+明确说明希望对方采取什么行动。礼貌不等于含糊。
+
+近期真题中的相关要点：
+
+- Damaged Furniture: `Request a replacement or a refund for the damaged item.`
+- Farewell Party Planning: `Request a meeting to finalize the arrangements.`
+- Library Work Hours: `Request an adjustment and state suitable times.`
+
+##### 常用句式
+
+- I would appreciate it if you could ...
+- I would like to request ...
+- Could you please ...?
+- I would be grateful if ...
+- Would it be possible to ...?
+- Could we arrange a meeting to ...?
+- Please let me know when you are available to ...
+- I would like to discuss ... and finalize ...
+- I would appreciate the opportunity to ...
+
+##### 可填充骨架
+
+- I would appreciate it if you could ________.
+- If the issue cannot be resolved, I would like to request ________.
+- Would it be possible to meet sometime ________ to discuss ________?
+- Could we arrange a meeting to finalize ________?
+
+> I would appreciate it if your technical team could inspect the laptop and repair the problem. If the issue cannot be fixed, I would like to request a replacement.
+
+> Would it be possible to meet sometime this week to discuss the available venues and decoration options? I would like to finalize the arrangements as soon as possible.
+
+##### 控制重点
+
+- 请求前提供理解请求所需的事实，但不要绕很久才说诉求；
+- replacement、refund、repair 应与具体问题匹配；
+- 调整时间时必须同时给出 suitable times；
+- 会面请求应说明讨论什么，必要时给出可行时间。
+
+#### 9. `INQUIRE`：询问信息、状态、建议或意见
+
+让对方清楚知道需要回答什么，并提供其作答所需的背景。
+
+近期真题中的相关要点：
+
+- Photography Workshop: `Ask for extra tips or advice on portrait photography, which particularly interests you.`
+- Cooking Class: `Ask for her advice on how to further improve your cooking skills and request recommendations for learning resources.`
+- Europe Trip: `Ask for John's opinion on the suggested itinerary and any additional ideas he may have.`
+- Direct Deposit: `Inquire about the timing of your first paycheck.`
+
+##### 询问事实或状态
+
+- I am writing to inquire about ...
+- I was wondering whether ...
+- Could you let me know ...?
+- I would also like to ask when ...
+- If so, please do not hesitate to contact me at ...
+
+##### 询问建议或资源
+
+- I would appreciate any advice you may have on ...
+- Could you recommend any resources for ...?
+- Do you have any additional tips on ...?
+- I would be especially interested in learning more about ...
+
+##### 询问意见
+
+- I would love to hear your thoughts on ...
+- Please let me know what you think of ...
+- Do you have any additional ideas you would like to include?
+
+##### 可填充骨架
+
+- I was wondering whether ________. If so, please ________.
+- I would appreciate any advice on ________, especially ________.
+- Please let me know what you think of ________ and whether ________.
+
+> I am also writing to inquire about a mobile phone that one of our group members may have left behind during the tour. It is a black smartphone with a cracked screen protector. I was wondering if it has been handed in to your lost and found office. If so, please do not hesitate to contact me at the email address above.
+
+##### 控制重点
+
+- 询问遗失物品要给识别细节；
+- 询问建议要指出自己的具体兴趣或薄弱点；
+- 询问意见时给对方明确的评价对象，而不是只写 `What do you think?`。
+
+#### 10. `OFFER`：提供进一步帮助
+
+表达关心，并给出一种或多种实际可行的帮助方式。
+
+当前收集的近期真题中尚未出现以 `OFFER` 为独立要点的题目；课程例题中的相关要求是：`Offer different ways to help her if she needs more advice.`
+
+##### 常用句式
+
+- If you need more advice, just ...
+- If you'd like more advice, just ...
+- You can always ...
+- I'm happy to ...
+- If you'd like more ideas or just want someone to talk to, I'm here.
+- Feel free to reach out anytime.
+
+##### 可填充骨架
+
+- If you'd like more help with ________, I'm happy to ________.
+- We can ________, or I can ________ if that would be useful.
+
+> If you'd like more ideas or just want someone to talk to, I'm here. We can chat over the phone, I can recommend helpful apps for local events, or even connect you with a friendly group I know in your area.
+
+##### 控制重点
+
+- 不要只写 `I can help you`；
+- 给出视频通话、介绍朋友、发送资源等具体方式；
+- 对朋友可以温暖直接，对不熟悉的对象应保持适当边界。
+
+### 范文
+
+#### 例题一
 
 **Situation**:
 Your friend Emma has recently moved to a new city and is feeling a bit overwhelmed. She has reached out to you for advice on how to adjust to her new environment and make new friends. You have lived in several cities before, and you have experience with finding ways to settle into new places.
@@ -201,7 +703,7 @@ Your friend Emma has recently moved to a new city and is feeling a bit overwhelm
 2. Give Emma suggestions on how she can make new friends.
 3. Offer different ways to help her if she needs more advice.
 
-#### Elements
+##### Elements
 
 **First : To whom? Why? What are the points?**
 
@@ -217,7 +719,7 @@ Your friend Emma has recently moved to a new city and is feeling a bit overwhelm
    - further help and in which ways you can provide
    - Show your concern (e.g. video call, introduce friends, etc.)
 
-#### Structure
+##### Structure
 
 - Greet the reader
 - State experience
@@ -236,7 +738,7 @@ Take care,
 [Name]
 ```
 
-#### Prompt
+##### Prompt
 
 **Opening**
 
@@ -262,31 +764,7 @@ Feel free to reach out anytime. I'm confident you'll settle in beautifully.
 Take care,
 [Name]
 
-#### Common Sentence Patterns
-
-**开头暖场**
-- I'm sorry to hear you've been feeling...
-- I completely understand how ... can be. — I've been there.
-- Thanks for reaching out — I'm happy to ...
-
-**描述经历**
-- When I first moved to ..., I felt ...
-- The thing that/What helped me most was ...
-- I found it useful to ...
-
-**给出建议**
-- To ..., I'd suggest doing ...
-- It might help to...
-- Don't hesitate to ...
-
-**提供帮助**
-- If you need/ If you'd like more advice, just...
-- You can always...
-- I'm happy to...
-
-### Thank-you note
-
-例题：
+#### 例题二
 
 **Situation**:
 
@@ -301,7 +779,7 @@ You recently took a tour of the city's Grand Kabwe Theater with some friends. Yo
 2. Describe something you remember seeing at the theater.
 3. Ask whether your friend's mobile phone has been found.
 
-#### Elements
+##### Elements
 
 **First: → Who are you writing to? → What is the purpose of each bullet point?**
 
@@ -317,7 +795,7 @@ You recently took a tour of the city's Grand Kabwe Theater with some friends. Yo
    - *Polite inquiry; provide context; suggest next steps*
    - Describe the phone briefly if possible → Offer contact info for reply
 
-#### Prompt
+##### Prompt
 
 **Opening + Thanks**
 
@@ -338,450 +816,6 @@ I am also writing to inquire about a mobile phone that one of our group members 
 Thank you again for a truly memorable experience. We will certainly recommend the Grand Kabwe Theater to our friends and family.
 Warm regards,
 [Name]
-
-#### Common Sentence Patterns
-
-1. Thank the tour guide for the tour.
-
-- express our sincere gratitude for...
-- truly appreciated the time and effort
-- incredibly welcoming and informative
-- on behalf of my friends and myself
-
-I am writing __________________________
-
-- I am writing to express our ________ for the wonderful tour we had ________.
-
-2. Describe something you saw
-
-- one thing that particularly stood out to me was...
-- seeing how... evolved from... to...
-- was truly inspiring / impressive / fascinating
-- a gallery of photographs documenting...
-- the energy in the room was electric
-
-One thing that __________________________
-
-- One thing that particularly ________ was the ________ that displayed ________.
-
-3. Ask about the lost phone
-
-- inquire about...
-- may have left... behind
-- I was wondering if... has been handed in ...
-- please do not hesitate to contact me if...
-
-I am also writing to __________________________
-
-- I was wondering if/whether ________. If so, please do not hesitate to contact me at the email address above.
-
-
-### Complaint & Resolution
-
-例题：
-
-**Situation**:
-
-You recently purchased a new laptop for school, and you are satisfied with the purchase. However, you noticed some issues with its performance. You need to contact customer service to resolve this issue.
-
-**Write an email to customer service. In your email**:
-
-1. Explain what you liked about the laptop.
-2. Describe the issues with the laptop performance.
-3. Suggest a resolution for this issue.
-
-#### Elements
-
-**First : To whom? Why? What are the points?**
-
-1. **Explain what you liked about the laptop.**
-  - Positive experience with the product
-  - 1-2 specific features + benefits
-  - Keep it brief; this provides context before introducing the problem
-  - e.g. lightweight → easy to carry; long battery life → useful for classes
-
-2. **Describe the issues with the laptop performance.**
-  - Specific problems instead of general complaints
-  - Give 1-2 concrete examples
-  - Problem + situation/result
-  - e.g. becomes slow when several programs are open; restarts while working on assignments
-
-3. **Suggest a resolution for this issue.**
-  - State clearly how you want the problem to be handled
-  - The resolution should directly respond to the problem
-  - e.g. inspection, repair, technical support, replacement, refund
-
-#### Structure
-
-- Greet the reader
-- State the purpose and briefly mention the positive experience
-- Describe the problem with specific examples
-- Suggest a reasonable resolution
-- Close the message
-
-For example :
-
-```text
-Dear Customer Service Team,
-
-I am writing about a laptop I recently purchased from your store. Overall, I have been pleased with it, especially ...
-
-However, I have noticed ...
-
-I would appreciate it if you could ...
-
-Thank you for your assistance. I look forward to hearing from you.
-
-Best regards,
-[Name]
-```
-
-#### Prompt
-
-**Opening + Positive Experience**
-
-Dear Customer Service Team,
-
-I am writing about a laptop I recently purchased for school. Overall, I have been pleased with it, especially its lightweight design and long battery life. It is easy to carry between classes, and the battery usually lasts throughout the school day.
-
-**Describe the Problem**
-
-However, I have noticed some performance problems. The laptop often becomes very slow when I have several programs open, and it has restarted unexpectedly twice while I was working on assignments. This has been quite inconvenient since I rely on it for schoolwork.
-
-**Suggest a Resolution**
-
-I would appreciate it if your technical team could inspect the laptop and repair the problem. If the issue cannot be fixed, I would like to request a replacement.
-
-**Close the message**
-
-Thank you for your assistance. I look forward to hearing from you.
-
-Best regards,
-[Name]
-
-#### Common Sentence Patterns
-
-**开头 + 正面评价**
-
-- I am writing about ... that I recently purchased.
-- Overall, I have been pleased with ...
-- One feature I particularly like is ...
-- I especially appreciate ... because ...
-
-I am writing __________________________
-
-- I am writing about ________ that I recently purchased from ________.
-- Overall, I have been pleased with ________, especially ________.
-
-**描述问题**
-
-- However, I have noticed some issues with ...
-- Unfortunately, ...
-- The main problem is that ...
-- ... often happens when ...
-- On several occasions, ...
-- This has made it difficult to ...
-
-The main problem __________________________
-
-- The main problem is that ________ whenever ________.
-- On several occasions, ________, which has made it difficult to ________.
-
-**提出解决方案**
-
-- I would appreciate it if you could ...
-- I would like to request ...
-- Could you please ...?
-- If the problem cannot be fixed, I would like to ...
-- I would be grateful if ...
-
-I would appreciate __________________________
-
-- I would appreciate it if you could ________.
-- If the issue cannot be resolved, I would like to request ________.
-
-**结尾**
-
-- Thank you for your assistance.
-- Thank you for looking into this issue.
-- I look forward to hearing from you.
-- I would appreciate your help in resolving this issue.
-
-### Planning & Coordination
-
-例题：
-
-**Situation**:
-
-You are helping plan a surprise farewell party for a colleague who is leaving the university. You need to make arrangements for the celebration and want to contact the university's event coordinator, Ms. Lee.
-
-**Write an email to Ms. Lee. In your email**:
-
-1. Explain the purpose of the event.
-2. Describe the type of venue and decoration options you are looking for.
-3. Request a meeting to finalize the arrangements.
-
-#### Elements
-
-**First : To whom? Why? What are the points?**
-
-1. **Explain the purpose of the event.**
-   - Briefly introduce the event and why it is being organized
-   - Give necessary context: who, what, and occasion
-   - Keep the background concise and move quickly to the arrangements
-
-2. **Describe the type of venue and decoration options you are looking for.**
-   - State specific preferences instead of saying "a good venue"
-   - 1-2 concrete requirements for the venue
-   - Add simple decoration preferences if required
-   - e.g. a small private room, space for 20 people, simple balloons and banners
-
-3. **Request a meeting to finalize the arrangements.**
-   - Clearly state the next step you want
-   - Ask politely about availability
-   - Mention the purpose of the meeting
-   - e.g. discuss available rooms, confirm decorations, finalize the details
-
-#### Structure
-
-- Greet the reader
-- State the purpose of the plan or event
-- Describe the arrangements or preferences
-- Request the next step for coordination
-- Close the message
-
-For example :
-
-```text
-Dear Ms. Lee,
-
-I am writing to ask for your help in arranging ...
-
-We are looking for ...
-
-Would it be possible to meet sometime this week to discuss the available options and finalize the arrangements?
-
-Thank you for your help. I look forward to hearing from you.
-
-Best regards,
-[Name]
-```
-
-#### Prompt
-
-**Opening + Purpose**
-
-Dear Ms. Lee,
-
-I am writing to ask for your help in arranging a surprise farewell party for a colleague who will be leaving the university soon. We would like to give her a chance to celebrate with friends and coworkers before she leaves.
-
-**Describe the Arrangements**
-
-We are looking for a small private room that can accommodate about 20 people and has enough space for some food and drinks. For decorations, we would prefer something simple, such as balloons, a farewell banner, and a few table decorations.
-
-**Request the Next Step**
-
-Would it be possible to meet sometime this week to discuss the available venues and decoration options? I would like to finalize the arrangements as soon as possible.
-
-**Close the message**
-
-Thank you for your help. I look forward to hearing from you.
-
-Best regards,
-[Name]
-
-#### Common Sentence Patterns
-
-**开头 + 说明计划目的**
-
-- I am writing to ask for your help in arranging ...
-- We are planning ... and would like to ...
-- The purpose of the event is to ...
-- We would like to organize ... for ...
-
-I am writing __________________________
-
-- I am writing to ask for your help in arranging ________.
-- We are planning ________ in order to ________.
-
-**描述具体安排**
-
-- We are looking for ...
-- We would prefer ...
-- Ideally, the venue should ...
-- We would like the space to ...
-- For decorations, we are thinking of ...
-- Something simple such as ... would be ideal.
-
-We are looking __________________________
-
-- We are looking for a venue that can ________ and has ________.
-- For decorations, we would prefer ________, such as ________.
-
-**征求意见或协调下一步**
-
-- Would it be possible to ...?
-- Could we arrange a meeting to ...?
-- Please let me know when you are available to ...
-- I would like to discuss ... and finalize ...
-- I would appreciate the opportunity to ...
-
-Would it be possible __________________________
-
-- Would it be possible to meet sometime ________ to discuss ________?
-- Could we arrange a meeting to finalize ________?
-
-**结尾**
-
-- Thank you for your help.
-- Thank you for assisting us with the arrangements.
-- I look forward to hearing from you.
-- I look forward to discussing the details with you.
-
-### Issue Report / Situation Explanation
-
-例题：
-
-**Situation**:
-
-Your professor, Dr. Smith, recently assigned a group project due in two weeks. You are frustrated because not all of your group members are contributing equally to the project.
-
-**Write an email to Dr. Smith. In your email**:
-
-1. Describe the issue you are facing with your group members.
-2. Describe your specific contribution to the project.
-3. Explain why you and the group have been unable to address this issue.
-
-#### Elements
-
-**First : To whom? Why? What are the points?**
-
-1. **Describe the issue you are facing with your group members.**
-   - Clearly report what is happening
-   - Give 1-2 specific examples instead of making general complaints
-   - Keep the tone factual rather than emotional
-   - e.g. missing meetings, not completing assigned work, not responding to messages
-
-2. **Describe your specific contribution to the project.**
-   - Explain what you have personally completed
-   - Use concrete tasks or results
-   - Avoid simply saying "I worked hard"
-   - e.g. completed research, organized slides, drafted part of the report
-
-3. **Explain why you and the group have been unable to address this issue.**
-   - Explain what the group has already tried
-   - State why those attempts have not worked
-   - Show that the problem still remains despite reasonable efforts
-   - e.g. group members rarely respond, repeatedly miss meetings, or do not complete agreed tasks
-
-#### Structure
-
-- Greet the reader
-- State the purpose and briefly introduce the issue
-- Describe the specific problem and your own contribution
-- Explain what has been tried and why the issue remains unresolved
-- Close the message
-
-For example :
-
-Dear Dr. Smith,
-
-I am writing to let you know about an issue our group has been having with the project ...
-
-Several group members have ...
-
-For my part, I have ...
-
-We have tried to ..., but ...
-
-Thank you for your time and understanding.
-
-Best regards,
-[Name]
-
-#### Prompt
-
-**Opening + Describe the Issue**
-
-Dear Dr. Smith,
-
-I am writing to let you know about an issue our group has been having with the project. Two members have missed several group meetings and have not completed the sections they agreed to work on.
-
-**Describe Your Contribution**
-
-For my part, I have completed the research for our introduction and drafted several slides for the presentation. I have also helped organize the remaining tasks so that everyone knows what they are responsible for.
-
-**Explain Why the Issue Remains**
-
-We have tried to address the problem by sending reminders and dividing the work more clearly. However, the two members rarely respond to our messages and have continued to miss meetings, so we have not been able to resolve the issue ourselves.
-
-**Close the message**
-
-Thank you for your time and understanding. I wanted to make you aware of the situation before the project deadline.
-
-Best regards,
-[Name]
-
-#### Common Sentence Patterns
-
-**开头 + 汇报问题**
-
-- I am writing to let you know about ...
-- I am writing to make you aware of ...
-- I wanted to inform you about an issue with ...
-- Our group has been having some difficulty with ...
-
-I am writing __________________________
-
-- I am writing to let you know about an issue involving ________.
-- Our group has been having difficulty with ________.
-
-**描述具体情况**
-
-- The main issue is that ...
-- Several members have ...
-- On several occasions, ...
-- Some group members have not ...
-- This has made it difficult for us to ...
-
-The main issue __________________________
-
-- The main issue is that ________ have not ________.
-- On several occasions, ________, which has made it difficult to ________.
-
-**说明自己的贡献**
-
-- For my part, I have ...
-- I have been responsible for ...
-- I have already completed ...
-- My main contribution has been ...
-- I have also helped with ...
-
-For my part __________________________
-
-- For my part, I have completed ________ and helped with ________.
-- I have been responsible for ________, including ________.
-
-**解释为什么问题仍未解决**
-
-- We have tried to ...
-- We have already discussed ...
-- However, ...
-- Despite our efforts to ..., ...
-- The problem has continued because ...
-- We have been unable to resolve the issue because ...
-
-We have tried __________________________
-
-- We have tried to ________, but ________.
-- Despite our efforts to ________, the problem has continued because ________.
-
-**结尾**
-
-- Thank you for your time and understanding.
-- I wanted to make you aware of the situation before ...
-- Thank you for taking the time to read my message.
-- I hope this helps explain the situation clearly.
 
 ## Academic Discussion
 
@@ -1059,4 +1093,158 @@ The response is blank, rejects the topic, is not in English, is entirely copied 
 [Student B]：（填充）
 [回答]：（填充）
 
----
+## TOEFL Test (after 2026 Jan.)
+
+### Giving Suggestions
+
+### Thank-you note
+
+#### Thanks for Photograph Workshop (7.18)
+
+You recently attended a photography workshop led by Mr. Chen and found it both informative and engaging.
+
+In your email, do the following:
+• Express your gratitude for the workshop experience.
+• Describe what aspects of the workshop you found most valuable and explain why.
+• Ask for extra tips or advice on portrait photography, which particularly interests you.
+
+To: Mr. Chen
+Subject: Thank You and Portrait Photography Advice
+
+#### Thanks for Cooking Class (7.18)
+
+You recently completed a cooking class taught by Ms. Baker. You were very satisfied with the experience and would like to thank her. You are also eager to keep improving your cooking skills and would like her guidance.
+
+In your email, do the following:
+• Explain why you enjoyed the class and why you are writing to thank her.
+• Ask for her advice on how to further improve your cooking skills and request recommendations for learning resources.
+• Express your gratitude to her.
+
+To: Ms. Baker
+Subject: Thank You for the Cooking Class
+
+### Complaint & Resolution
+
+#### Damaged Furniture Item (7.25)
+
+You recently purchased a piece of furniture for your dorm room from an online store called 'Home Comforts.' When the item arrived, you discovered that it was damaged during shipping. You are disappointed because you were looking forward to using the new furniture. You need to contact customer service to resolve the issue.
+
+Write an email to the customer service representative, Ms. Brown. In your email, do the following:
+
+- Describe the item you purchased and the damage it sustained.
+- Explain why you are disappointed with the situation.
+- Request a replacement or a refund for the damaged item.
+
+To: Ms. Brown
+Subject: Damaged furniture item
+
+#### Feedback on Car Rental Experience
+
+You recently rented a car for a weekend trip with your dorm mate and were satisfied with the vehicle's performance. However, you had a bad experience with the customer service at the rental office. You want to provide feedback to the rental company manager, Ms. Turner.
+
+Write an email to Ms. Turner. In your email, do the following:
+
+- Explain what features of the car you liked most.
+- Describe the issues that occurred during your customer service experience.
+- Suggest ways to improve the pick-up and drop-off process.
+
+To: Ms. Turner
+Subject: Feedback on Car Rental Experience
+
+#### Laptop Performance Issue (7.19)
+
+You recently purchased a new laptop for school, and you are satisfied with the purchase. However, you noticed some issues with its performance. You need to contact customer service to resolve this issue.
+
+In your email, do the following:
+- Explain what you liked about the laptop.
+- Describe the issues with the laptop performance.
+- Suggest a resolution for this issue.
+
+To: Customer Service
+Subject: Recent Laptop Purchase
+
+#### Sunny Beach Resort Stay Feedback (7.11)
+
+You recently stayed at Sunny Beach Resort during your semester break. You enjoyed the overall experience, but you encountered some issues and want to provide feedback to the resort manager, Ms. Garcia.
+
+Write an email to Ms. Garcia. In your email, do the following:
+- Mention what you enjoyed about your stay.
+- Describe the issues you had.
+- Suggest ways to improve the service.
+
+Write as much as you can in complete sentences.
+
+Email
+To: Ms. Garcia
+Subject: Feedback on my stay at Sunny Beach Resort
+
+### Planning & Coordination
+
+#### Farewell Party Planning (7.19)
+
+You are helping plan a surprise farewell party for a colleague who is leaving the university. You need to make arrangements for the celebration and want to contact the university's event coordinator, Ms. Lee.
+
+In your email, do the following:
+
+• Explain the purpose of the event.
+• Describe the type of venue and decoration options you are looking for.
+• Request a meeting to finalize the arrangements.
+
+To: Ms. Lee
+Subject: Arrangements for farewell party
+
+#### Europe Trip Itinerary Planning (7.11)
+
+You and your friend, John, are planning a trip to Europe this summer. You have researched several destinations and activities that you would like to include in your itinerary.
+
+Write an email to John. In your email, do the following:
+- Describe the destinations you have researched.
+- Explain why you think these destinations would be enjoyable.
+- Ask for John's opinion on the suggested itinerary and any additional ideas he may have.
+
+Write as much as you can in complete sentences.
+
+Email
+To: John
+Subject: Summer trip itinerary ideas
+
+### Issue Report & situation Explanation
+
+#### Group Project Contribution Issues (7.18)
+
+Your professor, Dr. Smith, recently assigned a group project due in two weeks. You are frustrated because not all of your group members are contributing equally to the project.
+
+In your email, do the following:
+• Describe the issue you are facing with your group members.
+• Describe your specific contribution to the project.
+• Explain why you and the group have been unable to address this issue.
+
+To: Dr. Smith
+Subject: Unequal Participation in Group Project
+
+#### Direct Deposit Setup Issue (7.18)
+
+You recently started a new job on campus and need to complete several onboarding tasks, including setting direct deposit for your monthly paychecks. You need to contact the HR department to report an issue with this task. You also want to express your excitement about joining the team.
+
+In your email, do the following:
+• Express your excitement for joining the team.
+• Explain the problem you are having with setting the direct deposit.
+• Inquire about the timing of your first paycheck.
+
+To: Ms. Davis
+Subject: Direct Deposit Information
+
+#### Library Work Hours Adjustment (7.11)
+
+You work part-time at the school library and appreciate your teacher's support, but your library shifts now conflict with your study schedule.
+
+Write an email to Your teacher. In your email, do the following:
+- Explain why you are thankful for the teacher's help.
+- Describe the conflict between your shifts and study time.
+- Request an adjustment and state suitable times.
+
+Write as much as you can in complete sentences.
+
+Email
+To: Your teacher
+Subject: Request to adjust my library work hours
